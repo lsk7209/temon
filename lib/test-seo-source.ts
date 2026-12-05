@@ -1,7 +1,8 @@
 import { and, eq, or } from "drizzle-orm";
 import { getDb, isDbAvailable } from "@/lib/db/client";
 import { tests } from "@/lib/db/schema";
-import { getAllTests } from "@/lib/tests-config";
+import { publicDbTestWhere } from "@/lib/db/public-tests";
+import { getVisibleTests } from "@/lib/visible-tests";
 
 export interface TestSeoSource {
   id: string;
@@ -35,7 +36,7 @@ export async function getPublishedTestSeoSource(
     if (dbResult) return dbResult;
   }
 
-  const staticTest = getAllTests().find(
+  const staticTest = getVisibleTests().find(
     (test) => test.id === slugOrId || test.href === `/tests/${slugOrId}`,
   );
   if (!staticTest) return null;
@@ -69,7 +70,7 @@ async function getDbTest(slugOrId: string): Promise<TestSeoSource | null> {
       .where(
         and(
           or(eq(tests.id, slugOrId), eq(tests.slug, slugOrId)),
-          eq(tests.status, "published"),
+          publicDbTestWhere(),
         ),
       )
       .limit(1)

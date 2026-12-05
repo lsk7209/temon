@@ -33,6 +33,12 @@ jobs:
           node scripts/test-result-save-notice.cjs
           node scripts/test-tests-pagination.cjs
 
+      - name: Editorial draft and publication contracts
+        run: |
+          node --test scripts/temon-content-quality.test.mjs
+          node scripts/test-publication-policy.cjs
+          sh scripts/test-content-draft-worker.sh
+
       - name: Type check
         run: npx tsc --noEmit
 

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { getDb, getDbClient } from "@/lib/db/client";
 import { tests, questions, resultTypes } from "@/lib/db/schema";
+import { publicDbTestWhere } from "@/lib/db/public-tests";
 import { ATTEMPT_ID_PATTERN, insertResultIdempotent } from "@/lib/db/queries/result-attempts";
 import { and, eq, or, sql } from "drizzle-orm";
 import { nanoid } from "nanoid";
@@ -33,7 +34,7 @@ export async function POST(
       .where(
         and(
           or(eq(tests.id, testId), eq(tests.slug, testId)),
-          eq(tests.status, "published"),
+          publicDbTestWhere(),
         ),
       )
       .get();

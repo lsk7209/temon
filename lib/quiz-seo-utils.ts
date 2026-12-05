@@ -534,6 +534,9 @@ export function generateResultPageMetadata(config: {
  */
 export function generateUniqueTestMetadata(config: {
   testName: string;
+  questionCount: number;
+  avgMinutes: number;
+  resultTypeCount: number;
   testCategory: string;
   testDescription: string;
   keywords: string;
@@ -552,13 +555,14 @@ export function generateUniqueTestMetadata(config: {
     shortDescription = shortDescription.substring(0, 77) + "...";
   }
 
-  // 전체 설명 (140-160자 최적화, OpenGraph용)
-  let fullDescription = `${config.testName}로 알아보는 나의 ${intent} 유형. ${config.testDescription} 12문항, 약 3분 소요, 결과 공유 이미지 자동 생성.`;
-  if (fullDescription.length < 140) {
-    fullDescription = `${config.testName}로 알아보는 나의 ${intent} 유형. ${config.testDescription} 12개의 질문에 답변하여 16가지 성향 유형 중 당신의 유형을 알아보세요. 약 3분 소요되며, 결과를 친구들과 공유할 수 있습니다.`;
-  } else if (fullDescription.length > 160) {
-    fullDescription = fullDescription.substring(0, 157) + "...";
-  }
+  // Fixed copy can misstate counts for DB-backed quizzes.
+  const facts = [
+    Number.isSafeInteger(config.questionCount) && config.questionCount > 0 ? `${config.questionCount}문항` : "",
+    Number.isSafeInteger(config.avgMinutes) && config.avgMinutes > 0 ? `약 ${config.avgMinutes}분` : "",
+    Number.isSafeInteger(config.resultTypeCount) && config.resultTypeCount > 0 ? `결과 ${config.resultTypeCount}가지` : "",
+  ].filter(Boolean).join(" · ");
+  const description = [`${config.testName}로 알아보는 나의 ${intent} 유형.`, facts, config.testDescription].filter(Boolean).join(" ");
+  const fullDescription = description.length > 160 ? description.slice(0, 157) + "..." : description;
 
   return {
     title: uniqueTitle,

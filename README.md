@@ -2,7 +2,7 @@
 
 다양한 주제의 재미있는 MBTI 성격 테스트와 심리 분석을 제공하는 웹 플랫폼입니다.
 
-> **운영 기준 (2026-09-30)**: 현재 production은 **Vercel** (`temon-vercel`)과 **Turso / libsql** (Drizzle ORM)을 기반으로 운영됩니다. 과거 Cloudflare Pages / D1 / Workers 시절의 안내는 지원이 종료되었으며, 현재는 Vercel 환경에 최적화되어 있습니다.  
+> **운영 기준:** production은 **OVH**의 Docker Compose와 **Turso / libsql**(Drizzle ORM)으로 운영합니다. Vercel은 이전 호스트이며, 현재 운영 코드의 커밋은 공개 `/api/health`의 `revision`으로 확인합니다. [운영 인계](docs/vps-migration/temon/08-final-handoff.md)
 > **로컬 검증 명령**: `npm run lint`, `npx tsc --noEmit`, `npm test`, `npm run build`를 사용하세요.  
 > ⚠️ **주의**: `npm run deploy`는 프로덕션 빌드 후 자동으로 Git push를 트리거하므로, 단순 검증용으로 실행하지 마세요.
 
@@ -13,7 +13,7 @@
 - **Frontend**: Next.js 16 (App Router), React 19
 - **Styling**: Tailwind CSS, shadcn/ui (Radix UI)
 - **Database**: Turso / libsql (Drizzle ORM, SQLite)
-- **Hosting**: Vercel (`temon-vercel`)
+- **Hosting**: OVH Docker Compose (이전 Vercel 프로젝트: `temon-vercel`)
 - **Analytics & Observability**: Google Analytics 4, Microsoft Clarity, Vercel Analytics / Speed Insights
 - **Monetization**: Google AdSense
 - **SEO / AEO / GEO**: JSON-LD 구조화 데이터, 동적 sitemap (`/sitemap.xml`, `/sitemap-index.xml`), AI 검색 크롤러 지원 (`llms.txt`, `llms-full.txt`, `ai-index.json`), IndexNow
@@ -29,7 +29,7 @@
 - ✅ **사용자 개인정보 보호 및 동의 관리**:
   - `lib/hash-ip.ts`를 통한 IP 주소 단방향 해시(SHA-256 + salt) 저장
   - GDPR/개인정보 동의 관리(Opt-in / Opt-out) 컴포넌트 상시 제공
-- ✅ **예약 발행 및 자동 생성 파이프라인**: Vercel Cron을 통한 자동 퀴즈 생성 및 예약 발행
+- ✅ **예약 발행 및 자동 생성 파이프라인**: OVH 예약 발행 워커. 퀴즈 자동 생성은 운영 기본 비활성
 
 ---
 
@@ -107,19 +107,12 @@ npx drizzle-kit studio
 
 ---
 
-## 🚀 배포 (Vercel)
+## 🚀 운영 배포 확인 (OVH)
 
-- **자동 배포**: GitHub `main` 브랜치에 푸시되면 Vercel CI/CD를 통해 프로덕션 환경으로 자동 배포됩니다.
-- **Vercel CLI를 통한 직접 배포**:
-  ```bash
-  # 프로덕션 배포
-  npx vercel --prod
-  ```
-- **배포 스크립트**:
-  ```bash
-  # 빌드 통과 후 자동 Git push를 수행합니다.
-  npm run deploy
-  ```
+- 실제 반영 여부는 [공개 health](https://temon.kr/api/health)의 `revision`과 대상 커밋을 대조합니다.
+- OVH 자동 배포는 `main`을 봅니다. 검토 브랜치는 운영 반영이 아닙니다.
+- 검증은 별도 작업공간에서 수행합니다. `npm run deploy`는 Git push를 수행하므로 테스트에 사용하지 않습니다.
+- 실제 배포·롤백은 [OVH 작업 절차](docs/vps-migration/temon/06-deployment-runbook.md)를 따릅니다.
 
 ---
 
@@ -130,7 +123,7 @@ npx drizzle-kit studio
 | `/api/results` | `POST` / `GET` | 멱등성 보장 퀴즈 결과 저장 및 ID 기반 결과 조회 |
 | `/api/stats` | `GET` | 테스트별 참여 통계 및 결과 분포 조회 |
 | `/api/search` | `GET` | 퀴즈 및 테스트 검색 |
-| `/api/cron/generate` | `GET` | AI 퀴즈 자동 생성 대기열 배치 (Vercel Cron 매시 정각) |
+| `/api/cron/generate` | `GET` | AI 퀴즈 자동 생성 대기열 배치 (운영 기본 비활성) |
 | `/api/cron/publish` | `GET` | 예약 발행 일시(`publishAt`) 도달 테스트 자동 공개 |
 | `/api/og` | `GET` | 동적 OpenGraph 소셜 공유 이미지 실시간 생성 |
 | `/api/indexnow/submit` | `POST` | 신규/수정 페이지 검색엔진(IndexNow) 즉시 색인 요청 |
@@ -169,7 +162,7 @@ npx drizzle-kit studio
 
 ## 🔐 보안 및 개인정보 원칙
 
-1. **환경 변수**: `.env.local`은 로컬 전용이며 Git 추적에서 제외됩니다. 프로덕션 환경 변수는 Vercel 대시보드에서 관리합니다.
+1. **환경 변수**: `.env.local`은 로컬 전용이며 Git 추적에서 제외됩니다. 프로덕션 환경 변수는 OVH의 비공개 런타임 환경에서 관리합니다.
 2. **개인정보 최소화**: 사용자의 실제 IP는 데이터베이스에 저장되지 않으며, `lib/hash-ip.ts`를 통해 SHA-256 + salt 해시된 값만 기록됩니다.
 3. **결과 변조 방지**: 클라이언트가 전송한 임의의 성향 결과를 그대로 신뢰하지 않고, 서버에서 답안 배열을 재채점하여 일관성을 검증합니다.
 4. **보안 헤더**: `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Permissions-Policy` 등 주요 보안 헤더가 `next.config.mjs`에 적용되어 있습니다.

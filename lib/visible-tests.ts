@@ -18,9 +18,9 @@ import { NOINDEX_TEST_IDS } from "@/lib/noindex-tests";
  * publishAt 미래 → 숨김 (드립 대기).
  */
 export function isTestPublished(test: Test, now: Date = new Date()): boolean {
-  if (!test.publishAt) return true;
+  if (test.publishAt == null) return true;
   const scheduled = new Date(test.publishAt);
-  if (Number.isNaN(scheduled.getTime())) return true; // 잘못된 포맷이면 즉시 공개
+  if (Number.isNaN(scheduled.getTime())) return false; // 날짜 오류는 수정 후 공개
   return scheduled <= now;
 }
 

@@ -9,6 +9,7 @@ import {
 import { RedesignedResultPage } from "@/components/redesign/redesigned-result-page";
 import { getDb, isDbAvailable } from "@/lib/db/client";
 import { resultTypes, testResults, tests } from "@/lib/db/schema";
+import { publicDbTestWhere } from "@/lib/db/public-tests";
 import {
   buildCompareSignals,
   buildInterpretation,
@@ -39,7 +40,7 @@ async function getResultData(slugOrId: string, resultId: string) {
     .where(
       and(
         or(eq(tests.id, slugOrId), eq(tests.slug, slugOrId)),
-        eq(tests.status, "published"),
+        publicDbTestWhere(),
       ),
     )
     .get();

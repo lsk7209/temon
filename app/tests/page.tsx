@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { cache } from "react";
-import { desc, eq } from "drizzle-orm";
+import { desc } from "drizzle-orm";
 import { ContentToc } from "@/components/content-toc";
 import { FAQSection } from "@/components/faq-section";
 import {
@@ -12,6 +12,7 @@ import {
 } from "@/components/json-ld";
 import { getDb, isDbAvailable } from "@/lib/db/client";
 import { tests } from "@/lib/db/schema";
+import { publicDbTestWhere } from "@/lib/db/public-tests";
 import { CATEGORIES } from "@/lib/tests-config";
 import { getVisibleTests } from "@/lib/visible-tests";
 import {
@@ -385,11 +386,10 @@ const loadDynamicTests = cache(async (): Promise<DynamicTest[]> => {
         avgMinutes: tests.avgMinutes,
       })
       .from(tests)
-      .where(eq(tests.status, "published"))
+      .where(publicDbTestWhere())
       .orderBy(desc(tests.publishedAt), desc(tests.createdAt))
       .all();
-    const now = new Date();
-    return rows.filter((row) => !row.publishedAt || row.publishedAt <= now);
+    return rows;
   } catch (error) {
     console.error("Failed to fetch dynamic tests:", error);
     throw new Error("TEST_LIST_UNAVAILABLE");

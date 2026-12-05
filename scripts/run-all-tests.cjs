@@ -25,6 +25,8 @@ const testScripts = [
   "scripts/test-sitemap-search-api-doc-sync.cjs",
   "scripts/test-t12-integration-check.cjs",
   "scripts/test-sitewide-aria-live.cjs",
+  "scripts/temon-content-quality.test.mjs",
+  "scripts/test-publication-policy.cjs",
 ];
 
 console.log(`[test-runner] ${testScripts.length}개 회귀 테스트 실행 시작...\n`);

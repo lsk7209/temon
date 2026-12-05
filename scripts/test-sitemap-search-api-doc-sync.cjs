@@ -5,12 +5,13 @@ const path = require("node:path");
 
 const root = path.resolve(__dirname, "..");
 
-// 1) README가 현재 스택(Next 16/React 19/libsql/Vercel)을 정확히 기재해야 한다.
+// 1) 현재 스택과 운영 호스트를 정확히 구분한다.
 {
   const readme = fs.readFileSync(path.join(root, "README.md"), "utf8");
   assert.ok(/Next\.js 16/.test(readme), "README must state the current Next.js major version");
   assert.ok(/libsql|Turso/.test(readme), "README must mention the current database (libsql/Turso), not only Cloudflare D1");
-  assert.ok(/Vercel/.test(readme), "README must mention Vercel as the current host");
+  assert.ok(/production은 \*\*OVH\*\*/.test(readme), "README must identify OVH as current production");
+  assert.ok(/Vercel은 이전 호스트/.test(readme), "README must distinguish former Vercel hosting");
   assert.ok(/npm run deploy.*Git push|Git push.*npm run deploy/.test(readme.replace(/\s+/g, " ")), "README must warn that npm run deploy triggers a Git push");
 }
 

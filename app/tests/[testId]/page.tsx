@@ -12,6 +12,8 @@ import {
 } from "@/components/gsc-auto-landing-boost"
 import { getDb, isDbAvailable } from "@/lib/db/client"
 import { tests } from "@/lib/db/schema"
+import { isNoindexTest } from "@/lib/noindex-tests"
+import { publicDbTestWhere } from "@/lib/db/public-tests";
 import { and, eq, or } from "drizzle-orm"
 
 interface Props {
@@ -31,7 +33,7 @@ async function getTest(slugOrId: string) {
       .where(
         and(
           or(eq(tests.slug, slugOrId), eq(tests.id, slugOrId)),
-          eq(tests.status, "published"),
+          publicDbTestWhere(),
         ),
       )
       .limit(1)
@@ -72,13 +74,19 @@ export async function generateMetadata(
     "테몬",
   ];
 
-  return generateUniqueTestMetadata({
+  const metadata = generateUniqueTestMetadata({
     testName: test.title,
     testCategory,
     testDescription: test.description || "",
     keywords: keywordSet.join(", "),
     canonical: `/tests/${test.slug}`,
+    questionCount: test.questionCount,
+    avgMinutes: test.avgMinutes,
+    resultTypeCount: test.resultTypeCount,
   })
+  return isNoindexTest(test.slug)
+    ? { ...metadata, robots: { index: false, follow: true, googleBot: { index: false, follow: true } } }
+    : metadata
 }
 
 export default async function DynamicTestPage({ params }: Props) {

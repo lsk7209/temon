@@ -1,8 +1,10 @@
-import { desc, eq } from "drizzle-orm";
+import { desc } from "drizzle-orm";
 import { getDb, isDbAvailable } from "@/lib/db/client";
 import { tests } from "@/lib/db/schema";
+import { publicDbTestWhere } from "@/lib/db/public-tests";
 import { getIndexableTests } from "@/lib/visible-tests";
 import { getSiteUrl } from "@/lib/site-url";
+import { isNoindexTest } from "@/lib/noindex-tests";
 
 export interface AiIndexTest {
   id: string;
@@ -38,17 +40,19 @@ async function getDynamicTests(): Promise<AiIndexTest[]> {
         category: tests.category,
       })
       .from(tests)
-      .where(eq(tests.status, "published"))
+      .where(publicDbTestWhere())
       .orderBy(desc(tests.createdAt))
       .all();
 
-    return rows.map((test) => ({
-      id: test.id,
-      title: test.title,
-      description: test.description || "",
-      category: normalizeCategory(test.category),
-      url: `/tests/${test.slug}`,
-    }));
+    return rows
+      .filter((test) => test.slug && !isNoindexTest(test.slug))
+      .map((test) => ({
+        id: test.id,
+        title: test.title,
+        description: test.description || "",
+        category: normalizeCategory(test.category),
+        url: `/tests/${test.slug}`,
+      }));
   } catch (error) {
     console.error("Failed to build AI content index", error);
     return [];

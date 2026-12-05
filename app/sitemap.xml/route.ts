@@ -4,7 +4,7 @@ import { getIndexableTests } from "@/lib/visible-tests";
 import { getAllBlogPosts } from "@/lib/blog-posts";
 import { getDb, isDbAvailable } from "@/lib/db/client";
 import { tests } from "@/lib/db/schema";
-import { eq } from "drizzle-orm";
+import { publicDbTestWhere } from "@/lib/db/public-tests";
 import { getSiteUrl } from "@/lib/site-url";
 import { isNoindexTest } from "@/lib/noindex-tests";
 
@@ -92,11 +92,11 @@ async function getPublishedDbTestRoutes(
         updatedAt: tests.updatedAt,
       })
       .from(tests)
-      .where(eq(tests.status, "published"))
+      .where(publicDbTestWhere())
       .all();
 
     return rows
-      .filter((test) => test.slug && !isNoindexTest(test.slug) && (!test.publishedAt || (toValidDate(test.publishedAt)?.getTime() ?? Infinity) <= Date.now()))
+      .filter((test) => test.slug && !isNoindexTest(test.slug))
       .map((test) => ({
         url: `${baseUrl}/tests/${test.slug}`,
         lastModified: toValidDate(test.updatedAt || test.publishedAt || test.createdAt),

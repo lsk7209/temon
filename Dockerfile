@@ -25,6 +25,11 @@ ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 PORT=3000 HOSTNAME=0.0.0.0
 COPY --from=builder --chown=node:node /app/public ./public
 COPY --from=builder --chown=node:node /app/.next/standalone ./
 COPY --from=builder --chown=node:node /app/.next/static ./.next/static
+# Draft worker is opt-in and runs in a separate, network-disabled container.
+COPY --from=builder --chown=node:node /app/scripts/improve-content-daemon.mjs /app/scripts/temon-content-quality.mjs ./scripts/
+COPY --from=builder --chown=node:node /app/data/extended-content.json ./data/extended-content.json
+COPY --from=builder --chown=node:node /app/lib/noindex-tests.ts ./lib/noindex-tests.ts
+RUN install -d -o node -g node /app/reports/content-drafts
 USER node
 EXPOSE 3000
 CMD ["node", "server.js"]

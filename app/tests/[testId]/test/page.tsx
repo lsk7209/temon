@@ -1,6 +1,7 @@
 
 import { getDb, isDbAvailable } from "@/lib/db/client"
 import { questions, tests } from "@/lib/db/schema"
+import { publicDbTestWhere } from "@/lib/db/public-tests";
 import { and, asc, eq, or } from "drizzle-orm"
 import { notFound } from "next/navigation"
 import ClientRunner from "./client-runner"
@@ -22,7 +23,7 @@ async function getQuizData(slugOrId: string) {
     const test = await db.query.tests.findFirst({
         where: and(
             or(eq(tests.slug, slugOrId), eq(tests.id, slugOrId)),
-            eq(tests.status, "published"),
+            publicDbTestWhere(),
         )
     })
 
