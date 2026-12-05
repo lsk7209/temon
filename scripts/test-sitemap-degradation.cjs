@@ -39,3 +39,8 @@ assert.match(
 console.log(
   "PASS sitemap: DB routes degrade gracefully; static + blog routes preserved on DB failure",
 );
+
+// The sitemap index must not report the request time as a change time.
+const indexSrc = fs.readFileSync(path.join(root, "app/sitemap-index.xml/route.ts"), "utf8");
+assert.doesNotMatch(indexSrc, /<lastmod>/, "omit lastmod until the child sitemap has a reliable modification date");
+assert.ok(indexSrc.includes('<loc>${baseUrl}/sitemap.xml</loc>'), "retain the child sitemap URL");
