@@ -9,6 +9,7 @@ import { useSearchParams } from "next/navigation"
 import { Suspense, useEffect, useState } from "react"
 import { ShareButtons } from "@/components/share-buttons"
 import { getTestResult } from "@/lib/api-client"
+import { readMusicTasteResultType } from "@/lib/music-taste-result"
 
 const musicCharacters = {
   ENFP: {
@@ -239,14 +240,13 @@ const musicCharacters = {
 
 function ResultContent() {
   const searchParams = useSearchParams()
-  const mbtiType = (searchParams.get("type") as keyof typeof musicCharacters) || "ENFP"
+  const mbtiType = readMusicTasteResultType(musicCharacters, searchParams)
   const resultId = searchParams.get("id") || undefined
-  const character = musicCharacters[mbtiType]
   const [loadedResult, setLoadedResult] = useState<{ id: string; testId: string } | null>(null)
 
   // 결과 ID가 있으면 결과 정보 로드
   useEffect(() => {
-    if (resultId) {
+    if (mbtiType && resultId) {
       getTestResult(resultId)
         .then((result) => {
           setLoadedResult({ id: result.id, testId: result.testId })
@@ -255,8 +255,21 @@ function ResultContent() {
           void error
         })
     }
-  }, [resultId])
+  }, [mbtiType, resultId])
 
+  if (!mbtiType) {
+    return (
+      <main className="container mx-auto max-w-xl px-4 py-16 text-center">
+        <h1 className="text-2xl font-bold">음악 취향 결과를 확인할 수 없습니다</h1>
+        <p className="mt-4">결과 링크가 올바른지 확인하거나 테스트를 다시 시작해 주세요.</p>
+        <Button asChild className="mt-6">
+          <Link href="/tests/music-taste/test">음악 취향 테스트 다시 시작</Link>
+        </Button>
+      </main>
+    )
+  }
+
+  const character = musicCharacters[mbtiType]
   return (
     <div className="min-h-screen bg-gradient-to-br from-purple-50 via-pink-50 to-blue-50 dark:from-purple-950 dark:via-pink-950 dark:to-blue-950">
       {/* Main Result */}
@@ -426,14 +439,13 @@ function ResultContent() {
 
         {/* 다른 테스트하기 버튼 */}
         <div className="mt-8 text-center">
-          <Link href="/tests">
-            <Button
-              variant="outline"
-              className="border-2 border-cyan-300 hover:bg-cyan-50 font-medium py-6 px-8 bg-transparent"
-            >
-              다른 테스트하기
-            </Button>
-          </Link>
+          <Button
+            asChild
+            variant="outline"
+            className="border-2 border-cyan-300 hover:bg-cyan-50 font-medium py-6 px-8 bg-transparent"
+          >
+            <Link href="/tests">다른 테스트하기</Link>
+          </Button>
         </div>
       </main>
     </div>
