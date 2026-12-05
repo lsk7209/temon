@@ -4,22 +4,21 @@
  * 
  * Runs every 6 hours to incrementally enrich thin/unoptimized quizzes
  * with deep, high-E-E-A-T landing content (>800 chars), FAQs, and 
- * removes them from noindex when quality criteria are satisfied.
+ * writes unpublished drafts for editorial review; never changes indexing.
  */
 
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import dotenv from "dotenv";
+import { randomUUID } from "node:crypto";
+import { verifyQualityGate } from "./temon-content-quality.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 
-// Load env
-dotenv.config({ path: path.join(ROOT, ".env.local"), override: true, quiet: true });
-dotenv.config({ path: path.join(ROOT, ".env.production"), override: false, quiet: true });
-
 const DRY_RUN = process.argv.includes("--dry-run");
+const ALLOW_EXTERNAL_AI = !DRY_RUN && process.argv.includes("--allow-external-ai");
+const SLUG = /^[A-Za-z0-9][A-Za-z0-9-]{0,127}$/;
 const TARGET_ARG = process.argv.find((a) => a.startsWith("--target="));
 const SPECIFIC_TARGET = TARGET_ARG ? TARGET_ARG.split("=")[1].trim() : null;
 const LIMIT_ARG = process.argv.find((a) => a.startsWith("--limit="));
@@ -27,7 +26,8 @@ const BATCH_LIMIT = LIMIT_ARG ? Math.max(1, parseInt(LIMIT_ARG.split("=")[1], 10
 
 const EXTENDED_JSON_PATH = path.join(ROOT, "data", "extended-content.json");
 const NOINDEX_PATH = path.join(ROOT, "lib", "noindex-tests.ts");
-const LOG_PATH = path.join(ROOT, "reports", "content-daemon.log");
+const DRAFT_DIR = path.join(ROOT, "reports", "content-drafts");
+const draftPath = (slug) => path.join(DRAFT_DIR, `${slug}.json`);
 
 // High-priority candidate slugs (GSC impressions or high viral potential)
 const HIGH_PRIORITY_SLUGS = [
@@ -120,15 +120,12 @@ const TOPIC_CONTEXTS = {
 
 /** Load existing extended content JSON */
 function loadExistingExtendedContent() {
-  if (!fs.existsSync(EXTENDED_JSON_PATH)) {
-    fs.writeFileSync(EXTENDED_JSON_PATH, "{}\n", "utf8");
-    return {};
+  if (!fs.existsSync(EXTENDED_JSON_PATH)) return {};
+  const map = JSON.parse(fs.readFileSync(EXTENDED_JSON_PATH, "utf8"));
+  if (!map || typeof map !== "object" || Array.isArray(map)) {
+    throw new Error("Invalid published extended content index");
   }
-  try {
-    return JSON.parse(fs.readFileSync(EXTENDED_JSON_PATH, "utf8"));
-  } catch {
-    return {};
-  }
+  return map;
 }
 
 /** Load noindex test ids */
@@ -142,7 +139,7 @@ function loadNoindexTestIds() {
 
 /** Check if test is already extended */
 function isAlreadyExtended(slug, existingMap) {
-  if (existingMap[slug]) return true;
+  if (Object.hasOwn(existingMap, slug) || fs.existsSync(draftPath(slug))) return true;
   // Also check if already in static extended-content.ts
   const staticExtended = [
     "perfection-balance-1xQC", "ntrp-test", "coffee-mbti", 
@@ -158,6 +155,7 @@ function selectTargetQuizzes(limit = 1) {
   const noindexSet = loadNoindexTestIds();
 
   if (SPECIFIC_TARGET) {
+    if (!SLUG.test(SPECIFIC_TARGET)) throw new Error("Invalid test slug");
     return [SPECIFIC_TARGET];
   }
 
@@ -184,7 +182,13 @@ function selectTargetQuizzes(limit = 1) {
 
 /** Synthesize rich, high-E-E-A-T content */
 async function generateExtendedContentForSlug(slug) {
-  const apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
+  let apiKey;
+  if (ALLOW_EXTERNAL_AI) {
+    const { default: dotenv } = await import("dotenv");
+    dotenv.config({ path: path.join(ROOT, ".env.local"), override: true, quiet: true });
+    dotenv.config({ path: path.join(ROOT, ".env.production"), override: false, quiet: true });
+    apiKey = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
+  }
   const contextData = TOPIC_CONTEXTS[slug];
 
   // If Gemini API is available, try generating via AI
@@ -259,44 +263,25 @@ async function generateExtendedContentForSlug(slug) {
   };
 }
 
-/** Quality Gate verification */
-function verifyQualityGate(content) {
-  const totalLength = 
-    (content.intro?.length || 0) +
-    (content.whyItMatters?.length || 0) +
-    (content.limitations?.length || 0) +
-    (content.useCases || []).join(" ").length +
-    (content.extraFaqs || []).map(f => f.question + f.answer).join(" ").length;
-
-  const checks = {
-    lengthPassed: totalLength >= 800,
-    introPassed: (content.intro?.length || 0) >= 150,
-    whyPassed: (content.whyItMatters?.length || 0) >= 150,
-    limitPassed: (content.limitations?.length || 0) >= 150,
-    useCasesCount: (content.useCases?.length || 0) >= 3,
-    faqsCount: (content.extraFaqs?.length || 0) >= 2,
-    noSpamWords: !/100%|완벽한 보장|반드시 맞춤|무조건/i.test(JSON.stringify(content)),
-    totalLength
-  };
-
-  const allPassed = Object.entries(checks)
-    .filter(([k]) => k !== "totalLength")
-    .every(([, v]) => v === true);
-
-  return { allPassed, checks };
-}
-
-/** Remove slug from noindex-tests.ts if present */
-function removeFromNoindex(slug) {
-  if (!fs.existsSync(NOINDEX_PATH)) return false;
-  let code = fs.readFileSync(NOINDEX_PATH, "utf8");
-  const regex = new RegExp(`\\s*"${slug}",?`, "g");
-  if (regex.test(code)) {
-    code = code.replace(regex, "");
-    fs.writeFileSync(NOINDEX_PATH, code, "utf8");
-    return true;
+/** Write a complete draft before making it visible in the review directory. */
+function writeDraft(slug, content, checks) {
+  if (!SLUG.test(slug)) throw new Error("Invalid test slug");
+  fs.mkdirSync(DRAFT_DIR, { recursive: true });
+  const destination = draftPath(slug);
+  const temporary = path.join(DRAFT_DIR, `.${slug}.${randomUUID()}.tmp`);
+  try {
+    const draft = { status: "needs_editor_review", slug, content, checks };
+    fs.writeFileSync(temporary, JSON.stringify(draft, null, 2) + "\n", { encoding: "utf8", flag: "wx" });
+    try {
+      fs.linkSync(temporary, destination);
+      return "drafted";
+    } catch (err) {
+      if (err.code === "EEXIST") return "already_pending";
+      throw err;
+    }
+  } finally {
+    if (fs.existsSync(temporary)) fs.unlinkSync(temporary);
   }
-  return false;
 }
 
 /** Main execution function */
@@ -309,11 +294,14 @@ async function runDaemon() {
     return;
   }
 
-  const existingMap = loadExistingExtendedContent();
   const results = [];
 
   for (const slug of targets) {
     console.log(`[DAEMON] Processing target: ${slug}`);
+    if (fs.existsSync(draftPath(slug))) {
+      results.push({ slug, status: "already_pending" });
+      continue;
+    }
     const generated = await generateExtendedContentForSlug(slug);
     const { allPassed, checks } = verifyQualityGate(generated);
 
@@ -326,20 +314,10 @@ async function runDaemon() {
     console.log(`[DAEMON] Quality gate PASSED for ${slug} (Total Length: ${checks.totalLength} chars)`);
 
     if (!DRY_RUN) {
-      // 1. Update data/extended-content.json
-      existingMap[slug] = generated;
-      fs.writeFileSync(EXTENDED_JSON_PATH, JSON.stringify(existingMap, null, 2) + "\n", "utf8");
-
-      // 2. Unblock noindex if was blocked
-      const unblocked = removeFromNoindex(slug);
-
-      // 3. Log to reports
-      const logLine = `[${new Date().toISOString()}] ENRICHED slug=${slug} length=${checks.totalLength} unblocked=${unblocked}\n`;
-      fs.appendFileSync(LOG_PATH, logLine, "utf8");
-
-      results.push({ slug, status: "enriched", length: checks.totalLength, unblocked });
+      const status = writeDraft(slug, generated, checks);
+      results.push({ slug, status, length: checks.totalLength });
     } else {
-      console.log(`[DAEMON] [DRY RUN] Would enrich ${slug} with ${checks.totalLength} chars.`);
+      console.log(`[DAEMON] [DRY RUN] Would draft ${slug} with ${checks.totalLength} chars.`);
       results.push({ slug, status: "dry-run", length: checks.totalLength });
     }
   }
