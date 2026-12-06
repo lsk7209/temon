@@ -9,12 +9,7 @@ import {
   ShieldCheck,
   Sparkles,
   ArrowRight,
-  Users,
 } from "lucide-react";
-import {
-  shouldShowParticipants,
-  formatParticipants,
-} from "@/lib/format-participants";
 import { getHomeFAQs } from "@/lib/quiz-seo-utils";
 import type { LucideIcon } from "lucide-react";
 import { getHomePageTests, ALL_TESTS } from "@/lib/tests-config";
@@ -47,7 +42,7 @@ const guides = [
   {
     title: "처음 방문했다면",
     description:
-      "참여자가 많고 결과 공유가 쉬운 인기 테스트부터 시작하세요.",
+      "편집자가 고른 테스트를 골라 가볍게 시작해 보세요.",
   },
   {
     title: "검색 목적이 있다면",
@@ -237,17 +232,7 @@ export default function HomeClient() {
                           </p>
                         </div>
                       </CardHeader>
-                      <CardFooter className="flex items-center justify-between border-t pt-4">
-                        <div className="flex items-center gap-3 text-sm text-slate-600">
-                          {shouldShowParticipants(test.participants) && (
-                            <div className="flex items-center gap-1">
-                              <Users className="w-4 h-4" />
-                              <span>
-                                {formatParticipants(test.participants)}
-                              </span>
-                            </div>
-                          )}
-                        </div>
+                      <CardFooter className="flex items-center justify-end border-t pt-4">
                         <span className="text-sm font-semibold text-cyan-700">
                           바로가기
                         </span>
@@ -298,14 +283,7 @@ export default function HomeClient() {
                         {test.description}
                       </p>
                     </CardHeader>
-                    <CardFooter className="flex items-center justify-between pt-4 border-t">
-                      <div className="flex items-center gap-4">
-                        {shouldShowParticipants(test.participants) && (
-                          <div className="text-sm text-slate-600">
-                            {formatParticipants(test.participants)}
-                          </div>
-                        )}
-                      </div>
+                    <CardFooter className="flex items-center justify-end pt-4 border-t">
                       <span
                         className="inline-flex h-9 items-center rounded-full bg-slate-950 px-4 text-sm font-semibold text-white"
                         aria-hidden="true"

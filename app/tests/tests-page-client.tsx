@@ -8,9 +8,7 @@ import {
   ChevronRight,
   Search,
   Sparkles,
-  Star,
   TestTube,
-  Users,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -26,10 +24,6 @@ import { trackClick, trackSearch } from "@/lib/analytics";
 import { CATEGORIES, type Test } from "@/lib/tests-config";
 import { getVisibleTests } from "@/lib/visible-tests";
 import { filterListingItems, listingHref, uniqueListingItems } from "@/lib/tests-listing";
-import {
-  formatParticipants,
-  shouldShowParticipants,
-} from "@/lib/format-participants";
 
 const TESTS_PER_PAGE = 12;
 const ALL_CATEGORY = "전체";
@@ -292,23 +286,7 @@ export default function TestsPageClient({
                             {test.description}
                           </CardDescription>
                         </CardHeader>
-                        <CardContent className="flex items-center justify-between border-t pt-4">
-                          <div className="flex items-center gap-4">
-                            {test.rating !== undefined && (
-                              <div className="flex items-center gap-1">
-                                <Star className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                                <span className="font-semibold">{test.rating}</span>
-                              </div>
-                            )}
-                            {shouldShowParticipants(test.participants) && (
-                              <div className="flex items-center gap-1 text-gray-600">
-                                <Users className="h-4 w-4" />
-                                <span className="text-sm">
-                                  {formatParticipants(test.participants)}
-                                </span>
-                              </div>
-                            )}
-                          </div>
+                        <CardContent className="flex items-center justify-end border-t pt-4">
                           <span className="rounded-full bg-gradient-to-r from-violet-500 to-pink-500 px-3 py-2 text-sm font-medium text-white">
                             시작하기
                           </span>

@@ -64,4 +64,13 @@ for (const item of faqs) {
   assert.equal(startButtonMatch[1], "span", "'시작하기' CTA inside a card Link must be a non-interactive span, not a nested Button");
 }
 
-console.log("PASS home-content-contract: FAQ single source (screen==JSON-LD), no unverified rating, no button-in-link nesting");
+// 5) Editorial placeholder metrics must never be rendered as visitor evidence.
+for (const surface of ["app/home-client.tsx", "app/tests/tests-page-client.tsx"]) {
+  const source = fs.readFileSync(path.join(root, surface), "utf8");
+  assert.doesNotMatch(source, /\btest\.(?:participants|rating)\b/, surface);
+  assert.doesNotMatch(source, /(?:formatParticipants|shouldShowParticipants)\(/, surface);
+  assert.doesNotMatch(source, /참여자가 많고/, surface);
+  assert.match(source, /<Link\b[^>]*href=\{test\.href\}/, surface);
+}
+
+console.log("PASS home-content-contract: FAQ single source, no unverified social proof, preserve card links");

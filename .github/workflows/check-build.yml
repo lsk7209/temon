@@ -35,6 +35,7 @@ jobs:
           node scripts/test-analytics-consent.cjs
           node scripts/test-result-save-notice.cjs
           node scripts/test-tests-pagination.cjs
+          node scripts/test-home-content-contract.cjs
 
       - name: Editorial draft and publication contracts
         run: |
