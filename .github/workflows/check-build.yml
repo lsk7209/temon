@@ -41,6 +41,7 @@ jobs:
         run: |
           node --test scripts/temon-content-quality.test.mjs
           node scripts/test-publication-policy.cjs
+          node scripts/test-music-taste-landing-copy.cjs
           npx --no-install vitest run tests/unit/public-db-test-where.test.ts
           sh scripts/test-content-draft-worker.sh
 
