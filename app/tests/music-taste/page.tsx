@@ -3,16 +3,13 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { JsonLd } from "@/components/json-ld"
 import { FAQSection } from "@/components/faq-section"
-import { AnswerEngineSection } from "@/components/answer-engine-section"
 import { GscLandingBoost } from "@/components/gsc-landing-boost"
-import { TestExpandedIntro } from "@/components/test-expanded-intro"
-import { LandingConversionSection } from "@/components/landing-conversion-section"
 import { RelatedTestsSection } from "@/components/related-tests-section"
 import { generateQuizMetadata, generateQuizSchemas } from "@/lib/quiz-seo-utils"
 import { getTopicQuizFAQs } from "@/lib/quiz-topic-copy"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Clock, Music, Sparkles } from "lucide-react"
+import { Clock, Music } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
 const shortDescription = "음악 취향 테스트로 플레이리스트 습관과 노래 선택 성향을 확인하세요."
@@ -40,25 +37,29 @@ const faqs = [
   {
     question: "노래 취향 테스트와 MBTI 테스트는 다른가요?",
     answer:
-      "정식 MBTI 검사는 아니며 음악을 듣는 습관을 가볍게 해석하는 무료 성향 테스트입니다. 결과는 친구와 비교하거나 플레이리스트 취향을 설명할 때 활용하기 좋습니다.",
+      "정식 MBTI 검사는 아니며 음악을 듣는 습관을 이번 답변으로 가볍게 해석하는 무료 퀴즈입니다. 실제 성격이나 친구와의 궁합을 판단하는 데 쓰지 마세요.",
+  },
+  {
+    question: "추천 플레이리스트에 실제 노래가 들어 있나요?",
+    answer: "아니요. 결과에 보이는 플레이리스트는 ‘밤 감성 드라이브’처럼 나만의 목록을 만들어 볼 수 있는 주제입니다. 노래 목록을 생성하거나 음악 서비스에 연결하지 않습니다.",
   },
 ]
 
-const gscGuides = [
+const resultGuides = [
   {
-    title: "음악 취향 테스트",
+    title: "12문항에는 어떻게 답하나요?",
     description:
-      "좋아하는 장르뿐 아니라 반복 재생, 신곡 탐색, 감정 몰입 방식까지 함께 묶어 음악 성향을 보여줍니다.",
+      "두 선택지가 모두 맞아도 괜찮아요. 최근 일주일에 음악을 가장 자주 들었던 상황을 떠올리고, 그때 더 가까운 쪽을 골라보세요.",
   },
   {
-    title: "노래 취향 테스트",
+    title: "결과를 받으면 무엇을 볼 수 있나요?",
     description:
-      "노래를 고르는 기준이 가사, 분위기, 리듬, 추천 알고리즘 중 어디에 가까운지 12문항으로 확인합니다.",
+      "유형 이름과 듣는 습관의 해석, 추천 장르, 플레이리스트 주제와 시도해 볼 행동이 나옵니다. 실제 노래 목록이 아니라 곡을 고를 때 써 볼 아이디어예요.",
   },
   {
-    title: "플레이리스트 성격 분석",
+    title: "친구와 어떻게 비교하나요?",
     description:
-      "플레이리스트를 정리하는 습관과 공유 방식으로 나와 잘 맞는 음악 유형과 추천 테스트를 이어서 볼 수 있습니다.",
+      "결과 화면의 ‘결과 공유하기’를 누르면 기기 공유 메뉴가 열리거나 링크를 복사할 수 있습니다. 유형 글자보다 ‘신곡을 어떻게 발견해?’처럼 각자 답한 상황부터 이야기해 보세요.",
   },
 ]
 
@@ -120,16 +121,16 @@ export default function MusicTasteIntro() {
             </h1>
 
             <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              당신의 음악 선택 습관으로 성격을 분석합니다.
+              같은 노래라도 누군가는 가사를, 누군가는 리듬을 먼저 들어요.
               <br />
-              장르, 재생 타이밍, 감정 몰입까지 총 12문항으로 진단!
+              12문항에 답하며 나의 감상 습관을 가볍게 돌아보세요.
             </p>
 
             {/* Stats */}
             <div className="flex justify-center items-center space-x-8 text-sm text-muted-foreground">
               <div className="flex items-center space-x-2">
                 <Clock className="h-4 w-4" />
-                <span>3분 소요</span>
+                <span>약 3분</span>
               </div>
               <div className="flex items-center space-x-2">
                 <span>12문항</span>
@@ -149,7 +150,7 @@ export default function MusicTasteIntro() {
                 </Link>
               </Button>
 
-              <p className="text-sm text-center text-muted-foreground">무료 • 회원가입 불필요 • 16가지 음악 유형 분석</p>
+              <p className="text-sm text-center text-muted-foreground">무료 · 회원가입 없이 이용 · 16가지 결과 유형</p>
             </div>
           </div>
         </div>
@@ -203,7 +204,7 @@ export default function MusicTasteIntro() {
           <Card className="border-0 shadow-xl bg-white/80 backdrop-blur">
             <CardContent className="p-8">
               <div className="text-center space-y-6">
-                <h2 className="text-2xl font-bold">🎭 16가지 음악 유형</h2>
+                <h2 className="text-2xl font-bold">🎭 16가지 음악 유형 중 8가지 미리보기</h2>
                 <p className="text-muted-foreground">당신은 어떤 음악 취향을 가지고 있을까요?</p>
 
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -231,50 +232,35 @@ export default function MusicTasteIntro() {
             </CardContent>
           </Card>
 
-          {/* Features */}
-          <Card className="border-0 shadow-xl bg-white/80 backdrop-blur">
-            <CardContent className="p-8">
-              <div className="text-center space-y-6">
-                <h2 className="text-2xl font-bold flex items-center justify-center space-x-2">
-                  <Sparkles className="h-6 w-6 text-pink-500" />
-                  <span>특별한 기능</span>
-                </h2>
-
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  <div className="text-center space-y-3">
-                    <div className="w-12 h-12 mx-auto bg-purple-100 dark:bg-purple-900 rounded-full flex items-center justify-center">
-                      <span className="text-2xl">🎯</span>
-                    </div>
-                    <h3 className="font-semibold">정확한 분석</h3>
-                    <p className="text-sm text-muted-foreground">12가지 음악 습관으로 MBTI 4축을 정확하게 분석</p>
-                  </div>
-
-                  <div className="text-center space-y-3">
-                    <div className="w-12 h-12 mx-auto bg-pink-100 dark:bg-pink-900 rounded-full flex items-center justify-center">
-                      <span className="text-2xl">💡</span>
-                    </div>
-                    <h3 className="font-semibold">맞춤 추천</h3>
-                    <p className="text-sm text-muted-foreground">당신의 유형에 맞는 추천 플레이리스트와 음악 행동</p>
-                  </div>
-
-                  <div className="text-center space-y-3">
-                    <div className="w-12 h-12 mx-auto bg-blue-100 dark:bg-blue-900 rounded-full flex items-center justify-center">
-                      <span className="text-2xl">🔗</span>
-                    </div>
-                    <h3 className="font-semibold">쉬운 공유</h3>
-                    <p className="text-sm text-muted-foreground">결과를 친구들과 쉽게 공유하고 비교해보세요</p>
-                  </div>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
+          <section aria-labelledby="music-taste-result-guide" className="rounded-2xl border border-purple-200 bg-white p-6 shadow-sm dark:border-purple-900 dark:bg-slate-900 md:p-8">
+            <h2 id="music-taste-result-guide" className="text-2xl font-bold">음악 취향 테스트 결과를 읽는 법</h2>
+            <p className="mt-3 leading-relaxed text-muted-foreground">
+              결과에 붙는 네 글자는 이번에 고른 음악 상황을 묶는 퀴즈용 코드예요. 평소 장르나 실제 MBTI가 같아야 한다는 뜻은 아니며, 정답이나 점수 순위도 없습니다.
+            </p>
+            <div className="mt-5 grid gap-4 sm:grid-cols-2">
+              <article className="space-y-2 rounded-lg bg-purple-50 p-4 dark:bg-purple-950">
+                <h3 className="font-semibold">감정선 뮤지션(INFP)</h3>
+                <p className="text-sm leading-relaxed text-muted-foreground">
+                  가사와 의미를 따라 듣는 스타일로 소개돼요. 이 해석이 맞는지 확인하려면 가사가 기억에 남은 곡 두 곡을 고르고, 어느 구절에서 멈추게 되는지 적어보세요.
+                </p>
+              </article>
+              <article className="space-y-2 rounded-lg bg-pink-50 p-4 dark:bg-pink-950">
+                <h3 className="font-semibold">플레이리스트 설계자(INTJ)</h3>
+                <p className="text-sm leading-relaxed text-muted-foreground">
+                  듣는 목적과 순서를 고려하는 스타일로 소개돼요. 집중용과 산책용 목록에 각각 세 곡을 담아 보면, 같은 장르라도 상황에 따라 고르는 기준이 다른지 비교할 수 있습니다.
+                </p>
+              </article>
+            </div>
+            <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+              위 두 이름은 결과 화면에 나오는 예시입니다. 한 문항의 답으로 정해지지 않으며, 상황을 달리 떠올려 다시 답하면 결과도 달라질 수 있어요.
+            </p>
+          </section>
         </div>
 
-        <TestExpandedIntro testId="music-taste" title="음악 취향 테스트" />
         <GscLandingBoost
-          title="음악 취향 테스트로 보는 노래 선택 성향"
-          summary="이 페이지는 음악 취향 테스트, 노래 취향 테스트, 플레이리스트 성격 분석을 찾는 사용자를 위한 무료 테스트입니다. 좋아하는 노래를 고르는 이유와 듣는 상황을 바탕으로 음악 성향을 짧게 확인할 수 있습니다."
-          guides={gscGuides}
+          title="테스트 시작부터 결과 공유까지"
+          summary="두 선택지 중 하나를 고르는 12문항입니다. 친구 추천과 혼자 찾기, 테마별 정리와 즉흥 추가처럼 익숙한 음악 상황을 비교해요."
+          guides={resultGuides}
           relatedLinks={[
             { href: "/tests/kpop-idol", label: "아이돌 포지션 테스트" },
             { href: "/tests/instagram-story", label: "인스타 스토리 성격 테스트" },
@@ -283,14 +269,6 @@ export default function MusicTasteIntro() {
           tone="pink"
         />
       
-        <div className="mt-12">
-          <AnswerEngineSection quizTitle="Music Taste Test" />
-        </div>
-
-        <div className="mt-12">
-          <LandingConversionSection quizTitle="Music Taste Test" />
-        </div>
-
         <div className="mt-12">
           <RelatedTestsSection testId="music-taste" />
         </div>
