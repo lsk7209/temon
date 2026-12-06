@@ -61,13 +61,13 @@ assert.equal(isPublished({ publishAt: "2026-12-06T00:00:00Z" }, now), false);
 for (const name of [
   "app/tests/page.tsx", "app/tests/[testId]/page.tsx", "app/tests/[testId]/test/page.tsx",
   "app/api/tests/[testId]/submit/route.ts", "app/results/[testId]/[resultId]/page.tsx",
-  "app/sitemap.xml/route.ts", "app/feed.xml/route.ts", "lib/ai-content-index.ts", "lib/test-seo-source.ts",
+  "app/sitemap.xml/route.ts", "app/feed.xml/route.ts", "app/rss.xml/route.ts", "lib/ai-content-index.ts", "lib/test-seo-source.ts",
 ]) {
   const code = read(name);
   assert.match(code, /publicDbTestWhere\((?:now)?\)/, name);
-  assert.doesNotMatch(code, /eq\(tests\.status,\s*"published"\)/, name);
+  assert.doesNotMatch(code, /eq\(tests\.status,\s*["']published["']\)/, name);
 }
-for (const name of ["app/sitemap.xml/route.ts", "app/feed.xml/route.ts", "lib/ai-content-index.ts"]) {
+for (const name of ["app/sitemap.xml/route.ts", "app/feed.xml/route.ts", "app/rss.xml/route.ts", "lib/ai-content-index.ts"]) {
   assert.match(read(name), /!isNoindexTest\(test\.slug\)/, name);
 }
 assert.match(read("app/tests/[testId]/page.tsx"), /isNoindexTest\(test\.slug\)[\s\S]*?googleBot: \{ index: false/);

@@ -1,7 +1,8 @@
 import { NextResponse } from 'next/server'
-import { desc, eq } from 'drizzle-orm'
+import { desc } from 'drizzle-orm'
 import { getDb, isDbAvailable } from '@/lib/db/client'
 import { tests } from '@/lib/db/schema'
+import { publicDbTestWhere } from '@/lib/db/public-tests'
 import { getIndexableTests } from '@/lib/visible-tests'
 import { getSiteUrl, toSiteUrl } from '@/lib/site-url'
 import { getAllBlogPosts } from '@/lib/blog-posts'
@@ -71,7 +72,7 @@ async function getPublishedDbRssItems(now: Date): Promise<RssItem[]> {
         createdAt: tests.createdAt,
       })
       .from(tests)
-      .where(eq(tests.status, 'published'))
+      .where(publicDbTestWhere(now))
       .orderBy(desc(tests.publishedAt), desc(tests.createdAt))
       .limit(RSS_LIMIT * 3)
       .all()
