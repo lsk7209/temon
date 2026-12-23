@@ -1,24 +1,8 @@
 import type { ReactNode } from "react";
-import type { Metadata } from "next";
 
-export const metadata: Metadata = {
-  title: "무료 퀴즈 테스트 모음 | 테몬",
-  description:
-    "성격, 취향, 일상 습관을 가볍게 확인하는 무료 퀴즈 테스트 모음입니다. 결과별 해석, 활용 가이드, FAQ와 관련 테스트를 함께 제공합니다.",
-  alternates: {
-    canonical: "/tests",
-  },
-  openGraph: {
-    title: "무료 퀴즈 테스트 모음 | 테몬",
-    description:
-      "테몬의 다양한 퀴즈 테스트를 통해 나의 선택 패턴과 취향을 확인해 보세요.",
-    url: "https://temon.kr/tests",
-    siteName: "테몬",
-    locale: "ko_KR",
-    type: "website",
-  },
-};
-
+// 이 레이아웃은 /tests 아래 모든 페이지를 감싼다. 여기에 metadata를 두면
+// 자체 metadata가 없는 하위 페이지가 /tests의 제목과 canonical을 그대로
+// 물려받으므로 두지 않는다. 목록 페이지 metadata는 app/tests/page.tsx에 있다.
 export default function TestsLayout({ children }: { children: ReactNode }) {
   return <>{children}</>;
 }
