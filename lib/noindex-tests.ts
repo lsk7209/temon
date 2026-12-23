@@ -52,6 +52,13 @@ export const NOINDEX_TEST_IDS = new Set<string>([
   "bed-making",
   "book-reading",
 
+  // 2026-12-23: ALL_TESTS에 없어 sitemap에서 빠져 있던 정적 테스트 중, 같은 주제의
+  // 테스트가 이미 목록에 있는 것. 중복 주제로 색인되지 않게 한다.
+  "breakfast-style", // breakfast-preference와 같은 주제
+  "spice-tolerance", // food-spiciness와 같은 주제
+  "snack-time", // snack-preference·evening-snack과 겹침
+  "taste-preference", // food-sweetness·sourness·saltiness·bitterness를 한데 묶은 판
+
   // cooking-shared는 next.config.mjs에서 cooking-share로 308 redirect 처리되지만
   // 별도 라우트 파일이 남아 있어 직접 접근/메타 생성 시에도 noindex를 유지한다.
 ]);
