@@ -14,13 +14,13 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, CreditCard, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "phone payment로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "모바일 결제 스타일 테스트로 결제 수단 선택과 소비 습관을 16유형으로 확인하세요."
 // Full description for Google/AI
-const fullDescription = "phone payment로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 phone payment를 지금 바로 무료로 시작해보세요."
+const fullDescription = "모바일 결제 스타일 테스트로 결제 수단을 고를 때, 결제 오류가 났을 때 같은 상황에서 드러나는 나의 성격 유형을 알아보세요. 12문항, 약 3분이면 16가지 유형 중 가장 가까운 결과를 무료로 확인할 수 있습니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "phone-payment",
-  title: "phone payment",
+  title: "모바일 결제 스타일 테스트",
   shortDescription,
   fullDescription,
   keywords: "모바일 결제, 결제, 결제 스타일, 디지털 테스트, 성격 테스트, MBTI, 심리테스트, 무료 테스트",
@@ -30,13 +30,13 @@ export const metadata: Metadata = generateQuizMetadata({
 })
 
 const faqs = [
-  ...getTopicQuizFAQs("phone payment"),
+  ...getTopicQuizFAQs("모바일 결제 스타일 테스트"),
 ]
 
 export default function PhonePaymentIntro() {
   const schemas = generateQuizSchemas({
     quizId: "phone-payment",
-    title: "phone payment",
+    title: "모바일 결제 스타일 테스트",
     shortDescription,
     fullDescription,
     keywords: "모바일 결제, 결제, 결제 스타일, 디지털 테스트, 성격 테스트, MBTI, 심리테스트, 무료 테스트",
@@ -250,7 +250,7 @@ export default function PhonePaymentIntro() {
 
         {/* FAQ Section for AI Bot Optimization */}
         <section className="mt-12 mb-8">
-          <FAQSection faqs={faqs} title="phone payment 자주 묻는 질문" />
+          <FAQSection faqs={faqs} title="모바일 결제 스타일 테스트 자주 묻는 질문" />
         </section>
 </main>
     </div>

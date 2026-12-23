@@ -14,13 +14,13 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, MessageSquare, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "phone message로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "메시지 답장 스타일 테스트로 답장 속도와 소통 방식을 16유형으로 확인하세요."
 // Full description for Google/AI
-const fullDescription = "phone message로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 phone message를 지금 바로 무료로 시작해보세요."
+const fullDescription = "메시지 답장 스타일 테스트로 메시지가 왔을 때, 읽씹을 당했을 때 같은 상황에서 드러나는 나의 소통 유형을 알아보세요. 12문항, 약 3분이면 16가지 유형 중 가장 가까운 결과를 무료로 확인할 수 있습니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "phone-message",
-  title: "phone message",
+  title: "메시지 답장 스타일 테스트",
   shortDescription,
   fullDescription,
   keywords: "메시지, 답장, 소통, 디지털 테스트, 성격 테스트, MBTI, 심리테스트, 무료 테스트",
@@ -30,13 +30,13 @@ export const metadata: Metadata = generateQuizMetadata({
 })
 
 const faqs = [
-  ...getTopicQuizFAQs("phone message"),
+  ...getTopicQuizFAQs("메시지 답장 스타일 테스트"),
 ]
 
 export default function PhoneMessageIntro() {
   const schemas = generateQuizSchemas({
     quizId: "phone-message",
-    title: "phone message",
+    title: "메시지 답장 스타일 테스트",
     shortDescription,
     fullDescription,
     keywords: "메시지, 답장, 소통, 디지털 테스트, 성격 테스트, MBTI, 심리테스트, 무료 테스트",
@@ -250,7 +250,7 @@ export default function PhoneMessageIntro() {
 
         {/* FAQ Section for AI Bot Optimization */}
         <section className="mt-12 mb-8">
-          <FAQSection faqs={faqs} title="phone message 자주 묻는 질문" />
+          <FAQSection faqs={faqs} title="메시지 답장 스타일 테스트 자주 묻는 질문" />
         </section>
 </main>
     </div>
