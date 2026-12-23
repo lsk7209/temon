@@ -81,8 +81,8 @@ const questions: QuizQuestion[] = [
   {
     id: 12,
     q: "음식을 선택할 때 시간이 부족할 때",
-    a1: { text: "빨리 양을 선택하고 먹는다", tags: ["E", "P"] },
-    a2: { text: "계획대로 양을 선택한다", tags: ["I", "J"] },
+    a1: { text: "일단 넉넉하게 시키고 본다", tags: ["E", "P"] },
+    a2: { text: "평소 먹는 양만큼 시킨다", tags: ["I", "J"] },
   },
 ]
 

@@ -45,8 +45,8 @@ const questions: QuizQuestion[] = [
   {
     id: 6,
     q: "복잡한 요리를 하려는데 너무 피곤할 때",
-    a1: { text: "빨리 만들어서 끝낸다", tags: ["E", "P"] },
-    a2: { text: "간단한 요리로 바꾼다", tags: ["I", "J"] },
+    a1: { text: "그래도 일단 해 본다", tags: ["E", "P"] },
+    a2: { text: "배달이나 간단한 메뉴로 바꾼다", tags: ["I", "J"] },
   },
   {
     id: 7,
@@ -75,8 +75,8 @@ const questions: QuizQuestion[] = [
   {
     id: 11,
     q: "복잡한 요리를 하려는데 요리가 너무 오래 걸릴 때",
-    a1: { text: "빨리 만들어서 끝낸다", tags: ["E", "P"] },
-    a2: { text: "간단한 요리로 바꾼다", tags: ["I", "J"] },
+    a1: { text: "중간 단계를 건너뛰고 서두른다", tags: ["E", "P"] },
+    a2: { text: "다음에 시간을 넉넉히 잡고 다시 한다", tags: ["I", "J"] },
   },
   {
     id: 12,

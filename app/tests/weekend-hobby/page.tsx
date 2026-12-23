@@ -148,8 +148,8 @@ export default function WeekendHobbyIntro() {
 
                   <div className="space-y-4">
                     <div className="p-4 bg-pink-50 dark:bg-pink-950 rounded-lg">
-                      <p className="font-medium">4. 주말에 취미 활동을 하는 시간</p>
-                      <p className="text-sm text-muted-foreground mt-1">정해진 시간에 한다 vs 그때그때 한다</p>
+                      <p className="font-medium">4. 주말 취미 시간을 정할 때</p>
+                      <p className="text-sm text-muted-foreground mt-1">일정을 정해 꾸준히 한다 vs 하고 싶을 때 한다</p>
                     </div>
                     <div className="p-4 bg-purple-50 dark:bg-purple-950 rounded-lg">
                       <p className="font-medium">5. 주말에 취미 활동을 하는 이유</p>

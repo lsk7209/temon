@@ -81,8 +81,8 @@ const questions: QuizQuestion[] = [
   {
     id: 12,
     q: "음식을 나누다가 배가 너무 고파서 참을 수 없을 때",
-    a1: { text: "빨리 나눠주고 먹는다", tags: ["E", "P"] },
-    a2: { text: "계획대로 나눠준다", tags: ["I", "J"] },
+    a1: { text: "내 몫부터 먼저 덜어 먹는다", tags: ["E", "P"] },
+    a2: { text: "모두 나눈 다음에 먹기 시작한다", tags: ["I", "J"] },
   },
 ]
 
