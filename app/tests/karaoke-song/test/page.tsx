@@ -56,7 +56,7 @@ const questions: QuizQuestion[] = [
   },
   {
     id: 8,
-    q: "노래방에서 노래를 부를 때",
+    q: "좋아하는 발라드를 부를 때",
     a1: { text: "감정을 표현해서 감성적으로 부른다", tags: ["F"] },
     a2: { text: "기술 중심으로 실력을 향상시킨다", tags: ["T"] },
   },
@@ -68,9 +68,9 @@ const questions: QuizQuestion[] = [
   },
   {
     id: 10,
-    q: "노래방에서 노래를 부를 때",
+    q: "친구들과 단체로 노래방에 갔을 때",
     a1: { text: "사람들과 함께 분위기를 띄운다", tags: ["E"] },
-    a2: { text: "혼자 조용히 부른다", tags: ["I"] },
+    a2: { text: "내 차례에만 조용히 부른다", tags: ["I"] },
   },
   {
     id: 11,
