@@ -2582,7 +2582,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "weekend-planning",
     title: "📅 주말 계획 세우기",
-    description: "주말 계획 세우기는 시간관리, 루틴 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "주말 계획 세우기 테스트는 주말 일정을 미리 짜 두는지 그날 정하는지, 계획이 바뀌어야 할 때 어떻게 대처하는지를 봅니다. 12문항으로 시간 관리와 휴식의 균형을 잡는 방식에서 드러나는 16가지 주말 계획 스타일을 확인합니다.",
     icon: Calendar,
     href: "/tests/weekend-planning",
     color: "from-emerald-500 to-teal-500",
@@ -2596,7 +2596,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "weekend-lazy",
     title: "😴 주말 게으름 피우기",
-    description: "주말 게으름 피우기는 휴식, 습관 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "주말 게으름 테스트는 주말에 늦잠을 얼마나 자는지, 아무것도 안 하고 싶은 날을 어떻게 보내는지, 미뤄 둔 일을 언제 꺼내는지를 봅니다. 12문항으로 16가지 주말 휴식 유형과 나에게 맞는 쉬는 법을 확인합니다.",
     icon: Bed,
     href: "/tests/weekend-lazy",
     color: "from-amber-500 to-orange-500",
@@ -2610,7 +2610,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "weekend-social",
     title: "👥 주말 모임 스타일",
-    description: "주말 모임 스타일은 사회성, 루틴 상황에서 드러나는 관계 반응과 표현 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 약속, 대화, 배려 상황에서 드러나는 거리감과 소통 패턴을 16가지 결과로 정리합니다.",
+    description: "주말 모임 스타일 테스트는 모임에 일찍 가는지 늦게 가는지, 새로운 사람을 만날 때, 갑자기 계획이 바뀔 때, 모임이 끝난 뒤 무엇을 하는지를 봅니다. 12문항으로 주말 약속에서 드러나는 16가지 사교 유형을 확인합니다.",
     icon: MessageSquare,
     href: "/tests/weekend-social",
     color: "from-blue-500 to-cyan-500",
@@ -2624,7 +2624,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "weekend-chore",
     title: "🧹 주말 집안일",
-    description: "주말 집안일은 습관, 루틴 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "주말 집안일 테스트는 쌓인 빨래와 청소를 언제 몰아서 하는지, 무엇부터 손대는지, 집안일이 밀렸을 때 어떻게 처리하는지를 봅니다. 12문항으로 주말 집안일 방식에서 드러나는 16가지 생활 유형을 확인합니다.",
     icon: Recycle,
     href: "/tests/weekend-chore",
     color: "from-green-500 to-emerald-500",
@@ -2638,7 +2638,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "weekend-hobby",
     title: "🎨 주말 취미 활동",
-    description: "주말 취미 활동은 주말 루틴 장면에서 드러나는 취미 몰입과 표현 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 시작 방식, 꾸준함, 결과물을 다루는 태도에서 드러나는 취미 스타일을 16가지 결과로 정리합니다.",
+    description: "주말 취미 활동 테스트는 주말에 즐기는 취미를 어떻게 고르는지, 새 취미를 시작할 때의 태도, 취미에 쓰는 시간과 몰입 정도를 봅니다. 12문항으로 여가를 보내는 방식에서 드러나는 16가지 주말 취미 유형을 확인합니다.",
     icon: Palette,
     href: "/tests/weekend-hobby",
     color: "from-purple-500 to-pink-500",
@@ -2652,7 +2652,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "weekend-shopping",
     title: "🛍️ 주말 쇼핑 스타일",
-    description: "주말 쇼핑 스타일은 주말 루틴 장면에서 드러나는 구매 기준과 소비 판단을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 가격, 할인, 장바구니, 결제 전 고민에서 드러나는 소비 스타일을 16가지 결과로 정리합니다.",
+    description: "주말 쇼핑 스타일 테스트는 쇼핑 목록을 미리 정해 가는지, 둘러보다 고르는지, 쇼핑 중 예산을 넘었을 때 어떻게 하는지를 봅니다. 12문항으로 주말 쇼핑 습관에서 드러나는 16가지 소비 유형을 확인합니다.",
     icon: ShoppingBag,
     href: "/tests/weekend-shopping",
     color: "from-fuchsia-500 to-rose-500",
@@ -2666,7 +2666,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "weekend-food",
     title: "🍕 주말 음식 선택",
-    description: "주말 음식 선택은 주말 루틴 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "주말 음식 선택 테스트는 주말에 뭐 먹을지 고민될 때, 배달 음식을 시킬 때, 새로운 메뉴를 시도할 때 어떤 기준으로 고르는지를 봅니다. 12문항으로 주말 식사를 정하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/weekend-food",
     color: "from-orange-500 to-red-500",
@@ -2680,7 +2680,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "weekend-travel",
     title: "✈️ 주말 여행 스타일",
-    description: "주말 여행 스타일은 계획, 루틴 상황에서 드러나는 여행 준비와 이동 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 계획, 이동, 동행 상황에서 드러나는 여행 스타일과 에너지 사용 방식을 16가지 결과로 정리합니다.",
+    description: "주말 여행 스타일 테스트는 짧은 여행지를 고르는 기준, 여행 계획이 틀어졌을 때의 대처, 여행을 다녀온 뒤 하는 일을 봅니다. 12문항으로 주말 나들이와 짧은 여행 방식에서 드러나는 16가지 여행 유형을 확인합니다.",
     icon: Plane,
     href: "/tests/weekend-travel",
     color: "from-sky-500 to-blue-500",
@@ -2709,7 +2709,7 @@ export const ALL_TESTS: Test[] = [
     id: "weekend-balance",
     title: "⚖️ 주말 균형잡기",
     description:
-      "주말 균형잡기는 시간관리, 루틴 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+      "주말 균형잡기 테스트는 할 일과 쉬는 일을 어떻게 나누는지, 시간이 부족할 때 휴식, 약속, 집안일 중 무엇을 먼저 챙기는지를 봅니다. 12문항으로 주말 시간을 쓰는 기준에서 드러나는 16가지 주말 유형을 확인합니다.",
     icon: Scale,
     href: "/tests/weekend-balance",
     color: "from-emerald-500 to-teal-500",
@@ -2723,7 +2723,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "phone-notification",
     title: "🔔 알림 대하는 방식",
-    description: "알림 대하는 방식은 스마트폰, 습관 상황에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+    description: "알림 대하는 방식 테스트는 스마트폰 알림이 오면 바로 확인하는지, 모아서 보는지, 읽지 않은 알림이 쌓였을 때 어떻게 정리하는지를 봅니다. 12문항으로 알림 확인 습관에서 드러나는 16가지 디지털 알림 스타일을 확인합니다.",
     icon: Bell,
     href: "/tests/phone-notification",
     color: "from-blue-500 to-cyan-500",
@@ -2737,7 +2737,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "phone-battery",
     title: "🔋 배터리 관리",
-    description: "배터리 관리는 스마트폰 관리 장면에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+    description: "배터리 관리 테스트는 외출 전 배터리를 확인하는지, 카페에서 배터리가 간당간당할 때 어떻게 하는지, 저전력 모드와 충전기를 쓰는 방식을 봅니다. 12문항으로 스마트폰 배터리를 다루는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Zap,
     href: "/tests/phone-battery",
     color: "from-yellow-500 to-orange-500",
@@ -2752,7 +2752,7 @@ export const ALL_TESTS: Test[] = [
     id: "phone-storage",
     title: "💾 저장공간 관리",
     description:
-      "저장공간 관리는 스마트폰 관리 장면에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+      "저장공간 관리 테스트는 저장공간이 부족하다는 알림이 떴을 때, 쌓인 사진을 정리해야 할 때 무엇부터 지우고 무엇을 남기는지를 봅니다. 12문항으로 스마트폰 저장공간을 관리하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: HardDrive,
     href: "/tests/phone-storage",
     color: "from-green-500 to-emerald-500",
@@ -2766,7 +2766,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "phone-app-organization",
     title: "📱 앱 정리 방식",
-    description: "앱 정리 방식은 스마트폰 정리 장면에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+    description: "앱 정리 방식 테스트는 홈 화면 배치, 폴더 분류, 안 쓰는 앱을 지우는 시점, 앱이 너무 많아졌을 때의 대처를 봅니다. 12문항으로 스마트폰 앱을 관리하는 습관에서 드러나는 16가지 앱 관리 유형을 확인합니다.",
     icon: Grid,
     href: "/tests/phone-app-organization",
     color: "from-indigo-500 to-purple-500",
@@ -2780,7 +2780,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "phone-photo",
     title: "📸 사진 찍는 습관",
-    description: "사진 찍는 습관은 스마트폰 사용 장면에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+    description: "사진 찍는 습관 테스트는 카페의 예쁜 음료, 맛집 음식, 여행지 풍경, 단체 사진 앞에서 몇 장을 어떻게 찍는지, 찍은 뒤 무엇을 하는지를 봅니다. 12문항으로 스마트폰 촬영 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Camera,
     href: "/tests/phone-photo",
     color: "from-pink-500 to-rose-500",
@@ -2794,7 +2794,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "phone-social-media",
     title: "📱 SNS 사용 습관",
-    description: "SNS 사용 습관은 스마트폰 사용 장면에서 드러나는 관계 반응과 표현 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 약속, 대화, 배려 상황에서 드러나는 거리감과 소통 패턴을 16가지 결과로 정리합니다.",
+    description: "SNS 사용 습관 테스트는 올릴 사진을 고르는 방식, 피드를 스크롤하는 시간, 좋아요와 댓글을 남기는 기준, 사용 시간을 조절하는 방법을 봅니다. 12문항으로 SNS 소통 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: MessageSquare,
     href: "/tests/phone-social-media",
     color: "from-blue-500 to-cyan-500",
@@ -2808,7 +2808,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "phone-message",
     title: "💬 메시지 답장 스타일",
-    description: "메시지 답장 스타일은 스마트폰, 소통 상황에서 드러나는 관계 반응과 표현 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 약속, 대화, 배려 상황에서 드러나는 거리감과 소통 패턴을 16가지 결과로 정리합니다.",
+    description: "메시지 답장 스타일 테스트는 친구의 메시지에 얼마나 빨리 답하는지, 읽씹을 당했을 때, 여러 메시지가 쌓였을 때 어떻게 반응하는지를 봅니다. 12문항으로 메시지로 소통하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: MessageSquare,
     href: "/tests/phone-message",
     color: "from-purple-500 to-pink-500",
@@ -2822,7 +2822,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "phone-search",
     title: "🔍 검색 습관",
-    description: "검색 습관은 스마트폰 검색 장면에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+    description: "검색 습관 테스트는 맛집 정보가 궁금할 때 어떤 키워드로 찾는지, 여러 검색 결과를 어떻게 비교하는지, 찾은 정보를 저장하는 습관을 봅니다. 12문항으로 정보를 찾고 고르는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Search,
     href: "/tests/phone-search",
     color: "from-amber-500 to-orange-500",
@@ -2836,7 +2836,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "phone-payment",
     title: "💳 모바일 결제 스타일",
-    description: "모바일 결제 스타일은 스마트폰, 습관 상황에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+    description: "모바일 결제 스타일 테스트는 카페에서 어떤 결제 수단을 쓰는지, 결제 오류가 났을 때, 친구들과 나눠 낼 때, 새 결제 앱을 써 볼 때의 선택을 봅니다. 12문항으로 결제 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: CreditCard,
     href: "/tests/phone-payment",
     color: "from-emerald-500 to-teal-500",
@@ -2850,7 +2850,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "phone-backup",
     title: "☁️ 백업 습관",
-    description: "백업 습관은 스마트폰, 관리 상황에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+    description: "백업 습관 테스트는 여행 사진을 찍은 뒤 바로 백업하는지, 데이터를 잃어버렸을 때 어떻게 대처하는지, 백업 방법과 주기를 어떻게 정하는지를 봅니다. 12문항으로 데이터를 지키는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Cloud,
     href: "/tests/phone-backup",
     color: "from-sky-500 to-blue-500",
