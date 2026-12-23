@@ -63,8 +63,8 @@ const questions: QuizQuestion[] = [
   {
     id: 9,
     q: "아침 식사를 하다가 음식이 너무 짤 때",
-    a1: { text: "물을 많이 마시거나 반응한다", tags: ["E", "F"] },
-    a2: { text: "조용히 참고 먹는다", tags: ["I", "T"] },
+    a1: { text: "짜다고 웃으며 같이 먹는 사람에게 말한다", tags: ["E", "F"] },
+    a2: { text: "밥이나 물과 함께 먹어 간을 맞춘다", tags: ["I", "T"] },
   },
   {
     id: 10,
