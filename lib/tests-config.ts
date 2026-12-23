@@ -355,7 +355,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "travel-style",
     title: "🧳 여행 짐 스타일 테스트",
-    description: "여행 짐 스타일 테스트는 짐 싸기와 이동 준비 장면에서 드러나는 여행 준비와 이동 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 계획, 이동, 동행 상황에서 드러나는 여행 스타일과 에너지 사용 방식을 16가지 결과로 정리합니다.",
+    description: "여행 짐 스타일 테스트는 여행 준비를 언제 시작하는지, 옷과 비상약을 얼마나 챙기는지, 캐리어를 싸고 정리하는 방식을 봅니다. 12문항으로 짐 싸는 습관에 숨은 계획형과 즉흥형 사이의 여행 성향을 확인합니다.",
     icon: Plane,
     href: "/tests/travel-style",
     color: "from-cyan-500 to-indigo-600",
@@ -369,7 +369,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "phone-style",
     title: "📱 스마트폰 사용 습관 테스트",
-    description: "스마트폰 사용 습관 테스트는 휴대폰 선택 장면에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+    description: "스마트폰 사용 습관 테스트는 하루 중 스마트폰을 언제 어떻게 쓰는지, 연락과 콘텐츠, 정리 습관에서 어떤 선택을 하는지를 봅니다. 12문항으로 스마트폰을 대하는 태도에서 드러나는 16가지 사용 유형을 확인합니다.",
     icon: Smartphone,
     href: "/tests/phone-style",
     color: "from-violet-500 to-fuchsia-600",
@@ -384,7 +384,7 @@ export const ALL_TESTS: Test[] = [
     id: "phone-usage",
     title: "📱 스마트폰 사용 스타일",
     description:
-      "스마트폰 사용 스타일은 알림, 집중 상황에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+      "스마트폰 사용 스타일 테스트는 알림을 처리하는 방식, 앱 정리 습관, 집중을 방해하는 요인, 메시지로 소통하는 방식을 봅니다. 12문항으로 16가지 사용 유형을 나누고, 결과에 맞는 생산성 팁을 함께 제공합니다.",
     icon: Smartphone,
     href: "/tests/phone-usage",
     color: "from-blue-500 to-indigo-600",
@@ -398,7 +398,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-delivery",
     title: "🍕 배달 음식 선택 테스트",
-    description: "배달 음식 선택 테스트는 취향, 배달앱 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "배달 음식 선택 테스트는 배달 앱을 켜고 메뉴를 고르는 속도, 리뷰와 배달비를 따지는 방식, 같은 가게를 다시 시키는지를 봅니다. 12문항으로 즉흥형과 계획형, 도전형과 안정형 사이의 배달 습관을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/food-delivery",
     color: "from-red-500 to-orange-600",
@@ -412,7 +412,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "shopping-style",
     title: "🛍️ 쇼핑 스타일 성격 테스트",
-    description: "쇼핑 스타일 성격 테스트는 구매, 습관 상황에서 드러나는 구매 기준과 소비 판단을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 가격, 할인, 장바구니, 결제 전 고민에서 드러나는 소비 스타일을 16가지 결과로 정리합니다.",
+    description: "쇼핑 스타일 테스트는 세일 문구를 봤을 때, 장바구니에 담을 때, 결제 직전과 반품할 일이 생겼을 때의 선택을 봅니다. 12문항으로 계획형과 즉흥형, 실속형과 감성형 사이에서 나의 쇼핑 성향을 확인합니다.",
     icon: ShoppingBag,
     href: "/tests/shopping-style",
     color: "from-pink-500 to-rose-600",
@@ -455,7 +455,7 @@ export const ALL_TESTS: Test[] = [
     id: "evening-routine",
     title: "🌙 퇴근 후 루틴 테스트",
     description:
-      "퇴근 후 루틴 테스트는 저녁 시간과 퇴근 후 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+      "퇴근 후 루틴 테스트는 퇴근 직후 가장 먼저 하는 일, 운동과 집콕, 모임과 자기계발 중 무엇을 고르는지, 약속이 취소됐을 때의 반응을 봅니다. 12문항으로 퇴근 패턴을 16가지 유형으로 확인합니다.",
     icon: Moon,
     href: "/tests/evening-routine",
     color: "from-purple-500 to-pink-600",
@@ -490,7 +490,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "spending-style",
     title: "💰 소비 성향 테스트",
-    description: "소비 성향 테스트는 구매, 예산 상황에서 드러나는 구매 기준과 소비 판단을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 가격, 할인, 장바구니, 결제 전 고민에서 드러나는 소비 스타일을 16가지 결과로 정리합니다.",
+    description: "소비 성향 테스트는 계획 구매와 즉흥 지출, 할인에 반응하는 방식, 구독 서비스 관리, 예산을 지키는 습관을 봅니다. 12문항으로 돈을 쓰는 방식에서 드러나는 16가지 소비 유형과 유형별 절약 팁을 확인할 수 있습니다.",
     icon: ShoppingBag,
     href: "/tests/spending-style",
     color: "from-green-500 to-emerald-600",
@@ -504,7 +504,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "sleep-chronotype",
     title: "🌙 수면 크로노타입",
-    description: "수면 크로노타입은 리듬 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "수면 크로노타입 테스트는 아침형인지 저녁형인지, 집중이 잘 되는 시간대, 낮잠 습관과 카페인을 마시는 시점을 봅니다. 12문항으로 나의 수면 리듬을 16가지 유형으로 정리해 하루 일정을 짜는 데 참고할 수 있습니다.",
     icon: Moon,
     href: "/tests/sleep-chronotype",
     color: "from-indigo-500 to-purple-600",
@@ -532,7 +532,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "convenience-snack",
     title: "🏪 편의점 간식 루틴 테스트",
-    description: "편의점 간식 루틴 테스트는 신상품, 행사 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "편의점 간식 루틴 테스트는 편의점에 가는 이유, 신상품과 1+1 행사를 만났을 때, 전자레인지 메뉴를 고르는 방식, 둘이 갈 때의 선택을 봅니다. 12문항으로 사소한 간식 루틴에 드러나는 성향을 확인합니다.",
     icon: Store,
     href: "/tests/convenience-snack",
     color: "from-green-500 to-emerald-600",
@@ -546,7 +546,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cstore-routine",
     title: "🏬 편의점 루틴 테스트",
-    description: "편의점 루틴 테스트는 간편식, 원플러스원 상황에서 드러나는 구매 기준과 소비 판단을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 가격, 할인, 장바구니, 결제 전 고민에서 드러나는 소비 스타일을 16가지 결과로 정리합니다.",
+    description: "편의점 루틴 테스트는 편의점에 들어가 첫 동선을 어디로 잡는지, 음료와 도시락을 고르는 기준, 원플러스원과 신상 코너에서의 선택을 봅니다. 12문항으로 편의점에서 반복되는 나의 구매 루틴을 확인합니다.",
     icon: Store,
     href: "/tests/cstore-routine",
     color: "from-blue-500 to-cyan-600",
@@ -560,7 +560,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cvs-combo",
     title: "🛒 편의점 조합 스타일 테스트",
-    description: "편의점 조합 스타일 테스트는 야식, 간편식 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "편의점 조합 스타일 테스트는 시즌 한정 신상품을 보면 바로 사는지, 라벨에서 무엇을 보는지, 맛있는 조합을 찾았을 때와 품절일 때의 대처를 봅니다. 12문항으로 편의점 조합 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: ShoppingBag,
     href: "/tests/cvs-combo",
     color: "from-green-500 to-teal-600",
@@ -574,7 +574,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "kakao-reply-style",
     title: "💬 카톡 답장 스타일 테스트",
-    description: "카톡 답장 스타일 테스트는 메신저, 소통 상황에서 드러나는 관계 반응과 표현 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 약속, 대화, 배려 상황에서 드러나는 거리감과 소통 패턴을 16가지 결과로 정리합니다.",
+    description: "카톡 답장 스타일 테스트는 바쁠 때 온 메시지에 답하는 속도, 답장의 길이와 톤, 단체방이 시끄러울 때와 의견이 다를 때의 반응을 봅니다. 12문항으로 16가지 대화 유형과 실전 대화 팁, 잘 맞는 유형을 확인합니다.",
     icon: MessageSquare,
     href: "/tests/kakao-reply-style",
     color: "from-yellow-400 to-orange-500",
@@ -602,7 +602,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "lunch-decider",
     title: "🍱 회사 점심 뭐 먹지 테스트",
-    description: "회사 점심 뭐 먹지 테스트는 메뉴, 직장인 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "회사 점심 뭐 먹지 테스트는 점심 후보를 미리 정리하는지, 새 식당이 생기면 가 보는지, 줄이 길 때와 계산할 때 어떻게 하는지를 봅니다. 12문항으로 회사 점심을 정하는 방식에서 드러나는 의사결정 스타일을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/lunch-decider",
     color: "from-amber-500 to-orange-600",
@@ -757,7 +757,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "shower-habit",
     title: "🚿 샤워 습관 테스트",
-    description: "샤워 습관 테스트는 루틴, 일상 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "샤워 습관 테스트는 샤워 시간과 씻는 순서, 물 온도와 샤워 제품을 고르는 기준, 샤워를 마친 뒤의 루틴, 샤워 중 노래나 생각에 빠지는지를 봅니다. 12문항으로 매일 반복되는 샤워 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Droplets,
     href: "/tests/shower-habit",
     color: "from-blue-500 to-cyan-600",
@@ -771,7 +771,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "gift-wrapping",
     title: "🎁 포장지 뜯는 스타일 테스트",
-    description: "포장지 뜯는 스타일 테스트는 선물과 포장 확인 장면에서 드러나는 관계 반응과 표현 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 약속, 대화, 배려 상황에서 드러나는 거리감과 소통 패턴을 16가지 결과로 정리합니다.",
+    description: "포장지 뜯는 스타일 테스트는 선물 포장을 조심스럽게 여는지 단번에 뜯는지, 가위 같은 도구를 쓰는지, 뜯은 포장지를 어떻게 처리하는지를 봅니다. 12문항으로 선물을 여는 순간 드러나는 16가지 유형을 확인합니다.",
     icon: Gift,
     href: "/tests/gift-wrapping",
     color: "from-yellow-500 to-orange-600",
@@ -953,7 +953,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "door-closing",
     title: "🚪 문 닫는 스타일 테스트",
-    description: "문 닫는 스타일 테스트는 닫기, 잠금 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "문 닫는 스타일 테스트는 집을 나설 때 문을 잠글지 고민되는 순간, 여러 문을 닫아야 할 때, 문이 삐걱거릴 때 어떻게 하는지를 봅니다. 12문항으로 문을 닫고 잠그는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: DoorOpen,
     href: "/tests/door-closing",
     color: "from-purple-500 to-pink-600",
@@ -981,7 +981,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "sock-wearing",
     title: "🧦 양말 신는 스타일 테스트",
-    description: "양말 신는 스타일 테스트는 신기, 매칭 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "양말 신는 스타일 테스트는 아침에 양말을 고르는 기준, 색과 짝을 맞추는 방식, 신는 순서와 양말을 정리하는 습관을 봅니다. 12문항으로 매일 신는 양말 한 켤레에서 드러나는 16가지 유형을 확인합니다.",
     icon: Shirt,
     href: "/tests/sock-wearing",
     color: "from-yellow-500 to-orange-600",
@@ -995,7 +995,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "clothing-order",
     title: "👔 옷 입는 순서 테스트",
-    description: "옷 입는 순서 테스트는 입기, 조합 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "옷 입는 순서 테스트는 아침에 옷을 입는 순서와 속도, 옷을 고르는 기준과 조합 방식, 입고 난 뒤 확인하는 습관을 봅니다. 12문항으로 옷 입는 방식에서 드러나는 16가지 생활 유형을 확인합니다.",
     icon: Shirt,
     href: "/tests/clothing-order",
     color: "from-indigo-500 to-purple-600",
@@ -1009,7 +1009,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "subway-vs-bus",
     title: "🚇 지하철 vs 버스 선택 테스트",
-    description: "지하철 vs 버스 선택 테스트는 대중교통, 기준 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "지하철 vs 버스 선택 테스트는 출근길에 지하철과 버스 중 무엇을 타는지, 타기 전에 경로를 정하는지, 좌석을 고르는 기준을 봅니다. 12문항으로 지하철파와 버스파 사이에서 드러나는 16가지 이동 유형을 확인합니다.",
     icon: Plane,
     href: "/tests/subway-vs-bus",
     color: "from-sky-500 to-blue-600",
@@ -1037,7 +1037,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "laundry-habit",
     title: "🧺 세탁 습관 테스트",
-    description: "세탁 습관 테스트는 정리 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "세탁 습관 테스트는 빨래가 산더미처럼 쌓였을 때, 옷을 분류할 때, 시간이 부족할 때 어떻게 세탁하는지를 봅니다. 12문항으로 빨래를 모으고 돌리고 정리하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Droplets,
     href: "/tests/laundry-habit",
     color: "from-cyan-500 to-blue-600",
@@ -1065,7 +1065,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "water-drinking",
     title: "💧 물 마시는 습관 테스트",
-    description: "물 마시는 습관 테스트는 마시기 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "물 마시는 습관 테스트는 목이 많이 마를 때, 물이 너무 차가울 때, 하루 물 섭취 목표가 있을 때 어떻게 마시는지를 봅니다. 12문항으로 물 한 잔을 대하는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Droplets,
     href: "/tests/water-drinking",
     color: "from-blue-500 to-cyan-600",
@@ -1079,7 +1079,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "mirror-habit",
     title: "🪞 거울 보는 습관 테스트",
-    description: "거울 보는 습관 테스트는 보기 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "거울 보는 습관 테스트는 거울 앞을 지날 때 얼마나 자주 보는지, 거울을 보는 시간, 보고 나서 무엇을 확인하는지, 친구가 왜 보냐고 물을 때의 반응을 봅니다. 12문항으로 거울을 보는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Camera,
     href: "/tests/mirror-habit",
     color: "from-rose-500 to-pink-600",
