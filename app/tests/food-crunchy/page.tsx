@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Salad } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "아삭함을 좋아하는 정도와 방식으로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "아삭한 샐러드냐 부드러운 수프냐, 식감 취향으로 보는 아삭함 선호도 16유형"
 // Full description for Google/AI
-const fullDescription = "아삭함 선호도 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 아삭함 선호도 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "아삭함 선호도 테스트는 아삭한 샐러드와 부드러운 수프 중 무엇을 고르는지, 너무 딱딱할 때 어떻게 하는지, 아삭한 메뉴를 찾는 이유를 봅니다. 12문항으로 채소처럼 아삭한 식감을 좋아하는 정도에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-crunchy",

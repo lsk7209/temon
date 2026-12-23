@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Calendar } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "식당 예약 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "미리 예약할지 그냥 갈지, 꽉 찼을 때의 대처로 보는 식당 예약 스타일 16유형"
 // Full description for Google/AI
-const fullDescription = "식당 예약 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 식당 예약 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "식당 예약 스타일 테스트는 식당을 미리 예약하는지 그냥 가는지, 예약이 꽉 찼을 때와 취소해야 할 때, 예약한 식당이 기대와 다를 때의 반응을 봅니다. 12문항으로 외식 약속을 준비하는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "restaurant-reservation",

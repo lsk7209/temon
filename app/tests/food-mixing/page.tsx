@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { UtensilsCrossed } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식을 섞어 먹는 방식으로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "비빔밥을 고루 비빌지, 국밥에 밥을 말지, 섞어 먹기 습관으로 보는 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "음식 섞어 먹기 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 음식 섞어 먹기 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "음식 섞어 먹기 스타일 테스트는 비빔밥을 얼마나 고루 비비는지, 국밥에 밥을 말아 먹는지, 섞었더니 맛이 예상과 다를 때의 반응을 봅니다. 12문항으로 섞어 먹는 습관에서 드러나는 16가지 식사 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-mixing",
