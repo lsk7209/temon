@@ -1627,7 +1627,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "lunch-preference",
     title: "🍱 점심 식사 선호도 테스트",
-    description: "점심 식사 선호도 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "점심 식사 선호도 테스트는 점심 메뉴를 고르기 어려울 때, 새 메뉴를 발견했을 때, 양이 많아 다 못 먹을 때, 계산할 때의 선택을 봅니다. 12문항으로 바쁜 낮 시간의 한 끼를 고르는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/lunch-preference",
     color: "from-blue-500 via-indigo-500 to-purple-500",
@@ -1641,7 +1641,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "dinner-preference",
     title: "🌙 저녁 식사 선호도 테스트",
-    description: "저녁 식사 선호도 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "저녁 식사 선호도 테스트는 저녁 식당에서 메뉴를 고르기 어려울 때, 음식이 입에 맞지 않을 때, 친구가 합석하자고 할 때의 반응을 봅니다. 12문항으로 저녁 외식 자리에서 드러나는 16가지 식사 유형을 확인합니다.",
     icon: Moon,
     href: "/tests/dinner-preference",
     color: "from-purple-500 via-indigo-500 to-blue-500",
@@ -1655,7 +1655,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "snack-preference",
     title: "🍬 간식 선호도 테스트",
-    description: "간식 선호도 테스트는 식사, 습관 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "간식 선호도 테스트는 배가 고파 참을 수 없을 때, 냉장고가 비어 있을 때, 새로운 간식을 발견했을 때 어떻게 하는지를 봅니다. 12문항으로 간식을 고르고 먹는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Candy,
     href: "/tests/snack-preference",
     color: "from-pink-500 via-rose-500 to-red-500",
@@ -1669,7 +1669,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "midnight-snack",
     title: "🌙 야식 선호도 테스트",
-    description: "야식 선호도 테스트는 식사, 습관 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "야식 선호도 테스트는 늦은 밤 배가 고파 참기 힘들 때, 냉장고에 먹을 게 없을 때, 먹다가 배가 너무 부를 때의 선택을 봅니다. 12문항으로 야식을 시키고 먹는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Moon,
     href: "/tests/midnight-snack",
     color: "from-indigo-500 via-purple-500 to-pink-500",
@@ -1711,7 +1711,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-group",
     title: "👨‍👩‍👧‍👦 단체 식사 스타일 테스트",
-    description: "단체 식사 스타일 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "단체 식사 스타일 테스트는 여럿이 메뉴를 정하기 어려울 때, 자리가 시끄러울 때, 음식이 남을 때, 계산할 때 어떤 역할을 맡는지를 봅니다. 12문항으로 회식과 모임 식사에서 드러나는 16가지 유형을 확인합니다.",
     icon: Users,
     href: "/tests/meal-group",
     color: "from-violet-500 via-purple-500 to-fuchsia-500",
@@ -1725,7 +1725,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-etiquette",
     title: "🍽️ 식사 예절 스타일 테스트",
-    description: "식사 예절 스타일 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "식사 예절 스타일 테스트는 식사 중 젓가락을 떨어뜨렸을 때, 음식을 흘렸을 때, 핸드폰이 울렸을 때 어떻게 반응하는지를 봅니다. 12문항으로 함께 먹는 자리에서 드러나는 16가지 식사 매너 유형을 확인합니다.",
     icon: HandHeart,
     href: "/tests/meal-etiquette",
     color: "from-emerald-500 via-teal-500 to-cyan-500",
@@ -1739,7 +1739,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-cleanup",
     title: "🧹 식사 후 정리 스타일 테스트",
-    description: "식사 후 정리 스타일 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "식사 후 정리 스타일 테스트는 설거지가 쌓였을 때 바로 하는지 미루는지, 정리하는 순서, 같이 사는 사람과 정리를 나누는 방식을 봅니다. 12문항으로 식사 뒤 뒷정리 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Sparkles,
     href: "/tests/meal-cleanup",
     color: "from-rose-500 via-pink-500 to-fuchsia-500",
@@ -2330,7 +2330,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "morning-shower",
     title: "🚿 아침 샤워 습관",
-    description: "아침 샤워 습관은 아침 루틴 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "아침 샤워 습관 테스트는 샤워 제품과 물 온도를 고르는 방식, 샤워 시간, 샤워 중 노래를 부르거나 생각에 잠기는지를 봅니다. 12문항으로 하루를 여는 샤워 루틴에서 드러나는 16가지 아침 유형을 확인합니다.",
     icon: Droplets,
     href: "/tests/morning-shower",
     color: "from-blue-500 to-cyan-500",
@@ -2344,7 +2344,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "morning-outfit",
     title: "👔 아침 옷 고르기",
-    description: "아침 옷 고르기는 패션, 루틴 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "아침 옷 고르기 테스트는 날씨와 조합을 어떻게 따지는지, 입을 옷이 다 빨래통에 있을 때, 입고 나서 마음에 안 들 때 어떻게 하는지를 봅니다. 12문항으로 편안함과 스타일 사이에서 옷을 고르는 16가지 유형을 확인합니다.",
     icon: Shirt,
     href: "/tests/morning-outfit",
     color: "from-pink-500 to-purple-500",
@@ -2358,7 +2358,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "morning-breakfast",
     title: "🍳 아침 식사 스타일",
-    description: "아침 식사 스타일은 습관, 루틴 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "아침 식사 스타일 테스트는 아침 시간이 부족할 때 식사를 챙기는지 건너뛰는지, 어디서 무엇을 먹는지, 먹으면서 무엇을 하는지를 봅니다. 12문항으로 바쁜 아침에 끼니를 해결하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/morning-breakfast",
     color: "from-yellow-500 to-orange-500",
@@ -2372,7 +2372,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "morning-commute",
     title: "🚇 출근길 습관",
-    description: "출근길 습관은 교통, 루틴 상황에서 드러나는 업무 습관과 협업 반응을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일 처리 순서, 커뮤니케이션 방식, 마감 대응에서 드러나는 업무 스타일을 16가지 결과로 정리합니다.",
+    description: "출근길 습관 테스트는 지하철 빈자리가 보였을 때, 버스를 놓쳤을 때, 지각할 것 같을 때, 교통이 막힐 때의 반응을 봅니다. 12문항으로 출근길 이동 시간을 보내는 방식에서 드러나는 16가지 출근 유형을 확인합니다.",
     icon: Building2,
     href: "/tests/morning-commute",
     color: "from-indigo-500 to-blue-500",
@@ -2386,7 +2386,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "morning-phone",
     title: "📱 아침 핸드폰 체크",
-    description: "아침 핸드폰 체크는 스마트폰, 습관 상황에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+    description: "아침 핸드폰 체크 테스트는 일어나자마자 핸드폰부터 보는지, 읽지 않은 메시지와 알림이 많을 때 무엇부터 확인하는지, 아침에 어떤 앱을 여는지를 봅니다. 12문항으로 아침 디지털 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Smartphone,
     href: "/tests/morning-phone",
     color: "from-purple-500 to-pink-500",
@@ -2414,7 +2414,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "morning-rush",
     title: "⏰ 아침 바쁠 때 대처",
-    description: "아침 바쁠 때 대처는 시간관리, 스트레스 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "아침 바쁠 때 대처 테스트는 늦잠을 잤을 때 빠르게 준비하는지, 우선순위부터 정하는지, 예상치 못한 일이 생기면 즉흥적으로 대처하는지를 봅니다. 12문항으로 바쁜 아침을 넘기는 16가지 시간관리 유형을 확인합니다.",
     icon: Timer,
     href: "/tests/morning-rush",
     color: "from-red-500 to-pink-500",
@@ -2428,7 +2428,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "morning-mood",
     title: "😊 아침 기분 관리",
-    description: "아침 기분 관리는 심리, 루틴 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "아침 기분 관리 테스트는 아침부터 기분이 안 좋을 때 어떻게 전환하는지, 좋은 일이 생겼을 때 어떻게 표현하는지, 컨디션을 챙기는 루틴을 봅니다. 12문항으로 16가지 아침 기분 유형과 나에게 맞는 하루 시작 방식을 확인합니다.",
     icon: Heart,
     href: "/tests/morning-mood",
     color: "from-pink-500 to-rose-500",
@@ -2442,7 +2442,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "evening-wind-down",
     title: "🌙 저녁 휴식 방식",
-    description: "저녁 휴식 방식은 루틴, 힐링 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "저녁 휴식 방식 테스트는 퇴근 후 집에 도착해 가장 먼저 하는 일, 피곤한 저녁을 보내는 장소와 방법, 쉬고 난 뒤의 기분을 봅니다. 12문항으로 하루를 마무리하며 에너지를 회복하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Moon,
     href: "/tests/evening-wind-down",
     color: "from-indigo-500 to-purple-500",
@@ -2456,7 +2456,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "evening-meal",
     title: "🍽️ 저녁 식사 스타일",
-    description: "저녁 식사 스타일은 저녁 루틴 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "저녁 식사 스타일 테스트는 저녁 메뉴를 미리 정하는지 그때 고르는지, 혼밥과 외식 중 무엇을 선호하는지, 먹고 난 뒤 디저트를 챙기는지를 봅니다. 12문항으로 하루를 마치는 식사 방식에서 드러나는 16가지 저녁 식사 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/evening-meal",
     color: "from-orange-500 to-red-500",
@@ -2470,7 +2470,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "evening-entertainment",
     title: "📺 저녁 오락 선택",
-    description: "저녁 오락 선택은 저녁 루틴 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "저녁 오락 선택 테스트는 저녁에 뭘 볼지 고민될 때, 보던 드라마가 끝났을 때, 보던 것이 재미없을 때 어떻게 고르는지를 봅니다. 12문항으로 퇴근 후 여가 콘텐츠를 즐기는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Play,
     href: "/tests/evening-entertainment",
     color: "from-violet-500 to-purple-500",
@@ -2498,7 +2498,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "evening-work",
     title: "💼 저녁 업무 처리",
-    description: "저녁 업무 처리는 시간관리, 루틴 상황에서 드러나는 업무 습관과 협업 반응을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일 처리 순서, 커뮤니케이션 방식, 마감 대응에서 드러나는 업무 스타일을 16가지 결과로 정리합니다.",
+    description: "저녁 업무 처리 테스트는 퇴근 후에도 업무를 해야 할 때, 일이 쌓였을 때, 새 업무가 생겼을 때 어떻게 처리하고 마무리하는지를 봅니다. 12문항으로 저녁 시간과 일을 나누는 방식에서 드러나는 16가지 업무 유형을 확인합니다.",
     icon: Laptop,
     href: "/tests/evening-work",
     color: "from-slate-500 to-gray-500",
@@ -2512,7 +2512,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "evening-exercise",
     title: "💪 저녁 운동 습관",
-    description: "저녁 운동 습관은 건강, 루틴 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "저녁 운동 습관 테스트는 저녁에 운동할지 고민될 때의 결정, 운동 장소와 강도, 운동이 힘들 때와 운동 후 배가 고플 때의 대처를 봅니다. 12문항으로 저녁 운동을 이어 가는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Flame,
     href: "/tests/evening-exercise",
     color: "from-red-500 to-orange-500",
@@ -2526,7 +2526,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "evening-snack",
     title: "🍪 저녁 간식 선택",
-    description: "저녁 간식 선택은 저녁 루틴 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "저녁 간식 선택 테스트는 저녁에 출출할 때 무엇을 먹는지, 간식을 고르는 기준과 먹는 장소, 새로운 간식을 시도하는 태도를 봅니다. 12문항으로 저녁 간식 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Cookie,
     href: "/tests/evening-snack",
     color: "from-yellow-500 to-amber-500",
@@ -2540,7 +2540,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "evening-cleaning",
     title: "🧹 저녁 정리 습관",
-    description: "저녁 정리 습관은 저녁 루틴 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "저녁 정리 습관 테스트는 하루를 마치며 집을 정리하는지 미루는지, 정리가 쌓였을 때 무엇부터 하는지, 정리를 어디까지 하고 끝내는지를 봅니다. 12문항으로 저녁 정리 방식에서 드러나는 16가지 생활 유형을 확인합니다.",
     icon: Recycle,
     href: "/tests/evening-cleaning",
     color: "from-teal-500 to-cyan-500",
@@ -2554,7 +2554,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "evening-sleep-prep",
     title: "🌙 잠들기 전 준비",
-    description: "잠들기 전 준비는 저녁, 수면 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "잠들기 전 준비 테스트는 자기 전 루틴을 정해 두는지, 잠자리 환경을 어떻게 준비하는지, 잠들기 직전에 무엇을 하는지를 봅니다. 12문항으로 하루를 끝내고 잠자리에 드는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Bed,
     href: "/tests/evening-sleep-prep",
     color: "from-indigo-500 to-purple-500",
@@ -2568,7 +2568,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "evening-reflection",
     title: "📖 저녁 하루 돌아보기",
-    description: "저녁 하루 돌아보기는 성찰, 계획 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "저녁 하루 돌아보기 테스트는 하루를 어떻게 평가하는지, 내일 계획을 세우는지, 하루를 돌아볼 때 어떤 감정이 먼저 드는지를 봅니다. 12문항으로 저녁 성찰 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: BookOpen,
     href: "/tests/evening-reflection",
     color: "from-rose-500 to-pink-500",
