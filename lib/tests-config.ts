@@ -1317,7 +1317,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-creamy",
     title: "🍰 부드러움 선호도 테스트",
-    description: "부드러움 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "부드러움 선호도 테스트는 크림 파스타와 바삭한 치킨 중 무엇을 고르는지, 너무 부드러워 밋밋하게 느껴질 때 어떻게 하는지를 봅니다. 12문항으로 크림처럼 부드러운 식감을 좋아하는 정도에서 드러나는 16가지 유형을 확인합니다.",
     icon: Cake,
     href: "/tests/food-creamy",
     color: "from-purple-500 to-pink-500",
@@ -1331,7 +1331,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-crunchy",
     title: "🥗 아삭함 선호도 테스트",
-    description: "아삭함 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "아삭함 선호도 테스트는 아삭한 샐러드와 부드러운 수프 중 무엇을 고르는지, 너무 딱딱할 때 어떻게 하는지, 아삭한 메뉴를 찾는 이유를 봅니다. 12문항으로 채소처럼 아삭한 식감을 좋아하는 정도에서 드러나는 16가지 유형을 확인합니다.",
     icon: Salad,
     href: "/tests/food-crunchy",
     color: "from-green-500 to-teal-500",
@@ -1345,7 +1345,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-portion",
     title: "🍽️ 음식 양 선호도 테스트",
-    description: "음식 양 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 양 선호도 테스트는 큰 사이즈와 작은 사이즈 중 무엇을 고르는지, 양이 예상보다 많을 때 남기는지 끝까지 먹는지, 친구와 나눠 먹는지를 봅니다. 12문항으로 음식 양을 정하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/food-portion",
     color: "from-indigo-500 to-purple-500",
@@ -1359,7 +1359,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-plating",
     title: "🎨 음식 접시 배치 스타일 테스트",
-    description: "음식 접시 배치 스타일 테스트는 플레이팅, 통해 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 접시 배치 스타일 테스트는 접시에 음식을 담다가 그릇이 모자랄 때, 시간이 부족할 때, 담다가 망쳤을 때 어떻게 하는지를 봅니다. 12문항으로 음식을 접시에 나눠 담는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Palette,
     href: "/tests/food-plating",
     color: "from-violet-500 to-fuchsia-500",
@@ -1373,7 +1373,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-garnishing-style",
     title: "🌿 음식 장식 선호도 테스트",
-    description: "음식 장식 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 장식 선호도 테스트는 장식 재료가 없을 때, 시간이 부족할 때, 배가 너무 고플 때 장식을 하고 먹는지 생략하는지를 봅니다. 12문항으로 음식을 꾸미는 데 들이는 정성에서 드러나는 16가지 장식 취향을 확인합니다.",
     icon: Sprout,
     href: "/tests/food-garnishing-style",
     color: "from-emerald-500 to-teal-500",
@@ -1387,7 +1387,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-color-preference",
     title: "🌈 음식 색상 선호도 테스트",
-    description: "음식 색상 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 색상 선호도 테스트는 밝은 색 음식과 어두운 색 음식 중 무엇에 손이 가는지, 음식 색이 예상과 다를 때 어떻게 반응하는지를 봅니다. 12문항으로 눈으로 먼저 음식을 고르는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Palette,
     href: "/tests/food-color-preference",
     color: "from-pink-500 via-purple-500 to-blue-500",
@@ -1401,7 +1401,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-aroma",
     title: "🌸 음식 향 선호도 테스트",
-    description: "음식 향 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 향 선호도 테스트는 진한 향과 은은한 향 중 어떤 음식을 고르는지, 향이 예상과 다를 때 어떻게 반응하는지, 향으로 메뉴를 정하는지를 봅니다. 12문항으로 향을 기준으로 음식을 고르는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Sparkles,
     href: "/tests/food-aroma",
     color: "from-rose-500 via-pink-500 to-purple-500",
@@ -1417,7 +1417,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-mixing",
     title: "🍽️ 음식 섞어 먹기 스타일 테스트",
-    description: "음식 섞어 먹기 스타일 테스트는 식사, 습관 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 섞어 먹기 스타일 테스트는 비빔밥을 얼마나 고루 비비는지, 국밥에 밥을 말아 먹는지, 섞었더니 맛이 예상과 다를 때의 반응을 봅니다. 12문항으로 섞어 먹는 습관에서 드러나는 16가지 식사 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/food-mixing",
     color: "from-indigo-500 via-purple-500 to-pink-500",
@@ -1837,7 +1837,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-label",
     title: "🏷️ 식품 라벨 확인 스타일 테스트",
-    description: "식품 라벨 확인 스타일 테스트는 건강, 정보 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "식품 라벨 확인 스타일 테스트는 마트에서 식품을 고를 때 라벨을 읽는지, 성분과 칼로리, 원산지 중 무엇을 먼저 보는지, 시간이 부족할 때 어떻게 하는지를 봅니다. 12문항으로 라벨을 읽는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: FileText,
     href: "/tests/food-label",
     color: "from-blue-500 to-cyan-500",
@@ -1851,7 +1851,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-storage",
     title: "❄️ 음식 보관 스타일 테스트",
-    description: "음식 보관 스타일 테스트는 냉장고, 정리 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 보관 스타일 테스트는 냉장고를 얼마나 자주 정리하는지, 음식을 용기에 옮겨 담는지, 유통기한을 확인하는 습관을 봅니다. 12문항으로 냉장고 정리와 보관 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Snowflake,
     href: "/tests/food-storage",
     color: "from-cyan-500 to-blue-500",
@@ -1865,7 +1865,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-reheating",
     title: "🔥 음식 재가열 스타일 테스트",
-    description: "음식 재가열 스타일 테스트는 전자레인지, 데우기 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 재가열 스타일 테스트는 남은 음식을 전자레인지와 가스레인지 중 무엇으로 데우는지, 시간을 어떻게 맞추는지, 한 번에 데울지 나눠 데울지를 봅니다. 12문항으로 남은 음식을 다시 먹는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Flame,
     href: "/tests/food-reheating",
     color: "from-orange-500 to-red-500",
@@ -1879,7 +1879,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-seasoning",
     title: "🧂 양념 사용 스타일 테스트",
-    description: "양념 사용 스타일 테스트는 조미료, 취향 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "양념 사용 스타일 테스트는 요리에 넣을 양념의 양을 정하는 방식, 여러 양념을 섞어 쓰는지, 새로운 양념을 시도하는지를 봅니다. 12문항으로 양념을 고르고 쓰는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: ChefHat,
     href: "/tests/food-seasoning",
     color: "from-amber-500 to-yellow-500",
@@ -1893,7 +1893,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-garnishing",
     title: "🌿 음식 장식 스타일 테스트",
-    description: "음식 장식 스타일 테스트는 플레이팅, 미식 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 장식 스타일 테스트는 음식을 화려하게 꾸미는지 심플하게 마무리하는지, 장식 방법과 기준을 어떻게 정하는지, 시간이 부족할 때의 선택을 봅니다. 12문항으로 음식을 꾸미는 취향에서 드러나는 16가지 유형을 확인합니다.",
     icon: Sprout,
     href: "/tests/food-garnishing",
     color: "from-green-500 to-emerald-500",
@@ -1907,7 +1907,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-ordering",
     title: "📱 주문 방식 테스트",
-    description: "주문 방식 테스트는 직접, 선호 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "주문 방식 테스트는 식당에서 앱 주문과 직접 주문 중 무엇을 선호하는지, 메뉴를 미리 정하는지 메뉴판을 보고 고르는지를 봅니다. 12문항으로 메뉴 선택 속도와 소통 방식에서 드러나는 16가지 주문 스타일을 확인합니다.",
     icon: Smartphone,
     href: "/tests/food-ordering",
     color: "from-indigo-500 to-purple-500",
@@ -1921,7 +1921,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-review",
     title: "⭐ 음식 리뷰 작성 스타일 테스트",
-    description: "음식 리뷰 작성 스타일 테스트는 공유, 16 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 리뷰 작성 스타일 테스트는 맛집에서 식사를 마친 뒤 리뷰를 남기는지, 무엇을 얼마나 자세히 쓰는지, 쓴 리뷰를 친구와 공유하는지를 봅니다. 12문항으로 리뷰를 쓰는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Star,
     href: "/tests/food-review",
     color: "from-yellow-500 to-orange-500",
@@ -2133,7 +2133,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "market-choice",
     title: "🏪 시장 선택 스타일 테스트",
-    description: "시장 선택 스타일 테스트는 구매와 선택 장면에서 드러나는 구매 기준과 소비 판단을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 가격, 할인, 장바구니, 결제 전 고민에서 드러나는 소비 스타일을 16가지 결과로 정리합니다.",
+    description: "시장 선택 스타일 테스트는 전통 시장과 대형마트 중 어디로 가는지, 상인과 흥정하는지, 계획에 없던 물건을 발견했을 때의 반응을 봅니다. 12문항으로 장을 보러 갈 곳을 고르는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Store,
     href: "/tests/market-choice",
     color: "from-orange-500 via-amber-500 to-yellow-500",
@@ -2147,7 +2147,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "store-choice",
     title: "🏬 매장 선택 스타일 테스트",
-    description: "매장 선택 스타일 테스트는 구매와 선택 장면에서 드러나는 구매 기준과 소비 판단을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 가격, 할인, 장바구니, 결제 전 고민에서 드러나는 소비 스타일을 16가지 결과로 정리합니다.",
+    description: "매장 선택 스타일 테스트는 새 매장을 발견했을 때 들어가 보는지, 단골 매장을 정해 두는지, 매장이 붐빌 때 어떻게 하는지를 봅니다. 12문항으로 어디서 살지 정하는 기준에서 드러나는 16가지 유형을 확인합니다.",
     icon: Building2,
     href: "/tests/store-choice",
     color: "from-purple-500 via-pink-500 to-rose-500",
@@ -2161,7 +2161,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "online-food",
     title: "💻 온라인 음식 주문 스타일 테스트",
-    description: "온라인 음식 주문 스타일 테스트는 구매와 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "온라인 음식 주문 스타일 테스트는 주문 사이트를 고르는 기준, 메뉴와 옵션 선택, 배송 시간을 따지는 방식, 주문 뒤 바꾸고 싶을 때의 반응을 봅니다. 12문항으로 온라인으로 음식을 사는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Laptop,
     href: "/tests/online-food",
     color: "from-blue-500 via-indigo-500 to-purple-500",
@@ -2175,7 +2175,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-delivery-app",
     title: "📱 배달 앱 사용 스타일 테스트",
-    description: "배달 앱 사용 스타일 테스트는 구매와 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "배달 앱 사용 스타일 테스트는 배달 앱을 얼마나 자주 켜는지, 할인 쿠폰과 새 가게를 발견했을 때, 주문을 취소하고 싶을 때 어떻게 하는지를 봅니다. 12문항으로 배달 앱을 쓰는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Smartphone,
     href: "/tests/food-delivery-app",
     color: "from-cyan-500 via-teal-500 to-emerald-500",
@@ -2189,7 +2189,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "restaurant-reservation",
     title: "📅 식당 예약 스타일 테스트",
-    description: "식당 예약 스타일 테스트는 구매와 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "식당 예약 스타일 테스트는 식당을 미리 예약하는지 그냥 가는지, 예약이 꽉 찼을 때와 취소해야 할 때, 예약한 식당이 기대와 다를 때의 반응을 봅니다. 12문항으로 외식 약속을 준비하는 16가지 유형을 확인합니다.",
     icon: Calendar,
     href: "/tests/restaurant-reservation",
     color: "from-red-500 via-rose-500 to-pink-500",
@@ -2203,7 +2203,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "restaurant-menu",
     title: "📋 메뉴 선택 스타일 테스트",
-    description: "메뉴 선택 스타일 테스트는 구매와 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "메뉴 선택 스타일 테스트는 메뉴판을 받자마자 고르는지, 직원 추천을 따르는지, 단골 메뉴와 신메뉴 중 무엇을 택하는지를 봅니다. 12문항으로 식당에서 메뉴를 정하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: FileText,
     href: "/tests/restaurant-menu",
     color: "from-violet-500 via-purple-500 to-fuchsia-500",
@@ -2245,7 +2245,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "restaurant-price",
     title: "💰 가격대 선호도 테스트",
-    description: "가격대 선호도 테스트는 구매와 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "가격대 선호도 테스트는 메뉴 가격이 예상보다 비쌀 때, 비싸지만 평이 좋은 식당을 두고 고민할 때, 친구들이 비싼 식당을 고를 때의 반응을 봅니다. 12문항으로 외식 가격을 대하는 기준에서 드러나는 16가지 유형을 확인합니다.",
     icon: DollarSign,
     href: "/tests/restaurant-price",
     color: "from-yellow-500 via-amber-500 to-orange-500",
@@ -2259,7 +2259,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-budget",
     title: "💳 음식 예산 관리 스타일 테스트",
-    description: "음식 예산 관리 스타일 테스트는 구매와 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 예산 관리 스타일 테스트는 한 달 식비를 정해 두는지, 예산을 넘을 것 같을 때, 예상 못 한 외식 지출이 생겼을 때 어떻게 하는지를 봅니다. 12문항으로 식비를 관리하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Wallet,
     href: "/tests/food-budget",
     color: "from-green-500 via-emerald-500 to-teal-500",
@@ -2273,7 +2273,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-sale",
     title: "🏷️ 할인 상품 선택 스타일 테스트",
-    description: "할인 상품 선택 스타일 테스트는 구매와 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "할인 상품 선택 스타일 테스트는 마트에서 할인 스티커와 1+1 상품을 봤을 때, 유통기한이 임박한 할인 상품, 평소 안 먹던 할인 상품 앞에서의 선택을 봅니다. 12문항으로 할인에 반응하는 16가지 유형을 확인합니다.",
     icon: Tag,
     href: "/tests/food-sale",
     color: "from-pink-500 via-rose-500 to-red-500",
@@ -2288,7 +2288,7 @@ export const ALL_TESTS: Test[] = [
     id: "food-new",
     title: "✨ 신상품 시도 스타일 테스트",
     description:
-      "신상품 시도 스타일 테스트는 모험, 트렌드 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+      "신상품 시도 스타일 테스트는 마트에서 처음 보는 신상품을 바로 사는지, 평을 확인하고 사는지, 기대와 달랐을 때 어떻게 반응하는지를 봅니다. 12문항으로 새로운 음식에 도전하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Sparkles,
     href: "/tests/food-new",
     color: "from-purple-500 via-pink-500 to-rose-500",
