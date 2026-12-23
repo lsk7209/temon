@@ -56,7 +56,7 @@ const ResultSchema = z.object({
   label: z.string().min(1),
   summary: z.string().min(1),
   traits: z.array(z.string()).min(1),
-  presets: z.record(z.array(z.string())).optional(),
+  presets: z.record(z.string(), z.array(z.string())).optional(),
   pitfalls: z.array(z.string()).optional(),
   recommend: z.array(z.string()).optional(),
 });
