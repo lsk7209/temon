@@ -62,8 +62,8 @@ const questions: QuizQuestion[] = [
   },
   {
     id: 9,
-    q: "선물 포장지를 뜯을 때",
-    a1: { text: "혼자 조용히 뜯는다", tags: ["I"] },
+    q: "여러 사람 앞에서 선물을 받았을 때",
+    a1: { text: "나중에 혼자 조용히 뜯는다", tags: ["I"] },
     a2: { text: "사람들과 함께 분위기를 띄운다", tags: ["E"] },
   },
   {

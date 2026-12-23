@@ -32,7 +32,7 @@ const questions: QuizQuestion[] = [
   },
   {
     id: 4,
-    q: "주말에 계획을 세울 때",
+    q: "주말 약속을 잡을 때",
     a1: { text: "혼자 조용히 세운다", tags: ["I", "S"] },
     a2: { text: "사람들과 함께 세운다", tags: ["E", "N"] },
   },

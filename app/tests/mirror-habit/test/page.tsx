@@ -80,9 +80,9 @@ const questions: QuizQuestion[] = [
   },
   {
     id: 12,
-    q: "거울을 보는 이유를 생각할 때",
-    a1: { text: "의미와 특별함을 위해 본다", tags: ["N"] },
-    a2: { text: "실용성과 효율을 위해 본다", tags: ["S"] },
+    q: "새 거울을 고를 때",
+    a1: { text: "특별한 디자인을 고른다", tags: ["N"] },
+    a2: { text: "크기와 쓰임새를 보고 고른다", tags: ["S"] },
   },
 ]
 
