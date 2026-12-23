@@ -174,7 +174,7 @@ export default function ChairSittingIntro() {
               summary="의자 앉는 스타일 테스트는 의자 테스트, 앉는 자세 테스트, 자리 선택 테스트를 찾는 검색 의도에 맞춘 무료 성향 테스트입니다. 자세, 자리 위치, 편안함과 집중 기준을 바탕으로 16가지 앉는 방식 유형을 보여줍니다."
               guides={gscGuides}
               relatedLinks={[
-                { href: "/tests/desk-organization", label: "책상 정리 테스트" },
+                { href: "/tests/bag-organizing", label: "가방 정리 테스트" },
                 { href: "/tests/study-mbti", label: "공부 스타일 테스트" },
                 { href: "/tests/commute-style", label: "출근길 스타일 테스트" },
               ]}

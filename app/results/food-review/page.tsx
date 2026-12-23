@@ -392,10 +392,10 @@ function ResultContent() {
               <h2 className="text-2xl font-bold">다른 테스트도 해보세요!</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <Button size="lg" variant="secondary" className="h-auto py-4 bg-white/20 hover:bg-white/30 text-white border-white/30" asChild>
-                  <Link href="/tests/food-recipe"><div className="text-left w-full"><div className="text-2xl mb-1">📖</div><div className="font-semibold">레시피 활용 스타일</div></div><ArrowRight className="ml-auto h-5 w-5" /></Link>
+                  <Link href="/tests/cooking-recipe"><div className="text-left w-full"><div className="text-2xl mb-1">📖</div><div className="font-semibold">레시피 사용 스타일</div></div><ArrowRight className="ml-auto h-5 w-5" /></Link>
                 </Button>
                 <Button size="lg" variant="secondary" className="h-auto py-4 bg-white/20 hover:bg-white/30 text-white border-white/30" asChild>
-                  <Link href="/tests/food-subscription"><div className="text-left w-full"><div className="text-2xl mb-1">📦</div><div className="font-semibold">식품 구독 서비스</div></div><ArrowRight className="ml-auto h-5 w-5" /></Link>
+                  <Link href="/tests/food-delivery-app"><div className="text-left w-full"><div className="text-2xl mb-1">🛵</div><div className="font-semibold">배달 앱 사용 스타일</div></div><ArrowRight className="ml-auto h-5 w-5" /></Link>
                 </Button>
               </div>
               <Button size="lg" variant="secondary" className="w-full bg-white/20 hover:bg-white/30 text-white border-white/30" asChild>
