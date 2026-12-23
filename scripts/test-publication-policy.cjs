@@ -73,10 +73,18 @@ for (const name of ["app/sitemap.xml/route.ts", "app/feed.xml/route.ts", "app/rs
 assert.match(read("app/tests/[testId]/page.tsx"), /isNoindexTest\(test\.slug\)[\s\S]*?googleBot: \{ index: false/);
 
 const metadataSource = read("lib/quiz-seo-utils.ts").split("export function generateUniqueTestMetadata(config: {")[1].split("}): Metadata {")[1];
-const buildMetadata = Function("inferTestIntent", "buildQuizTitle", "siteName",
-  "return function(config) {" + metadataSource)(() => "성향", (s) => s, "테몬");
+const trimSource = read("lib/quiz-seo-utils.ts").match(/export function trimAtBoundary\(text: string, max: number\): string \{([\s\S]*?)\n\}\n/)[1];
+const trimAtBoundary = Function("text", "max", trimSource);
+const buildMetadata = Function("inferTestIntent", "buildQuizTitle", "siteName", "trimAtBoundary",
+  "return function(config) {" + metadataSource)(() => "성향", (s) => s, "테몬", trimAtBoundary);
 const d = buildMetadata({ testName: "긴 테스트", testCategory: "성격", testDescription: "생각하는 방식",
   canonical: "/tests/example", keywords: "", questionCount: 25, avgMinutes: 8, resultTypeCount: 4 });
 assert.match(d.openGraph.description, /25문항.*8분.*4가지/);
 assert.doesNotMatch(d.openGraph.description, /12문항|16가지/);
+assert.doesNotMatch(d.openGraph.description, /로 알아보는/);
+const long = buildMetadata({ testName: "긴 테스트", testCategory: "성격",
+  testDescription: "탕수육 부먹 찍먹 심리테스트는 탕수육, 부먹 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인해요.",
+  canonical: "/tests/example", keywords: "", questionCount: 12, avgMinutes: 3, resultTypeCount: 16 });
+assert.ok(long.description.length <= 80, "meta description stays within 80 chars");
+assert.match(long.description, /살펴봅니다\.$/, "meta description ends at a sentence boundary");
 console.log("PASS publication policy: due/draft/archived/noindex, static date, metadata counts, SQLite=" + Boolean(SQLite));

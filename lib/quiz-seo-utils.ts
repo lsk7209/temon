@@ -550,6 +550,25 @@ export function generateResultPageMetadata(config: {
  * Generate unique title and description for test pages
  * Prevents duplicate title/description issues in Naver Webmaster Tools
  */
+/**
+ * Trim text to at most `max` characters without cutting a word in half.
+ * Prefers the last sentence end that keeps at least half the budget, then the last space.
+ */
+export function trimAtBoundary(text: string, max: number): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const window = clean.slice(0, max);
+  let sentenceEnd = -1;
+  for (const match of window.matchAll(/[.!?。](?=\s|$)/g)) {
+    sentenceEnd = (match.index ?? -1) + 1;
+  }
+  if (sentenceEnd >= Math.floor(max / 2)) return clean.slice(0, sentenceEnd);
+  const room = clean.slice(0, max - 1);
+  const lastSpace = room.lastIndexOf(" ");
+  const cut = lastSpace >= Math.floor(max / 2) ? room.slice(0, lastSpace) : room;
+  return `${cut.replace(/[\s,·:;]+$/, "")}…`;
+}
+
 export function generateUniqueTestMetadata(config: {
   testName: string;
   questionCount: number;
@@ -567,11 +586,8 @@ export function generateUniqueTestMetadata(config: {
   const intent = inferTestIntent(config.testName, config.testCategory);
   const uniqueTitle = buildQuizTitle(config.testName, intent);
 
-  // Naver 최적화: 80자 이하 설명
-  let shortDescription = config.testDescription;
-  if (shortDescription.length > 80) {
-    shortDescription = shortDescription.substring(0, 77) + "...";
-  }
+  // Naver 최적화: 80자 이하 설명. 단어 중간에서 끊기지 않게 문장/어절 경계에서 자른다.
+  const shortDescription = trimAtBoundary(config.testDescription, 80);
 
   // Fixed copy can misstate counts for DB-backed quizzes.
   const facts = [
@@ -579,8 +595,9 @@ export function generateUniqueTestMetadata(config: {
     Number.isSafeInteger(config.avgMinutes) && config.avgMinutes > 0 ? `약 ${config.avgMinutes}분` : "",
     Number.isSafeInteger(config.resultTypeCount) && config.resultTypeCount > 0 ? `결과 ${config.resultTypeCount}가지` : "",
   ].filter(Boolean).join(" · ");
-  const description = [`${config.testName}로 알아보는 나의 ${intent} 유형.`, facts, config.testDescription].filter(Boolean).join(" ");
-  const fullDescription = description.length > 160 ? description.slice(0, 157) + "..." : description;
+  // 제목 뒤에 조사를 붙이면 "…알아볼까요?로 알아보는"처럼 어색해지므로 설명문을 앞에 두고 사실 정보를 뒤에 붙인다.
+  const description = [config.testDescription.trim(), facts ? `(${facts})` : ""].filter(Boolean).join(" ");
+  const fullDescription = trimAtBoundary(description || `${config.testName} 무료 ${intent} 테스트`, 160);
 
   return {
     title: uniqueTitle,

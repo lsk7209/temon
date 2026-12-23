@@ -2,7 +2,7 @@ import type { Metadata, ResolvingMetadata } from "next"
 import { notFound, redirect } from "next/navigation"
 import { TestIntro } from "@/components/test-intro"
 import { JsonLd } from "@/components/json-ld"
-import { generateQuizSchemas, generateUniqueTestMetadata } from "@/lib/quiz-seo-utils"
+import { generateQuizSchemas, generateUniqueTestMetadata, trimAtBoundary } from "@/lib/quiz-seo-utils"
 import { getTopicQuizFAQs } from "@/lib/quiz-topic-copy"
 import { TestExpandedIntro } from "@/components/test-expanded-intro"
 import { TestQualitySignals } from "@/components/test-quality-signals"
@@ -117,7 +117,7 @@ export default async function DynamicTestPage({ params }: Props) {
   const schemas = generateQuizSchemas({
     quizId: test.slug,
     title: test.title,
-    shortDescription: fullDescription.slice(0, 80),
+    shortDescription: trimAtBoundary(fullDescription, 80),
     fullDescription,
     keywords: keywordSet.join(", "),
     canonical: `/tests/${test.slug}`,
