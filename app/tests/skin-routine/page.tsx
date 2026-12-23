@@ -11,9 +11,9 @@ import { generateQuizMetadata, generateQuizSchemas } from "@/lib/quiz-seo-utils"
 import { getTopicQuizFAQs } from "@/lib/quiz-topic-copy"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "세안·보습·활성 성분·생활습관으로 16유형 분석. 결과별 루틴 가이드 제공."
+const shortDescription = "세안, 보습, 활성 성분, 생활 습관으로 보는 피부 루틴 16유형과 결과별 가이드"
 // Full description for Google/AI
-const fullDescription = "피부 루틴 성향 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 피부 루틴 성향 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "피부 루틴 성향 테스트는 세안과 보습 방식, 활성 성분을 쓰는 태도, 피부에 영향을 주는 생활 습관을 봅니다. 12문항으로 나의 스킨케어 성향을 16가지 유형으로 나누고, 결과별 루틴 가이드를 함께 제공합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "skin-routine",

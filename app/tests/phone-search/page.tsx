@@ -14,7 +14,7 @@ import { Clock, Search, Sparkles } from "lucide-react"
 import { GscLandingBoost } from "@/components/gsc-landing-boost"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "검색 습관으로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "키워드 고르기, 결과 비교, 정보 저장 습관으로 보는 검색 스타일 16유형 테스트"
 // Full description for Google/AI
 const fullDescription = "검색 습관 테스트로 알아보는 나의 성격! 궁금한 것이 생겼을 때 검색하는 방식, 결과를 비교하는 기준, 정보를 저장하는 습관을 12문항으로 확인해보세요."
 

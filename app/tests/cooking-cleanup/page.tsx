@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Recycle } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "요리 후 정리 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "주방이 엉망일 때, 설거지가 쌓였을 때 치우는 방식으로 보는 요리 후 정리 16유형"
 // Full description for Google/AI
-const fullDescription = "요리 후 정리 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 요리 후 정리 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "요리 후 정리 스타일 테스트는 요리 뒤 주방이 엉망일 때, 설거지가 쌓였을 때, 정리하다 또 배가 고파질 때 어떻게 하는지를 봅니다. 12문항으로 요리하면서 치우는지 끝나고 몰아서 치우는지, 16가지 정리 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-cleanup",

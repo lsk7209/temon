@@ -11,9 +11,9 @@ import { generateQuizMetadata, generateQuizSchemas } from "@/lib/quiz-seo-utils"
 import { getTopicQuizFAQs } from "@/lib/quiz-topic-copy"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "알림, 홈화면 정리, 배터리 관리 습관으로 16유형 분석. 결과 공유 가능"
+const shortDescription = "연락, 콘텐츠, 정리 습관으로 보는 스마트폰 사용 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "스마트폰 사용 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 스마트폰 사용 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "스마트폰 사용 습관 테스트는 하루 중 스마트폰을 언제 어떻게 쓰는지, 연락과 콘텐츠, 정리 습관에서 어떤 선택을 하는지를 봅니다. 12문항으로 스마트폰을 대하는 태도에서 드러나는 16가지 사용 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "phone-style",
