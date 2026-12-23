@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Palette } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식 색상을 좋아하는 정도와 방식으로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "밝은 색과 어두운 색 중 어떤 음식에 손이 가는지로 보는 음식 색상 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "음식 색상 선호도 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 음식 색상 선호도 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "음식 색상 선호도 테스트는 밝은 색 음식과 어두운 색 음식 중 무엇에 손이 가는지, 음식 색이 예상과 다를 때 어떻게 반응하는지를 봅니다. 12문항으로 눈으로 먼저 음식을 고르는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-color-preference",

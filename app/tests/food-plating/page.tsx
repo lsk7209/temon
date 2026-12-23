@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Palette } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식 접시 배치 방식을 통해 알아보는 나의 성격 유형 테스트"
+const shortDescription = "접시가 모자라거나 시간이 없을 때 음식을 담는 방식으로 보는 접시 배치 16유형"
 // Full description for Google/AI
-const fullDescription = "음식 접시 배치 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 음식 접시 배치 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "음식 접시 배치 스타일 테스트는 접시에 음식을 담다가 그릇이 모자랄 때, 시간이 부족할 때, 담다가 망쳤을 때 어떻게 하는지를 봅니다. 12문항으로 음식을 접시에 나눠 담는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-plating",

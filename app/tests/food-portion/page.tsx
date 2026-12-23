@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { UtensilsCrossed } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식 양을 좋아하는 정도와 방식으로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "큰 사이즈냐 작은 사이즈냐, 남길지 다 먹을지로 보는 음식 양 선호도 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "음식 양 선호도 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 음식 양 선호도 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "음식 양 선호도 테스트는 큰 사이즈와 작은 사이즈 중 무엇을 고르는지, 양이 예상보다 많을 때 남기는지 끝까지 먹는지, 친구와 나눠 먹는지를 봅니다. 12문항으로 음식 양을 정하는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-portion",

@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { ShoppingBag } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식 브랜드에 대한 충성도와 선택 기준으로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "늘 사던 브랜드를 고집할지 비교해 바꿀지, 식품 구매로 보는 브랜드 선호도 16유형"
 // Full description for Google/AI
-const fullDescription = "브랜드 선호도 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 브랜드 선호도 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "브랜드 선호도 테스트는 늘 사던 브랜드를 다른 매장까지 찾아가 사는지, 가격과 품질을 비교해 바꾸는지를 봅니다. 12문항으로 식품을 살 때 드러나는 브랜드 충성도와 선택 기준을 16가지 결과로 정리합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-brand",

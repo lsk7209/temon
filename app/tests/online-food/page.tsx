@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Laptop } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "온라인 음식 주문 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "사이트와 옵션, 배송 시간을 고르는 방식으로 보는 온라인 음식 주문 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "온라인 음식 주문 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 온라인 음식 주문 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "온라인 음식 주문 스타일 테스트는 주문 사이트를 고르는 기준, 메뉴와 옵션 선택, 배송 시간을 따지는 방식, 주문 뒤 바꾸고 싶을 때의 반응을 봅니다. 12문항으로 온라인으로 음식을 사는 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "online-food",
