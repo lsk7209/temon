@@ -48,11 +48,11 @@ const boostData: Record<string, BoostData> = {
     guides: [
       { title: "속 재료 기준", description: "팥, 슈크림, 새로운 맛 중 어떤 선택을 편하게 느끼는지로 안정형과 탐색형 단서를 봅니다." },
       { title: "식감 취향 확인", description: "바삭한 겉면과 부드러운 속 중 무엇을 더 중시하는지에 따라 결과의 분위기가 달라집니다." },
-      { title: "간식 테스트 연결", description: "붕어빵 결과는 디저트, 간식 시간, 단맛 선호 테스트와 같이 보면 취향 흐름을 더 쉽게 읽을 수 있습니다." },
+      { title: "간식 테스트 연결", description: "붕어빵 결과는 디저트, 간식 선호도, 단맛 선호 테스트와 같이 보면 취향 흐름을 더 쉽게 읽을 수 있습니다." },
     ],
     relatedLinks: [
       { href: "/tests/dessert-style", label: "디저트 스타일 테스트" },
-      { href: "/tests/snack-time", label: "간식 시간 테스트" },
+      { href: "/tests/snack-preference", label: "간식 선호도 테스트" },
       { href: "/tests/food-sweetness", label: "단맛 선호 테스트" },
     ],
     tone: "orange",
@@ -282,7 +282,7 @@ function getReadableLabel(testId: string) {
 
 function relatedLinksByPrefix(prefix: string, currentId: string) {
   const fallbackLinks = [
-    { href: "/tests/taste-preference", label: "취향 테스트" },
+    { href: "/tests/food-sweetness", label: "단맛 선호도 테스트" },
     { href: "/tests/lunch-decider", label: "점심 선택 테스트" },
     { href: "/tests/weekend-rest", label: "주말 휴식 테스트" },
     { href: "/tests/morning-energy", label: "아침 에너지 테스트" },
@@ -295,7 +295,7 @@ function relatedLinksByPrefix(prefix: string, currentId: string) {
       { href: "/tests/cooking-seasoning", label: "간 맞추기 테스트" },
     ],
     food: [
-      { href: "/tests/taste-preference", label: "맛 취향 테스트" },
+      { href: "/tests/food-sweetness", label: "단맛 선호도 테스트" },
       { href: "/tests/food-texture", label: "식감 취향 테스트" },
       { href: "/tests/food-sharing", label: "음식 공유 테스트" },
     ],

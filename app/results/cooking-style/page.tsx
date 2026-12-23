@@ -397,10 +397,10 @@ function ResultContent() {
                   className="h-auto py-4 bg-white/20 hover:bg-white/30 text-white border-white/30"
                   asChild
                 >
-                  <Link href="/tests/breakfast-style">
+                  <Link href="/tests/breakfast-preference">
                     <div className="text-left w-full">
                       <div className="text-2xl mb-1">🥐</div>
-                      <div className="font-semibold">아침식사 스타일</div>
+                      <div className="font-semibold">아침 식사 선호도</div>
                     </div>
                     <ArrowRight className="ml-auto h-5 w-5" />
                   </Link>
