@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Play, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "유튜브 시청 습관으로 16유형 성향을 분석합니다. 12문항, 3분, 결과 공유 이미지 자동 생성."
+const shortDescription = "구독 관리, 영상 길이와 재생 속도, 광고 대처로 보는 유튜브 시청 습관 16유형"
 // Full description for Google/AI
-const fullDescription = "유튜브 시청 습관으로 16유형 성향을 분석합니다. 12문항, 3분, 결과 공유 이미지 자동 생성."
+const fullDescription = "유튜브 시청 습관 테스트는 구독 채널 관리, 선호하는 영상 길이와 재생 속도, 광고와 추천 알고리즘을 대하는 태도를 봅니다. 12문항으로 영상을 고르고 보는 방식에서 드러나는 16가지 시청 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "youtube-habit",

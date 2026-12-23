@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Heart, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "연애 중 연락 속도, 갈등 해결, 데이트 운영, 감정 표현 습관으로 16유형을 분석합니다. 12문항, 3분, 결과 공유 이미지 자동 생성."
+const shortDescription = "썸 연락, 첫 데이트, 갈등과 기념일 준비로 보는 연애 상황 반응 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "연애 중 연락 속도, 갈등 해결, 데이트 운영, 감정 표현 습관으로 16유형을 분석합니다. 12문항, 3분, 결과 공유 이미지 자동 생성."
+const fullDescription = "연애 상황 반응 테스트는 썸 단계 연락, 첫 데이트 장소 고르기, 갈등이 생겼을 때, 기념일과 서프라이즈를 준비할 때의 반응을 봅니다. 12문항으로 연애 중 감정 표현과 데이트 운영 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "love-reaction",

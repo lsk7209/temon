@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Store, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "편의점 음료·간편식·행사상품 선택 루틴으로 성향을 분석합니다. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "편의점 첫 동선과 음료·도시락 고르는 기준으로 보는 편의점 루틴 테스트"
 // Full description for Google/AI
-const fullDescription = "편의점 음료·간편식·행사상품 선택 루틴으로 성향을 분석합니다. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "편의점 루틴 테스트는 편의점에 들어가 첫 동선을 어디로 잡는지, 음료와 도시락을 고르는 기준, 원플러스원과 신상 코너에서의 선택을 봅니다. 12문항으로 편의점에서 반복되는 나의 구매 루틴을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cstore-routine",

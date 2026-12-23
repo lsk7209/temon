@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Gift, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "포장지 뜯는 방식으로 16유형 성향을 분석합니다. 포장지 뜯는 습관, 방법으로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "조심스럽게 열지 단번에 뜯을지, 포장지 처리로 보는 선물 여는 스타일 16유형"
 // Full description for Google/AI
-const fullDescription = "포장지 뜯는 방식으로 16유형 성향을 분석합니다. 포장지 뜯는 습관, 방법으로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "포장지 뜯는 스타일 테스트는 선물 포장을 조심스럽게 여는지 단번에 뜯는지, 가위 같은 도구를 쓰는지, 뜯은 포장지를 어떻게 처리하는지를 봅니다. 12문항으로 선물을 여는 순간 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "gift-wrapping",

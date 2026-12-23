@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, DoorOpen, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "문 닫는 방식, 잠금 습관으로 16유형 성향을 분석합니다. 문 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "문을 잠글지 고민될 때, 문이 삐걱댈 때의 대처로 보는 문 닫는 스타일 16유형"
 // Full description for Google/AI
-const fullDescription = "문 닫는 방식, 잠금 습관으로 16유형 성향을 분석합니다. 문 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "문 닫는 스타일 테스트는 집을 나설 때 문을 잠글지 고민되는 순간, 여러 문을 닫아야 할 때, 문이 삐걱거릴 때 어떻게 하는지를 봅니다. 12문항으로 문을 닫고 잠그는 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "door-closing",

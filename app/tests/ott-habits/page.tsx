@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Play, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "OTT 정주행 방식, 추천 활용, 스포일러 대처, 감상 기록 습관으로 16유형을 분석합니다. 12문항, 3분, 결과 공유 이미지 자동 생성."
+const shortDescription = "신작 정주행, 시청 리스트, 스포일러 대처로 보는 OTT 시청 습관 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "OTT 정주행 방식, 추천 활용, 스포일러 대처, 감상 기록 습관으로 16유형을 분석합니다. 12문항, 3분, 결과 공유 이미지 자동 생성."
+const fullDescription = "OTT 시청 습관 테스트는 신작 공개 당일 정주행 여부, 시청 리스트 관리, 스포일러 대처, 다 본 뒤 기록을 남기는 습관을 봅니다. 12문항으로 드라마와 영화를 즐기는 방식에서 드러나는 16가지 시청 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "ott-habits",

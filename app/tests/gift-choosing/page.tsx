@@ -14,9 +14,9 @@ import { Clock, Gift, Sparkles } from "lucide-react"
 import { GscLandingBoost } from "@/components/gsc-landing-boost"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "선물 선택 기준, 포장 방식으로 16유형 성향을 분석합니다. 선물 고르는 방식으로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "실용이냐 의미냐, 예산을 넘는 선물 앞의 선택으로 보는 선물 고르는 스타일 16유형"
 // Full description for Google/AI
-const fullDescription = "선물 선택 기준, 포장 방식으로 16유형 성향을 분석합니다. 선물 고르는 방식으로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "선물 고르는 스타일 테스트는 실용적인 물건과 의미 있는 물건 사이에서 고민될 때, 예산보다 비싼 선물이 마음에 들 때, 생일 전날 급할 때의 선택을 봅니다. 12문항으로 선물 선택 기준과 포장 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "gift-choosing",

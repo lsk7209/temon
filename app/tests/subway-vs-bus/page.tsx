@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Train, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "지하철 vs 버스 선택 기준으로 16유형 성향을 분석합니다. 지하철파 vs 버스파. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "출근길 지하철파냐 버스파냐, 경로와 좌석 고르는 방식으로 보는 이동 유형 16가지"
 // Full description for Google/AI
-const fullDescription = "지하철 vs 버스 선택 기준으로 16유형 성향을 분석합니다. 지하철파 vs 버스파. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "지하철 vs 버스 선택 테스트는 출근길에 지하철과 버스 중 무엇을 타는지, 타기 전에 경로를 정하는지, 좌석을 고르는 기준을 봅니다. 12문항으로 지하철파와 버스파 사이에서 드러나는 16가지 이동 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "subway-vs-bus",

@@ -16,7 +16,7 @@ import { Clock, Music, Sparkles } from "lucide-react"
 // Naver-optimized description (under 80 chars)
 const shortDescription = "노래방 곡 선택 방식으로 16유형 성향을 분석합니다. 곡 선택 기준, 부르는 스타일로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자..."
 // Full description for Google/AI
-const fullDescription = "노래방 곡 선택 방식으로 16유형 성향을 분석합니다. 곡 선택 기준, 부르는 스타일로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "노래방 곡 선택 테스트는 미리 곡을 정해 가는지, 분위기를 보며 고르는지, 노래 순서와 장르를 어떻게 정하는지를 봅니다. 12문항으로 노래방에서 곡을 고르고 부르는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "karaoke-song",
