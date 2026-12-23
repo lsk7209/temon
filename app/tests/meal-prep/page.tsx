@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, ChefHat, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "식사 준비 방식(밀프렙 vs 즉석)으로 16유형 성향을 분석합니다. 식사 준비 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "일주일 식사를 미리 만들지 그때그때 해결할지로 보는 밀프렙 스타일 16유형"
 // Full description for Google/AI
-const fullDescription = "식사 준비 방식(밀프렙 vs 즉석)으로 16유형 성향을 분석합니다. 식사 준비 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "밀프렙 스타일 테스트는 일주일 식사를 미리 계획해 만들어 두는지, 그때그때 즉석으로 해결하는지를 봅니다. 12문항으로 장보기와 식사 준비에서 드러나는 계획성과 생활 리듬을 16가지 결과로 정리합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "meal-prep",

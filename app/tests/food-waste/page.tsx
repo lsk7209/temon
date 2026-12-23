@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Recycle, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식 남기고 버리는 방식으로 16유형 성향을 분석합니다. 낭비 대처 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "남은 음식을 버릴지 보관할지, 낭비를 줄이는 태도로 보는 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "음식 남기고 버리는 방식으로 16유형 성향을 분석합니다. 낭비 대처 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "음식 낭비 대처 테스트는 식사를 마치고 음식이 남았을 때 어떻게 하는지, 남기지 않으려고 미리 무엇을 하는지, 버릴지 보관할지 정하는 기준을 봅니다. 12문항으로 음식 낭비를 대하는 태도에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-waste",

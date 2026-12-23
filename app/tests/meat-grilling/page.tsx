@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Drumstick, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "고기 굽는 방식, 익힘 정도 선호로 16유형 성향을 분석합니다. 고기 한 점에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "덜 익었을 때, 탈 때, 여러 점을 구울 때의 대처로 보는 고기 굽는 스타일 16유형"
 // Full description for Google/AI
-const fullDescription = "고기 굽는 방식, 익힘 정도 선호로 16유형 성향을 분석합니다. 고기 한 점에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "고기 굽는 스타일 테스트는 고기가 덜 익었는데 친구들이 먹자고 할 때, 불이 세서 타기 시작할 때, 여러 점을 한꺼번에 구울 때의 대처를 봅니다. 12문항으로 고기 굽는 역할과 익힘 취향에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "meat-grilling",

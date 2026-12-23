@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Flame, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "남은 음식 데우는 방식으로 16유형 성향을 분석합니다. 재가열 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "전자레인지냐 가스레인지냐, 남은 음식 데우는 방식으로 보는 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "남은 음식 데우는 방식으로 16유형 성향을 분석합니다. 재가열 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "음식 재가열 스타일 테스트는 남은 음식을 전자레인지와 가스레인지 중 무엇으로 데우는지, 시간을 어떻게 맞추는지, 한 번에 데울지 나눠 데울지를 봅니다. 12문항으로 남은 음식을 다시 먹는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-reheating",

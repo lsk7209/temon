@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Soup, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "찌개 종류 선택, 국물 마시는 습관으로 16유형 성향을 분석합니다. 찌개 한 그릇에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "어떤 찌개를 고르고 국물을 얼마나 마시는지로 보는 찌개 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "찌개 종류 선택, 국물 마시는 습관으로 16유형 성향을 분석합니다. 찌개 한 그릇에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "찌개 vs 국물 스타일 테스트는 식당에서 어떤 찌개를 고르는지, 국물을 얼마나 마시는지, 찌개를 끓이는 시간과 재료, 나눠 먹는 방식을 봅니다. 12문항으로 찌개 한 그릇을 먹는 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "stew-vs-soup",

@@ -16,7 +16,7 @@ import { Clock, UtensilsCrossed, Sparkles } from "lucide-react"
 // Naver-optimized description (under 80 chars)
 const shortDescription = "도시락 구성, 포장, 정리 습관으로 16유형 성향을 분석합니다. 도시락 싸는 방식으로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자..."
 // Full description for Google/AI
-const fullDescription = "도시락 구성, 포장, 정리 습관으로 16유형 성향을 분석합니다. 도시락 싸는 방식으로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "도시락 싸는 스타일 테스트는 도시락 구성을 정하는 방식, 재료 고르기와 포장, 준비하는 시간, 먹기 전에 사진을 찍는지를 봅니다. 12문항으로 도시락을 싸고 먹는 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "lunchbox-style",

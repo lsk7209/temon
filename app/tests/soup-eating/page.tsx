@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Soup, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "국물 마시는 방식과 선호도로 16유형 성향을 분석합니다. 국물 한 숟가락에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "국물을 떠먹을지 마실지, 국과 찌개 먹는 방식으로 보는 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "국물 마시는 방식과 선호도로 16유형 성향을 분석합니다. 국물 한 숟가락에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "국물 먹는 스타일 테스트는 국물을 숟가락으로 차근차근 떠먹는지, 처음부터 마시는지, 조금씩 꾸준히 먹는지를 봅니다. 12문항으로 국과 찌개를 먹는 방식에서 드러나는 식습관과 성향을 16가지 결과로 정리합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "soup-eating",
