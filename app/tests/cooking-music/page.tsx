@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Music } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "요리할 때 음악 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "요리할 때 음악 장르와 볼륨, 집중 방식으로 보는 주방 음악 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "요리할 때 음악 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 요리할 때 음악 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "요리할 때 음악 스타일 테스트는 요리하면서 음악을 켜는지, 어떤 장르와 볼륨을 고르는지, 음악이 집중에 도움이 되는지를 봅니다. 12문항으로 주방에서 음악을 즐기는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-music",

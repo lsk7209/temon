@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { FlaskConical } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "요리 실험 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "낯선 재료 조합과 실패에 대처하는 방식으로 보는 요리 실험 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "요리 실험 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 요리 실험 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "요리 실험 스타일 테스트는 재료를 낯설게 조합해 볼 때, 맛이 이상하게 나왔을 때, 실험하다 요리를 망쳤을 때의 반응을 봅니다. 12문항으로 새로운 맛에 도전하는 방식에서 드러나는 16가지 요리 실험 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-experiment",

@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Candy } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "간식 선호도로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "배고플 때, 냉장고가 비었을 때 간식을 고르는 방식으로 보는 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "간식 선호도 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 간식 선호도 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "간식 선호도 테스트는 배가 고파 참을 수 없을 때, 냉장고가 비어 있을 때, 새로운 간식을 발견했을 때 어떻게 하는지를 봅니다. 12문항으로 간식을 고르고 먹는 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "snack-preference",

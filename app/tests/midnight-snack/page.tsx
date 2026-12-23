@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Moon } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "야식 선호도로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "늦은 밤 배고플 때, 먹을 게 없을 때 야식을 고르는 방식으로 보는 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "야식 선호도 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 야식 선호도 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "야식 선호도 테스트는 늦은 밤 배가 고파 참기 힘들 때, 냉장고에 먹을 게 없을 때, 먹다가 배가 너무 부를 때의 선택을 봅니다. 12문항으로 야식을 시키고 먹는 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "midnight-snack",

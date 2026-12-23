@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { BookOpen } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "레시피 사용 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "재료가 모자라거나 결과가 사진과 다를 때, 레시피 활용으로 보는 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "레시피 사용 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 레시피 사용 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "레시피 사용 스타일 테스트는 달걀 2개가 필요한데 하나뿐일 때, 결과가 레시피 사진과 다를 때, 30분 끓이라는데 배가 고플 때 어떻게 하는지를 봅니다. 12문항으로 레시피를 대하는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-recipe",

@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Users } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "단체 식사 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "여럿이 메뉴를 정하고 계산할 때 맡는 역할로 보는 단체 식사 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "단체 식사 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 단체 식사 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "단체 식사 스타일 테스트는 여럿이 메뉴를 정하기 어려울 때, 자리가 시끄러울 때, 음식이 남을 때, 계산할 때 어떤 역할을 맡는지를 봅니다. 12문항으로 회식과 모임 식사에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "meal-group",

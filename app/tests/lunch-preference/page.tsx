@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { UtensilsCrossed } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "점심 식사 선호도로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "점심 메뉴 고르기, 새 메뉴와 계산할 때의 선택으로 보는 점심 식사 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "점심 식사 선호도 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 점심 식사 선호도 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "점심 식사 선호도 테스트는 점심 메뉴를 고르기 어려울 때, 새 메뉴를 발견했을 때, 양이 많아 다 못 먹을 때, 계산할 때의 선택을 봅니다. 12문항으로 바쁜 낮 시간의 한 끼를 고르는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "lunch-preference",

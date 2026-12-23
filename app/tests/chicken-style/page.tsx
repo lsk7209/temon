@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Drumstick, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "치킨 주문 습관으로 16유형 성향을 분석합니다. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "후라이드냐 양념이냐, 신메뉴 도전과 정산 방식까지 치킨 주문으로 보는 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "치킨 주문 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 치킨 주문 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "치킨 주문 스타일 테스트는 후라이드와 양념 중 무엇을 고르는지, 신메뉴에 도전하는지, 같이 먹을 사람을 모으고 정산하는 방식을 봅니다. 12문항으로 치킨을 시키고 나눠 먹는 과정에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "chicken-style",

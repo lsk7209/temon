@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { HandHeart } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "식사 예절 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "젓가락을 떨어뜨리거나 핸드폰이 울릴 때의 반응으로 보는 식사 매너 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "식사 예절 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 식사 예절 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "식사 예절 스타일 테스트는 식사 중 젓가락을 떨어뜨렸을 때, 음식을 흘렸을 때, 핸드폰이 울렸을 때 어떻게 반응하는지를 봅니다. 12문항으로 함께 먹는 자리에서 드러나는 16가지 식사 매너 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "meal-etiquette",

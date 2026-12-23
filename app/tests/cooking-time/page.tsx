@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Timer } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "조리 시간 선호도로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "타이머가 울렸는데 덜 익었을 때, 요리에 시간을 쓰는 방식으로 보는 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "조리 시간 선호도 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 조리 시간 선호도 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "조리 시간 선호도 테스트는 타이머가 울렸는데 아직 안 익었을 때, 넣어야 할 재료를 깜빡했을 때, 친구가 맛보자고 할 때의 대처를 봅니다. 12문항으로 요리에 시간을 쓰는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-time",

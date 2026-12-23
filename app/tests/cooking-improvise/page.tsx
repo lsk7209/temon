@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "즉흥 요리 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "냉장고 속 재료로 뭘 만들지, 즉흥 요리 방식으로 보는 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "즉흥 요리 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 즉흥 요리 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "즉흥 요리 스타일 테스트는 냉장고에 계란, 양파, 당근만 있을 때 무엇을 만드는지, 필요한 양념이 없을 때 어떻게 대신하는지를 봅니다. 12문항으로 있는 재료로 요리를 완성하는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-improvise",

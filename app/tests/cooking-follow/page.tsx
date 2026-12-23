@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { BookOpen } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "레시피 따르기 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "계량과 순서를 얼마나 지키는지, 레시피 충실도로 보는 요리 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "레시피 따르기 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 레시피 따르기 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "레시피 따르기 스타일 테스트는 처음 보는 레시피를 따라 할 때 계량과 순서를 얼마나 지키는지, 없는 재료가 있을 때와 실패했을 때의 대처를 봅니다. 12문항으로 레시피에 충실한 정도에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-follow",
