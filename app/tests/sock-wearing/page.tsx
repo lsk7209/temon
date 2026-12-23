@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Shirt, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "양말 선택, 신는 방식으로 16유형 성향을 분석합니다. 양말 한 짝에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "양말을 고르고 짝 맞추고 정리하는 방식으로 보는 양말 신는 스타일 16유형"
 // Full description for Google/AI
-const fullDescription = "양말 선택, 신는 방식으로 16유형 성향을 분석합니다. 양말 한 짝에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "양말 신는 스타일 테스트는 아침에 양말을 고르는 기준, 색과 짝을 맞추는 방식, 신는 순서와 양말을 정리하는 습관을 봅니다. 12문항으로 매일 신는 양말 한 켤레에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "sock-wearing",

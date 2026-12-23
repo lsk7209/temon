@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Shirt, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "옷 입는 순서, 스타일로 16유형 성향을 분석합니다. 옷 한 벌에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "옷 입는 순서와 속도, 조합 방식으로 보는 생활 습관 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "옷 입는 순서, 스타일로 16유형 성향을 분석합니다. 옷 한 벌에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "옷 입는 순서 테스트는 아침에 옷을 입는 순서와 속도, 옷을 고르는 기준과 조합 방식, 입고 난 뒤 확인하는 습관을 봅니다. 12문항으로 옷 입는 방식에서 드러나는 16가지 생활 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "clothing-order",

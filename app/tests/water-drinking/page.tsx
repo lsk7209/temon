@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Droplets, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "물 마시는 방식, 습관으로 16유형 성향을 분석합니다. 물 한 잔에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "목마를 때, 물이 차가울 때, 하루 목표가 있을 때로 보는 물 마시는 습관 16유형"
 // Full description for Google/AI
-const fullDescription = "물 마시는 방식, 습관으로 16유형 성향을 분석합니다. 물 한 잔에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "물 마시는 습관 테스트는 목이 많이 마를 때, 물이 너무 차가울 때, 하루 물 섭취 목표가 있을 때 어떻게 마시는지를 봅니다. 12문항으로 물 한 잔을 대하는 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "water-drinking",

@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Camera, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "거울 보는 방식, 습관으로 16유형 성향을 분석합니다. 거울 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "거울을 얼마나 자주 오래 보는지, 무엇을 확인하는지로 보는 거울 습관 16유형"
 // Full description for Google/AI
-const fullDescription = "거울 보는 방식, 습관으로 16유형 성향을 분석합니다. 거울 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "거울 보는 습관 테스트는 거울 앞을 지날 때 얼마나 자주 보는지, 거울을 보는 시간, 보고 나서 무엇을 확인하는지를 봅니다. 12문항으로 거울을 보는 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "mirror-habit",

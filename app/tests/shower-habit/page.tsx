@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Droplets, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "샤워 습관으로 16유형 성향을 분석합니다. 샤워 시간, 순서, 온도 선호로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "샤워 시간과 순서, 물 온도와 제품 고르는 기준으로 보는 샤워 습관 16유형"
 // Full description for Google/AI
-const fullDescription = "샤워 습관으로 16유형 성향을 분석합니다. 샤워 시간, 순서, 온도 선호로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "샤워 습관 테스트는 샤워 시간과 씻는 순서, 물 온도와 샤워 제품을 고르는 기준, 샤워를 마친 뒤의 루틴을 봅니다. 12문항으로 매일 반복되는 샤워 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "shower-habit",
