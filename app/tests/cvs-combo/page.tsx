@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, ShoppingBag, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "편의점 선택 습관으로 16유형 성향을 분석합니다. 12문항, 3분, 결과 공유 이미지 자동 생성."
+const shortDescription = "신상품, 라벨, 맛있는 조합과 품절 대처로 보는 편의점 조합 스타일 16유형"
 // Full description for Google/AI
-const fullDescription = "편의점 선택 습관으로 16유형 성향을 분석합니다. 12문항, 3분, 결과 공유 이미지 자동 생성."
+const fullDescription = "편의점 조합 스타일 테스트는 시즌 한정 신상품을 보면 바로 사는지, 라벨에서 무엇을 보는지, 맛있는 조합을 찾았을 때와 품절일 때의 대처를 봅니다. 12문항으로 편의점 조합 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cvs-combo",

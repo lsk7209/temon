@@ -16,7 +16,7 @@ import { Clock, Camera, Sparkles } from "lucide-react"
 // Naver-optimized description (under 80 chars)
 const shortDescription = "인스타그램 스토리 올리는 방식으로 16유형 성향을 분석합니다. 필터, 업로드 빈도, 스토리 내용으로 알아보는 나의 성격. 12문항, 결과 ..."
 // Full description for Google/AI
-const fullDescription = "인스타그램 스토리 올리는 방식으로 16유형 성향을 분석합니다. 필터, 업로드 빈도, 스토리 내용으로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "인스타그램 스토리 스타일 테스트는 필터와 스티커, 음악을 쓰는 방식, 업로드 빈도, 하이라이트 관리, 댓글에 반응하는 습관을 봅니다. 12문항으로 스토리를 올리는 방식에서 드러나는 16가지 성향을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "instagram-story",

@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Droplets, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "세탁 방식, 습관으로 16유형 성향을 분석합니다. 세탁 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "빨래가 쌓였을 때, 분류할 때, 급할 때의 선택으로 보는 세탁 습관 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "세탁 방식, 습관으로 16유형 성향을 분석합니다. 세탁 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "세탁 습관 테스트는 빨래가 산더미처럼 쌓였을 때, 옷을 분류할 때, 시간이 부족할 때 어떻게 세탁하는지를 봅니다. 12문항으로 빨래를 모으고 돌리고 정리하는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "laundry-habit",
