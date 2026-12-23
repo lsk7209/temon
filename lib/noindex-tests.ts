@@ -52,6 +52,11 @@ export const NOINDEX_TEST_IDS = new Set<string>([
   "bed-making",
   "book-reading",
 
+  // 2026-12-23: DB에 남아 있는 테스트용 퀴즈. 제목이 "✨ 테스트용 퀴즈 2: …"로
+  // 라이브에 공개·색인되고 sitemap에도 실려 있었다. 운영 DB에서 비공개 처리하면
+  // 이 줄은 지워도 된다.
+  "test-quiz-2-godsaeng-master-Tjjb",
+
   // cooking-shared는 next.config.mjs에서 cooking-share로 308 redirect 처리되지만
   // 별도 라우트 파일이 남아 있어 직접 접근/메타 생성 시에도 noindex를 유지한다.
 ]);
