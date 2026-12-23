@@ -38,7 +38,7 @@ async function readLimitedBody(request: NextRequest) {
 const resultInput = z.object({
   testId: z.string().trim().min(1).max(100),
   resultType: z.string().trim().min(1).max(100),
-  answers: z.record(z.string().max(512)).refine(
+  answers: z.record(z.string(), z.string().max(512)).refine(
     (answers) => Object.keys(answers).length > 0 && Object.keys(answers).length <= 100 &&
       Object.keys(answers).every((key) => /^(0|[1-9]\d{0,5}|[A-Za-z0-9_-]{1,100})$/.test(key)),
   ),
