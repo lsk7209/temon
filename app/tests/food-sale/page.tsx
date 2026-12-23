@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Tag } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "할인 상품 선택 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "할인 스티커와 1+1, 유통기한 임박 상품 앞의 선택으로 보는 할인 상품 16유형"
 // Full description for Google/AI
-const fullDescription = "할인 상품 선택 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 할인 상품 선택 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "할인 상품 선택 스타일 테스트는 마트에서 할인 스티커와 1+1 상품을 봤을 때, 유통기한이 임박한 할인 상품, 평소 안 먹던 할인 상품 앞에서의 선택을 봅니다. 12문항으로 할인에 반응하는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-sale",

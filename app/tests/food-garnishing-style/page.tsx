@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Sprout } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식 장식을 좋아하는 정도와 방식으로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "재료나 시간이 없을 때 장식을 할지 말지로 보는 음식 장식 선호도 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "음식 장식 선호도 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 음식 장식 선호도 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "음식 장식 선호도 테스트는 장식 재료가 없을 때, 시간이 부족할 때, 배가 너무 고플 때 장식을 하고 먹는지 생략하는지를 봅니다. 12문항으로 음식을 꾸미는 데 들이는 정성에서 드러나는 16가지 장식 취향을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-garnishing-style",

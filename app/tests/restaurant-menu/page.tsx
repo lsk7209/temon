@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { FileText } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "메뉴 선택 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "메뉴판을 받자마자 고를지 추천을 따를지로 보는 메뉴 선택 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "메뉴 선택 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 메뉴 선택 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "메뉴 선택 스타일 테스트는 메뉴판을 받자마자 고르는지, 직원 추천을 따르는지, 단골 메뉴와 신메뉴 중 무엇을 택하는지를 봅니다. 12문항으로 식당에서 메뉴를 정하는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "restaurant-menu",

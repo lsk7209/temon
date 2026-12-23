@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Building2 } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "매장 선택 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "새 매장을 들어가 볼지 단골만 갈지로 보는 매장 선택 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "매장 선택 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 매장 선택 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "매장 선택 스타일 테스트는 새 매장을 발견했을 때 들어가 보는지, 단골 매장을 정해 두는지, 매장이 붐빌 때 어떻게 하는지를 봅니다. 12문항으로 어디서 살지 정하는 기준에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "store-choice",

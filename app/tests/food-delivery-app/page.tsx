@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Smartphone } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "배달 앱 사용 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "쿠폰, 새 가게, 주문 취소 앞에서의 선택으로 보는 배달 앱 사용 스타일 16유형"
 // Full description for Google/AI
-const fullDescription = "배달 앱 사용 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 배달 앱 사용 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "배달 앱 사용 스타일 테스트는 배달 앱을 얼마나 자주 켜는지, 할인 쿠폰과 새 가게를 발견했을 때, 주문을 취소하고 싶을 때 어떻게 하는지를 봅니다. 12문항으로 배달 앱을 쓰는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-delivery-app",
