@@ -224,7 +224,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "ramen-mbti",
     title: "🍜 라면 MBTI",
-    description: "라면 MBTI는 취향과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "라면 MBTI는 물 양과 스프 넣는 순서, 면 익힘 정도, 계란과 토핑을 넣는 방식, 다 먹은 뒤 국물 처리까지 라면 끓이는 습관을 봅니다. 12문항으로 16가지 라면 유형 중 나와 가까운 결과를 친구와 비교해 보세요.",
     icon: Soup,
     href: "/tests/ramen-mbti",
     color: "from-red-500 to-pink-600",
@@ -237,7 +237,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "pet-mbti",
     title: "🐾 반려동물 MBTI",
-    description: "반려동물 MBTI는 선호와 선택 장면에서 드러나는 관계 반응과 표현 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 약속, 대화, 배려 상황에서 드러나는 거리감과 소통 패턴을 16가지 결과로 정리합니다.",
+    description: "반려동물 MBTI는 주말 아침 루틴, 집 안 분위기, 스트레스 해소법, 돌발 상황 대처 같은 라이프스타일 질문으로 나의 성향을 봅니다. 12문항으로 MBTI 4축을 나누고, 16가지 찰떡 반려동물을 추천합니다.",
     icon: Heart,
     href: "/tests/pet-mbti",
     color: "from-pink-500 to-rose-600",
@@ -249,7 +249,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "study-mbti",
     title: "📚 공부 MBTI",
-    description: "공부 MBTI는 공부 루틴과 집중 장면에서 드러나는 학습 태도와 참여 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 수업, 과제, 기록 상황에서 반복되는 공부 루틴과 집중 방식을 16가지 결과로 정리합니다.",
+    description: "공부 MBTI는 새 교재를 받았을 때, 이해 안 되는 부분이 나올 때, 시험 2주 전과 시험 전날 밤에 어떻게 공부하는지를 봅니다. 12문항으로 나의 공부 습관을 MBTI 4축으로 나눠 16가지 학습 캐릭터로 정리합니다.",
     icon: BookOpen,
     href: "/tests/study-mbti",
     color: "from-blue-500 to-cyan-600",
@@ -273,7 +273,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "ntrp-test",
     title: "🎾 NTRP 테스트",
-    description: "NTRP 테스트는 테니스, 스포츠 상황에서 드러나는 운동 습관과 경기 대응 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 준비, 집중, 피드백 상황에서 드러나는 플레이 스타일과 성장 포인트를 16가지 결과로 정리합니다.",
+    description: "NTRP 테스트는 테니스 경력, 포핸드와 백핸드, 서브, 네트 플레이, 랠리 지속, 압박 상황 대처를 스스로 평가해 내 NTRP 레벨을 가늠합니다. 15문항으로 동호회 매칭이나 레슨 상담에 참고할 실력 수준을 확인할 수 있습니다.",
     icon: Trophy,
     href: "/tests/ntrp-test",
     color: "from-green-500 to-emerald-600",
@@ -285,7 +285,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "kpop-idol",
     title: "🎤 K-팝 아이돌 포지션",
-    description: "K-팝 아이돌 포지션은 그룹 선택 장면에서 드러나는 감상 취향과 몰입 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 콘텐츠를 고르고 즐기는 기준, 반응 속도, 공유 방식에서 드러나는 취향을 16가지 결과로 정리합니다.",
+    description: "K-팝 아이돌 포지션 테스트는 팀 회의, 안무 연습, 팬사인회, 예능 출연 같은 아이돌 활동 상황에서 나의 선택을 봅니다. 12문항으로 리더, 메인보컬, 메인댄서, 비주얼, 막내 중 그룹 안에서 맡을 포지션을 확인합니다.",
     icon: Trophy,
     href: "/tests/kpop-idol",
     color: "from-purple-500 to-pink-600",
@@ -299,7 +299,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "movie-theater-style",
     title: "🎬 영화관 관람 스타일",
-    description: "영화관 관람 스타일은 관람 선택과 동행 장면에서 드러나는 감상 취향과 몰입 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 콘텐츠를 고르고 즐기는 기준, 반응 속도, 공유 방식에서 드러나는 취향을 16가지 결과로 정리합니다.",
+    description: "영화관 관람 스타일 테스트는 예매 시점, 좌석 선택, 팝콘 사이즈, 예고편과 엔딩크레딧을 대하는 태도, 굿즈 구매 기준을 봅니다. 12문항으로 영화관 루틴에서 드러나는 16가지 관람 성향 중 나와 가까운 결과를 확인합니다.",
     icon: Clapperboard,
     href: "/tests/movie-theater-style",
     color: "from-indigo-500 to-purple-600",
@@ -327,7 +327,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "music-taste",
     title: "🎧 음악 취향 성격 테스트",
-    description: "음악 취향 성격 테스트는 플레이리스트, 타입 상황에서 드러나는 감상 취향과 몰입 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 콘텐츠를 고르고 즐기는 기준, 반응 속도, 공유 방식에서 드러나는 취향을 16가지 결과로 정리합니다.",
+    description: "음악 취향 테스트는 새 음악을 찾는 방법, 플레이리스트 정리 습관, 슬플 때 듣는 노래, 리믹스와 커버곡에 대한 생각을 봅니다. 12문항으로 노래 선택 기준과 감정 몰입 방식에서 드러나는 16가지 음악 유형을 확인합니다.",
     icon: Music,
     href: "/tests/music-taste",
     color: "from-purple-500 to-pink-600",
@@ -476,7 +476,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "skin-routine",
     title: "✨ 피부 루틴 성향",
-    description: "피부 루틴 성향은 스킨케어, 뷰티 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "피부 루틴 성향 테스트는 세안과 보습 방식, 활성 성분을 쓰는 태도, 피부에 영향을 주는 생활 습관을 봅니다. 12문항으로 나의 스킨케어 성향을 16가지 유형으로 나누고, 결과별 루틴 가이드를 함께 제공합니다.",
     icon: Sparkles,
     href: "/tests/skin-routine",
     color: "from-pink-500 to-rose-600",
@@ -588,7 +588,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "love-texting-style",
     title: "💕 연애 연락 텐션 테스트",
-    description: "연애 연락 텐션 테스트는 커뮤니케이션, 속도 상황에서 드러나는 관계 반응과 표현 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 약속, 대화, 배려 상황에서 드러나는 거리감과 소통 패턴을 16가지 결과로 정리합니다.",
+    description: "연애 연락 텐션 테스트는 호감 있는 사람에게 연락하는 주기, 답장 길이와 톤, 다툼 조짐이 보일 때의 대처를 봅니다. 12문항으로 16가지 연애 커뮤니케이션 유형과 데이트 일정을 맞추는 팁, 잘 맞는 유형을 확인합니다.",
     icon: Heart,
     href: "/tests/love-texting-style",
     color: "from-pink-500 to-rose-600",
@@ -624,7 +624,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "youtube-habit",
     title: "📺 유튜브 시청 습관 테스트",
-    description: "유튜브 시청 습관 테스트는 영상, 배속 상황에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+    description: "유튜브 시청 습관 테스트는 구독 채널 관리, 선호하는 영상 길이와 재생 속도, 광고와 추천 알고리즘을 대하는 태도를 봅니다. 12문항으로 영상을 고르고 보는 방식에서 드러나는 16가지 시청 유형을 확인합니다.",
     icon: Play,
     href: "/tests/youtube-habit",
     color: "from-red-500 to-pink-600",
@@ -645,7 +645,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "love-reaction",
     title: "💕 연애 상황 반응 테스트",
-    description: "연애 상황 반응 테스트는 연락, 데이트 상황에서 드러나는 관계 반응과 표현 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 약속, 대화, 배려 상황에서 드러나는 거리감과 소통 패턴을 16가지 결과로 정리합니다.",
+    description: "연애 상황 반응 테스트는 썸 단계 연락, 첫 데이트 장소 고르기, 갈등이 생겼을 때, 기념일과 서프라이즈를 준비할 때의 반응을 봅니다. 12문항으로 연애 중 감정 표현과 데이트 운영 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Heart,
     href: "/tests/love-reaction",
     color: "from-pink-500 to-rose-600",
@@ -660,7 +660,7 @@ export const ALL_TESTS: Test[] = [
     id: "ott-habits",
     title: "📺 OTT 시청 습관 테스트",
     description:
-      "OTT 시청 습관 테스트는 정주행, 추천 상황에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+      "OTT 시청 습관 테스트는 신작 공개 당일 정주행 여부, 시청 리스트 관리, 스포일러 대처, 다 본 뒤 기록을 남기는 습관을 봅니다. 12문항으로 드라마와 영화를 즐기는 방식에서 드러나는 16가지 시청 유형을 확인합니다.",
     icon: Play,
     href: "/tests/ott-habits",
     color: "from-purple-500 to-indigo-600",
@@ -695,7 +695,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "kdrama-character",
     title: "🎬 K-드라마 인물 매칭 테스트",
-    description: "K-드라마 인물 매칭 테스트는 K드라마, 캐릭터 상황에서 드러나는 감상 취향과 몰입 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 콘텐츠를 고르고 즐기는 기준, 반응 속도, 공유 방식에서 드러나는 취향을 16가지 결과로 정리합니다.",
+    description: "K-드라마 인물 매칭 테스트는 새 직장 첫날, 의문의 단서 발견, 팀의 위기, 로맨스 전개 같은 드라마 상황에서 나의 행동을 봅니다. 12문항으로 16가지 드라마 인물 유형 중 나와 가장 닮은 캐릭터를 확인합니다.",
     icon: Clapperboard,
     href: "/tests/kdrama-character",
     color: "from-pink-500 to-purple-600",
@@ -743,7 +743,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "instagram-story",
     title: "📸 인스타그램 스토리 스타일 테스트",
-    description: "인스타그램 스토리 스타일 테스트는 SNS, 필터 상황에서 드러나는 디지털 사용 습관과 정리 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 앱, 알림, 파일, 온라인 도구를 다루는 방식에서 반복되는 사용 패턴을 16가지 결과로 정리합니다.",
+    description: "인스타그램 스토리 스타일 테스트는 필터와 스티커, 음악을 쓰는 방식, 업로드 빈도, 하이라이트 관리, 댓글에 반응하는 습관을 봅니다. 12문항으로 스토리를 올리는 방식에서 드러나는 16가지 성향을 확인합니다.",
     icon: Camera,
     href: "/tests/instagram-story",
     color: "from-pink-500 to-purple-600",
@@ -785,7 +785,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "karaoke-song",
     title: "🎤 노래방 곡 선택 테스트",
-    description: "노래방 곡 선택 테스트는 음악 선택 장면에서 드러나는 감상 취향과 몰입 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 콘텐츠를 고르고 즐기는 기준, 반응 속도, 공유 방식에서 드러나는 취향을 16가지 결과로 정리합니다.",
+    description: "노래방 곡 선택 테스트는 미리 곡을 정해 가는지, 분위기를 보며 고르는지, 노래 순서와 장르를 어떻게 정하는지를 봅니다. 12문항으로 노래방에서 곡을 고르고 부르는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Music,
     href: "/tests/karaoke-song",
     color: "from-pink-500 to-red-600",
@@ -827,7 +827,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "game-play-style",
     title: "🎮 게임 플레이 스타일 테스트",
-    description: "게임 플레이 스타일 테스트는 게이머 선택 장면에서 드러나는 감상 취향과 몰입 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 콘텐츠를 고르고 즐기는 기준, 반응 속도, 공유 방식에서 드러나는 취향을 16가지 결과로 정리합니다.",
+    description: "게임 플레이 스타일 테스트는 새 게임을 고르는 기준, 시작 전 전략을 세우는지, 난이도 선택, 친구와 함께할 때의 태도를 봅니다. 12문항으로 승부욕과 협동 성향, 전략적 플레이 방식에서 드러나는 16가지 게임 유형을 확인합니다.",
     icon: Play,
     href: "/tests/game-play-style",
     color: "from-purple-500 to-indigo-600",
@@ -841,7 +841,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "gift-choosing",
     title: "💝 선물 고르는 스타일 테스트",
-    description: "선물 고르는 스타일 테스트는 포장, 배려 상황에서 드러나는 관계 반응과 표현 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 약속, 대화, 배려 상황에서 드러나는 거리감과 소통 패턴을 16가지 결과로 정리합니다.",
+    description: "선물 고르는 스타일 테스트는 실용적인 물건과 의미 있는 물건 사이에서 고민될 때, 예산보다 비싼 선물이 마음에 들 때, 생일 전날 급할 때의 선택을 봅니다. 12문항으로 선물 선택 기준과 포장 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Gift,
     href: "/tests/gift-choosing",
     color: "from-pink-500 to-rose-600",
