@@ -169,11 +169,11 @@ export default function RestaurantChoiceIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="restaurant-choice" />
 
-          <AnswerEngineSection quizTitle="Restaurant Choice Test" />
+          <AnswerEngineSection quizTitle="식당 선택 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Restaurant Choice Test" />
+          <LandingConversionSection quizTitle="식당 선택 스타일 테스트" />
         </div>
 
         <div className="mt-12">

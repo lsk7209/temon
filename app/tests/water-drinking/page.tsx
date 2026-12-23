@@ -169,11 +169,11 @@ export default function WaterDrinkingIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="water-drinking" />
 
-          <AnswerEngineSection quizTitle="Water Drinking Test" />
+          <AnswerEngineSection quizTitle="물 마시는 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Water Drinking Test" />
+          <LandingConversionSection quizTitle="물 마시는 습관 테스트" />
         </div>
 
         <div className="mt-12">

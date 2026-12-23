@@ -199,11 +199,11 @@ export default function FoodOrderingIntro() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Food Ordering Test" />
+          <AnswerEngineSection quizTitle="주문 방식 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Ordering Test" />
+          <LandingConversionSection quizTitle="주문 방식 테스트" />
         </div>
 
         <div className="mt-12">

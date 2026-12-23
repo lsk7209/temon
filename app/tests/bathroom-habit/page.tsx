@@ -195,11 +195,11 @@ export default function BathroomHabitIntro() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Bathroom Habit Test" />
+          <AnswerEngineSection quizTitle="화장실 사용 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Bathroom Habit Test" />
+          <LandingConversionSection quizTitle="화장실 사용 습관 테스트" />
         </div>
 
         <div className="mt-12">

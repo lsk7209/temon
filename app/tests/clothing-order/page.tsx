@@ -195,11 +195,11 @@ export default function ClothingOrderIntro() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Clothing Order Test" />
+          <AnswerEngineSection quizTitle="옷 입는 순서 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Clothing Order Test" />
+          <LandingConversionSection quizTitle="옷 입는 순서 테스트" />
         </div>
 
         <div className="mt-12">

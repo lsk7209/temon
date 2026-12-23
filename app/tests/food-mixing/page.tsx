@@ -105,11 +105,11 @@ export default function FoodMixingPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-mixing" />
 
-          <AnswerEngineSection quizTitle="Food Mixing Test" />
+          <AnswerEngineSection quizTitle="음식 섞어 먹기 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Mixing Test" />
+          <LandingConversionSection quizTitle="음식 섞어 먹기 스타일 테스트" />
         </div>
 
         <div className="mt-12">

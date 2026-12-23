@@ -244,11 +244,11 @@ export default function FoodDeliveryIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-delivery" />
 
-          <AnswerEngineSection quizTitle="Food Delivery Test" />
+          <AnswerEngineSection quizTitle="배달 음식 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Delivery Test" />
+          <LandingConversionSection quizTitle="배달 음식 스타일 테스트" />
         </div>
 
         <div className="mt-12">

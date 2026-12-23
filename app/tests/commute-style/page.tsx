@@ -116,11 +116,11 @@ export default function CommuteStyleIntro() {
           <AutoGscLandingBoost testId="commute-style" />
 
           <div className="mt-12">
-            <AnswerEngineSection quizTitle="Commute Style Test" />
+            <AnswerEngineSection quizTitle="출퇴근 스타일 테스트" />
           </div>
 
           <div className="mt-12">
-            <LandingConversionSection quizTitle="Commute Style Test" />
+            <LandingConversionSection quizTitle="출퇴근 스타일 테스트" />
           </div>
 
           <div className="mt-12">

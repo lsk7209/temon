@@ -265,11 +265,11 @@ export default function PhoneAppOrganizationIntro() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Phone App Organization Test" />
+          <AnswerEngineSection quizTitle="앱 정리 방식 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Phone App Organization Test" />
+          <LandingConversionSection quizTitle="앱 정리 방식 테스트" />
         </div>
 
         <div className="mt-12">

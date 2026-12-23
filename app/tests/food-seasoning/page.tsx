@@ -169,11 +169,11 @@ export default function FoodSeasoningIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-seasoning" />
 
-          <AnswerEngineSection quizTitle="Food Seasoning Test" />
+          <AnswerEngineSection quizTitle="양념 사용 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Seasoning Test" />
+          <LandingConversionSection quizTitle="양념 사용 스타일 테스트" />
         </div>
 
         <div className="mt-12">

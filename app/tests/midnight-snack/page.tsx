@@ -105,11 +105,11 @@ export default function MidnightSnackPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="midnight-snack" />
 
-          <AnswerEngineSection quizTitle="Midnight Snack Test" />
+          <AnswerEngineSection quizTitle="야식 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Midnight Snack Test" />
+          <LandingConversionSection quizTitle="야식 선호도 테스트" />
         </div>
 
         <div className="mt-12">

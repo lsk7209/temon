@@ -242,11 +242,11 @@ export default function MovieTheaterStyleIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="movie-theater-style" />
 
-          <AnswerEngineSection quizTitle="Movie Theater Style Test" />
+          <AnswerEngineSection quizTitle="영화관 관람 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Movie Theater Style Test" />
+          <LandingConversionSection quizTitle="영화관 관람 스타일 테스트" />
         </div>
 
         <div className="mt-12">

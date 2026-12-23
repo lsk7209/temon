@@ -235,19 +235,19 @@ export default function MorningPhoneIntro() {
 
           <AutoGscLandingBoost testId="morning-phone" />
 
-          <AnswerEngineSection quizTitle="Morning Phone Habit Test" />
+          <AnswerEngineSection quizTitle="아침 핸드폰 체크 테스트" />
 
-          <LandingConversionSection quizTitle="Morning Phone Habit Test" />
+          <LandingConversionSection quizTitle="아침 핸드폰 체크 테스트" />
 
           <RelatedTestsSection testId="morning-phone" />
         </div>
       
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Morning Phone Test" />
+          <AnswerEngineSection quizTitle="아침 핸드폰 체크 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Morning Phone Test" />
+          <LandingConversionSection quizTitle="아침 핸드폰 체크 테스트" />
         </div>
 
         <div className="mt-12">

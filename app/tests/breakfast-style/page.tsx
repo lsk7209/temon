@@ -195,11 +195,11 @@ export default function BreakfastStyleIntro() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Breakfast Style Test" />
+          <AnswerEngineSection quizTitle="아침식사 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Breakfast Style Test" />
+          <LandingConversionSection quizTitle="아침식사 스타일 테스트" />
         </div>
 
         <div className="mt-12">

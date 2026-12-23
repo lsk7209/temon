@@ -186,8 +186,8 @@ export default function CleanStyleIntro() {
             />
           </div>
 
-          <div className="mt-12"><AnswerEngineSection quizTitle="Clean Style Test" /></div>
-          <div className="mt-12"><LandingConversionSection quizTitle="Clean Style Test" /></div>
+          <div className="mt-12"><AnswerEngineSection quizTitle="방청소 성격 테스트" /></div>
+          <div className="mt-12"><LandingConversionSection quizTitle="방청소 성격 테스트" /></div>
           <div className="mt-12"><RelatedTestsSection testId="clean-style" /></div>
           <section className="mb-8 mt-12">
             <FAQSection faqs={faqs} title="방청소 성격 테스트 자주 묻는 질문" />

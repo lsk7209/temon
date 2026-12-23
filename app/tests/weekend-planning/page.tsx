@@ -267,11 +267,11 @@ export default function WeekendPlanningIntro() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Weekend Planning Test" />
+          <AnswerEngineSection quizTitle="주말 계획 세우기 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Weekend Planning Test" />
+          <LandingConversionSection quizTitle="주말 계획 세우기 테스트" />
         </div>
 
         <div className="mt-12">

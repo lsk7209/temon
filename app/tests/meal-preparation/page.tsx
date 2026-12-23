@@ -105,11 +105,11 @@ export default function MealPreparationPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="meal-preparation" />
 
-          <AnswerEngineSection quizTitle="Meal Preparation Test" />
+          <AnswerEngineSection quizTitle="식사 준비 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Meal Preparation Test" />
+          <LandingConversionSection quizTitle="식사 준비 스타일 테스트" />
         </div>
 
         <div className="mt-12">

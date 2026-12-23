@@ -105,11 +105,11 @@ export default function MealGroupPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="meal-group" />
 
-          <AnswerEngineSection quizTitle="Meal Group Test" />
+          <AnswerEngineSection quizTitle="단체 식사 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Meal Group Test" />
+          <LandingConversionSection quizTitle="단체 식사 스타일 테스트" />
         </div>
 
         <div className="mt-12">

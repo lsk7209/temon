@@ -169,11 +169,11 @@ export default function FoodTextureIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-texture" />
 
-          <AnswerEngineSection quizTitle="Food Texture Test" />
+          <AnswerEngineSection quizTitle="음식 질감 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Texture Test" />
+          <LandingConversionSection quizTitle="음식 질감 선호도 테스트" />
         </div>
 
         <div className="mt-12">

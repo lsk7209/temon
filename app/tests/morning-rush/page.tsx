@@ -267,11 +267,11 @@ export default function MorningRushIntro() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Morning Rush Test" />
+          <AnswerEngineSection quizTitle="아침 바쁠 때 대처 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Morning Rush Test" />
+          <LandingConversionSection quizTitle="아침 바쁠 때 대처 테스트" />
         </div>
 
         <div className="mt-12">

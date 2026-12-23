@@ -105,11 +105,11 @@ export default function CookingCleanupPage() {
         <AutoGscLandingBoost testId="cooking-cleanup" />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Cooking Cleanup Test" />
+          <AnswerEngineSection quizTitle="요리 후 정리 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Cooking Cleanup Test" />
+          <LandingConversionSection quizTitle="요리 후 정리 스타일 테스트" />
         </div>
 
         <div className="mt-12">

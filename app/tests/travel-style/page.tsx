@@ -244,11 +244,11 @@ export default function TravelStyleIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="travel-style" />
 
-          <AnswerEngineSection quizTitle="Travel Style Test" />
+          <AnswerEngineSection quizTitle="여행 짐 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Travel Style Test" />
+          <LandingConversionSection quizTitle="여행 짐 스타일 테스트" />
         </div>
 
         <div className="mt-12">

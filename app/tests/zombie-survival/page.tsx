@@ -134,11 +134,11 @@ export default function ZombieSurvivalIntro() {
 
           <div className="max-w-2xl mx-auto">
             <div className="mt-12">
-              <AnswerEngineSection quizTitle="Zombie Survival Test" />
+              <AnswerEngineSection quizTitle="좀비 아포칼립스 생존 테스트" />
             </div>
 
             <div className="mt-12">
-              <LandingConversionSection quizTitle="Zombie Survival Test" />
+              <LandingConversionSection quizTitle="좀비 아포칼립스 생존 테스트" />
             </div>
 
             <div className="mt-12">

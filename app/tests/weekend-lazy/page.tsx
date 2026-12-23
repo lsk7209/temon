@@ -265,11 +265,11 @@ export default function WeekendLazyIntro() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Weekend Lazy Test" />
+          <AnswerEngineSection quizTitle="주말 게으름 피우기 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Weekend Lazy Test" />
+          <LandingConversionSection quizTitle="주말 게으름 피우기 테스트" />
         </div>
 
         <div className="mt-12">

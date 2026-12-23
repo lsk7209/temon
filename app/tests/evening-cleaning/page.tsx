@@ -237,11 +237,11 @@ export default function EveningCleaningIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="evening-cleaning" />
 
-          <AnswerEngineSection quizTitle="Evening Cleaning Test" />
+          <AnswerEngineSection quizTitle="저녁 정리 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Evening Cleaning Test" />
+          <LandingConversionSection quizTitle="저녁 정리 습관 테스트" />
         </div>
 
         <div className="mt-12">

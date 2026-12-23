@@ -105,11 +105,11 @@ export default function FoodColorPreferencePage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-color-preference" />
 
-          <AnswerEngineSection quizTitle="Food Color Preference Test" />
+          <AnswerEngineSection quizTitle="음식 색상 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Color Preference Test" />
+          <LandingConversionSection quizTitle="음식 색상 선호도 테스트" />
         </div>
 
         <div className="mt-12">

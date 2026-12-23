@@ -241,19 +241,19 @@ export default function YoutubeHabitIntro() {
 
           <AutoGscLandingBoost testId="youtube-habit" />
 
-          <AnswerEngineSection quizTitle="YouTube Habit Test" />
+          <AnswerEngineSection quizTitle="유튜브 시청 습관 테스트" />
 
-          <LandingConversionSection quizTitle="YouTube Habit Test" />
+          <LandingConversionSection quizTitle="유튜브 시청 습관 테스트" />
 
           <RelatedTestsSection testId="youtube-habit" />
         </div>
       
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Youtube Habit Test" />
+          <AnswerEngineSection quizTitle="유튜브 시청 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Youtube Habit Test" />
+          <LandingConversionSection quizTitle="유튜브 시청 습관 테스트" />
         </div>
 
         <div className="mt-12">

@@ -243,11 +243,11 @@ export default function CstoreRoutineIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="cstore-routine" />
 
-          <AnswerEngineSection quizTitle="Cstore Routine Test" />
+          <AnswerEngineSection quizTitle="편의점 루틴 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Cstore Routine Test" />
+          <LandingConversionSection quizTitle="편의점 루틴 테스트" />
         </div>
 
         <div className="mt-12">

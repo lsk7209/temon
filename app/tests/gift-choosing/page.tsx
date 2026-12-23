@@ -197,11 +197,11 @@ export default function GiftChoosingIntro() {
         </div>
       
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Gift Choosing Test" />
+          <AnswerEngineSection quizTitle="선물 고르는 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Gift Choosing Test" />
+          <LandingConversionSection quizTitle="선물 고르는 스타일 테스트" />
         </div>
 
         <div className="mt-12">

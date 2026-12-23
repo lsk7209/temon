@@ -182,8 +182,8 @@ export default function PizzaToppingIntro() {
             />
           </div>
 
-          <div className="mt-12"><AnswerEngineSection quizTitle="Pizza Topping Test" /></div>
-          <div className="mt-12"><LandingConversionSection quizTitle="Pizza Topping Test" /></div>
+          <div className="mt-12"><AnswerEngineSection quizTitle="피자 토핑 선택 테스트" /></div>
+          <div className="mt-12"><LandingConversionSection quizTitle="피자 토핑 선택 테스트" /></div>
           <div className="mt-12"><RelatedTestsSection testId="pizza-topping" /></div>
           <section className="mb-8 mt-12">
             <FAQSection faqs={faqs} title="피자 토핑 선택 테스트 자주 묻는 질문" />

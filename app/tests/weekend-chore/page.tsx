@@ -237,11 +237,11 @@ export default function WeekendChoreIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="weekend-chore" />
 
-          <AnswerEngineSection quizTitle="Weekend Chore Test" />
+          <AnswerEngineSection quizTitle="주말 집안일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Weekend Chore Test" />
+          <LandingConversionSection quizTitle="주말 집안일 테스트" />
         </div>
 
         <div className="mt-12">

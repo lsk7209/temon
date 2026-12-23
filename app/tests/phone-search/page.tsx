@@ -265,11 +265,11 @@ export default function PhoneSearchIntro() {
         </div>
       
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Phone Search Test" />
+          <AnswerEngineSection quizTitle="검색 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Phone Search Test" />
+          <LandingConversionSection quizTitle="검색 습관 테스트" />
         </div>
 
         <div className="mt-12">

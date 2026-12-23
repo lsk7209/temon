@@ -237,11 +237,11 @@ export default function EveningExerciseIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="evening-exercise" />
 
-          <AnswerEngineSection quizTitle="Evening Exercise Test" />
+          <AnswerEngineSection quizTitle="저녁 운동 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Evening Exercise Test" />
+          <LandingConversionSection quizTitle="저녁 운동 습관 테스트" />
         </div>
 
         <div className="mt-12">

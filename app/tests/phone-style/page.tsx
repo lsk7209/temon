@@ -141,11 +141,11 @@ export default function PhoneStyleIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="phone-style" />
 
-          <AnswerEngineSection quizTitle="Phone Style Test" />
+          <AnswerEngineSection quizTitle="스마트폰 사용 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Phone Style Test" />
+          <LandingConversionSection quizTitle="스마트폰 사용 스타일 테스트" />
         </div>
 
         <div className="mt-12">

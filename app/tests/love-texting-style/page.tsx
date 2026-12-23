@@ -243,11 +243,11 @@ export default function LoveTextingStyleIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="love-texting-style" />
 
-          <AnswerEngineSection quizTitle="Love Texting Style Test" />
+          <AnswerEngineSection quizTitle="연애 연락 텐션 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Love Texting Style Test" />
+          <LandingConversionSection quizTitle="연애 연락 텐션 테스트" />
         </div>
 
         <div className="mt-12">

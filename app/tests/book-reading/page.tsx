@@ -195,11 +195,11 @@ export default function BookReadingIntro() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Book Reading Test" />
+          <AnswerEngineSection quizTitle="책 읽는 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Book Reading Test" />
+          <LandingConversionSection quizTitle="책 읽는 습관 테스트" />
         </div>
 
         <div className="mt-12">

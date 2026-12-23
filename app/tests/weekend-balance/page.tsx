@@ -265,11 +265,11 @@ export default function WeekendBalanceIntro() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Weekend Balance Test" />
+          <AnswerEngineSection quizTitle="주말 균형잡기 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Weekend Balance Test" />
+          <LandingConversionSection quizTitle="주말 균형잡기 테스트" />
         </div>
 
         <div className="mt-12">

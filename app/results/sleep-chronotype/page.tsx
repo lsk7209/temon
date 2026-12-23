@@ -51,11 +51,11 @@ function ResultContent() {
     )
   }
 
-  const useCases = getTopicResultUseCases("Sleep Chronotype Test", result.name)
+  const useCases = getTopicResultUseCases("수면 크로노타입 테스트", result.name)
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-indigo-50 to-purple-50 dark:from-indigo-950 dark:to-purple-950">
-      <ResultFaqSchema quizTitle="Sleep Chronotype Test" resultName={result.name} />
+      <ResultFaqSchema quizTitle="수면 크로노타입 테스트" resultName={result.name} />
       <div className="container max-w-4xl mx-auto px-4 py-8">
         {/* 헤더 */}
         <div className="text-center mb-8">

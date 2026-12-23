@@ -199,11 +199,11 @@ export default function ChickenVsJjimdakIntro() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Chicken Vs Jjimdak Test" />
+          <AnswerEngineSection quizTitle="찜닭 vs 치킨 선택 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Chicken Vs Jjimdak Test" />
+          <LandingConversionSection quizTitle="찜닭 vs 치킨 선택 테스트" />
         </div>
 
         <div className="mt-12">

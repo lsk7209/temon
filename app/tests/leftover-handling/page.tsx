@@ -169,11 +169,11 @@ export default function LeftoverHandlingIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="leftover-handling" />
 
-          <AnswerEngineSection quizTitle="Leftover Handling Test" />
+          <AnswerEngineSection quizTitle="남은 음식 처리 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Leftover Handling Test" />
+          <LandingConversionSection quizTitle="남은 음식 처리 테스트" />
         </div>
 
         <div className="mt-12">

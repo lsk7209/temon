@@ -169,11 +169,11 @@ export default function SnackTimeIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="snack-time" />
 
-          <AnswerEngineSection quizTitle="Snack Time Test" />
+          <AnswerEngineSection quizTitle="간식 시간대 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Snack Time Test" />
+          <LandingConversionSection quizTitle="간식 시간대 테스트" />
         </div>
 
         <div className="mt-12">

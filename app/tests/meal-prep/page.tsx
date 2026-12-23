@@ -169,11 +169,11 @@ export default function MealPrepIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="meal-prep" />
 
-          <AnswerEngineSection quizTitle="Meal Prep Test" />
+          <AnswerEngineSection quizTitle="밀프렙 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Meal Prep Test" />
+          <LandingConversionSection quizTitle="밀프렙 스타일 테스트" />
         </div>
 
         <div className="mt-12">

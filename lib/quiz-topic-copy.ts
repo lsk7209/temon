@@ -314,7 +314,9 @@ export function getTopicResultFAQs(
     lowerTitle.includes("ramen") ||
     lowerTitle.includes("라면") ||
     lowerTitle.includes("spice") ||
-    lowerTitle.includes("food")
+    lowerTitle.includes("food") ||
+    lowerTitle.includes("매운맛") ||
+    lowerTitle.includes("브랜드")
   ) {
     return [
       {
@@ -359,7 +361,8 @@ export function getTopicResultFAQs(
     lowerTitle.includes("기상") ||
     lowerTitle.includes("phone") ||
     lowerTitle.includes("스마트폰") ||
-    lowerTitle.includes("휴대폰")
+    lowerTitle.includes("휴대폰") ||
+    lowerTitle.includes("핸드폰")
   ) {
     return [
       {
@@ -435,7 +438,9 @@ export function getTopicResultUseCases(
     lowerTitle.includes("ramen") ||
     lowerTitle.includes("라면") ||
     lowerTitle.includes("spice") ||
-    lowerTitle.includes("food")
+    lowerTitle.includes("food") ||
+    lowerTitle.includes("매운맛") ||
+    lowerTitle.includes("브랜드")
   ) {
     return [
       `${resultName} 결과는 익숙한 선택을 선호하는지, 새로운 조합을 시도하는지, 반복 주문 습관이 있는지 살펴볼 때 좋습니다.`,
@@ -458,7 +463,8 @@ export function getTopicResultUseCases(
     lowerTitle.includes("기상") ||
     lowerTitle.includes("phone") ||
     lowerTitle.includes("스마트폰") ||
-    lowerTitle.includes("휴대폰")
+    lowerTitle.includes("휴대폰") ||
+    lowerTitle.includes("핸드폰")
   ) {
     return [
       `${resultName} 결과는 매일 반복하는 실제 루틴 하나에 대입해 볼 때 가장 의미가 큽니다.`,
