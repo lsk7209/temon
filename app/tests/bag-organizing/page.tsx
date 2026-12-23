@@ -14,13 +14,13 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, ShoppingBag, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "bag organizing로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "가방 정리 스타일 테스트로 소지품을 챙기고 정리하는 방식을 16유형으로 확인하세요."
 // Full description for Google/AI
-const fullDescription = "bag organizing로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 bag organizing를 지금 바로 무료로 시작해보세요."
+const fullDescription = "가방 정리 스타일 테스트로 짐을 싸는 순서, 소지품 배치, 정리 기준에서 드러나는 나의 선택 패턴을 알아보세요. 12문항, 약 3분이면 16가지 유형 중 가장 가까운 결과를 무료로 확인할 수 있습니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "bag-organizing",
-  title: "bag organizing",
+  title: "가방 정리 스타일 테스트",
   shortDescription,
   fullDescription,
   keywords: "가방 테스트, 가방 정리, 정리 스타일, 성향 테스트, 심리테스트, 무료 테스트",
@@ -30,13 +30,13 @@ export const metadata: Metadata = generateQuizMetadata({
 })
 
 const faqs = [
-  ...getTopicQuizFAQs("bag organizing"),
+  ...getTopicQuizFAQs("가방 정리 스타일 테스트"),
 ]
 
 export default function BagOrganizingIntro() {
   const schemas = generateQuizSchemas({
     quizId: "bag-organizing",
-    title: "bag organizing",
+    title: "가방 정리 스타일 테스트",
     shortDescription,
     fullDescription,
     keywords: "가방 테스트, 가방 정리, 정리 스타일, 성향 테스트, 심리테스트, 무료 테스트",
@@ -208,7 +208,7 @@ export default function BagOrganizingIntro() {
 
         {/* FAQ Section for AI Bot Optimization */}
         <section className="mt-12 mb-8">
-          <FAQSection faqs={faqs} title="bag organizing 자주 묻는 질문" />
+          <FAQSection faqs={faqs} title="가방 정리 스타일 테스트 자주 묻는 질문" />
         </section>
 </main>
     </div>
