@@ -243,11 +243,11 @@ export default function KakaoReplyStyleIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="kakao-reply-style" />
 
-          <AnswerEngineSection quizTitle="Kakao Reply Style Test" />
+          <AnswerEngineSection quizTitle="카톡 답장 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Kakao Reply Style Test" />
+          <LandingConversionSection quizTitle="카톡 답장 스타일 테스트" />
         </div>
 
         <div className="mt-12">

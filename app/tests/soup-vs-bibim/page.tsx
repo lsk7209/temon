@@ -169,11 +169,11 @@ export default function SoupVsBibimIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="soup-vs-bibim" />
 
-          <AnswerEngineSection quizTitle="Soup Vs Bibim Test" />
+          <AnswerEngineSection quizTitle="국물 vs 비빔 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Soup Vs Bibim Test" />
+          <LandingConversionSection quizTitle="국물 vs 비빔 스타일 테스트" />
         </div>
 
         <div className="mt-12">

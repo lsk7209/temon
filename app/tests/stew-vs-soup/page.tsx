@@ -169,11 +169,11 @@ export default function StewVsSoupIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="stew-vs-soup" />
 
-          <AnswerEngineSection quizTitle="Stew Vs Soup Test" />
+          <AnswerEngineSection quizTitle="찌개 vs 국물 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Stew Vs Soup Test" />
+          <LandingConversionSection quizTitle="찌개 vs 국물 스타일 테스트" />
         </div>
 
         <div className="mt-12">

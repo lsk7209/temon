@@ -143,11 +143,11 @@ export default function FoodSpicinessPage() {
         />
       
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Food Spiciness Test" />
+          <AnswerEngineSection quizTitle="매운맛 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Spiciness Test" />
+          <LandingConversionSection quizTitle="매운맛 테스트" />
         </div>
 
         <div className="mt-12">

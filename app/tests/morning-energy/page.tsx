@@ -186,8 +186,8 @@ export default function MorningEnergyIntro() {
             />
           </div>
 
-          <div className="mt-12"><AnswerEngineSection quizTitle="Morning Energy Test" /></div>
-          <div className="mt-12"><LandingConversionSection quizTitle="Morning Energy Test" /></div>
+          <div className="mt-12"><AnswerEngineSection quizTitle="아침 에너지 관리 테스트" /></div>
+          <div className="mt-12"><LandingConversionSection quizTitle="아침 에너지 관리 테스트" /></div>
           <div className="mt-12"><RelatedTestsSection testId="morning-energy" /></div>
           <section className="mb-8 mt-12">
             <FAQSection faqs={faqs} title="아침 에너지 관리 테스트 자주 묻는 질문" />

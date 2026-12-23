@@ -237,11 +237,11 @@ export default function EveningSleepPrepIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="evening-sleep-prep" />
 
-          <AnswerEngineSection quizTitle="Evening Sleep Prep Test" />
+          <AnswerEngineSection quizTitle="잠들기 전 준비 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Evening Sleep Prep Test" />
+          <LandingConversionSection quizTitle="잠들기 전 준비 테스트" />
         </div>
 
         <div className="mt-12">

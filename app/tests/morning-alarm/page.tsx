@@ -186,8 +186,8 @@ export default function MorningAlarmIntro() {
             />
           </div>
 
-          <div className="mt-12"><AnswerEngineSection quizTitle="Morning Alarm Test" /></div>
-          <div className="mt-12"><LandingConversionSection quizTitle="Morning Alarm Test" /></div>
+          <div className="mt-12"><AnswerEngineSection quizTitle="아침 알람 대하는 방식 테스트" /></div>
+          <div className="mt-12"><LandingConversionSection quizTitle="아침 알람 대하는 방식 테스트" /></div>
           <div className="mt-12"><RelatedTestsSection testId="morning-alarm" /></div>
           <section className="mb-8 mt-12">
             <FAQSection faqs={faqs} title="아침 알람 대하는 방식 테스트 자주 묻는 질문" />

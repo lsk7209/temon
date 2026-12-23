@@ -243,11 +243,11 @@ export default function HamburgerComboIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="hamburger-combo" />
 
-          <AnswerEngineSection quizTitle="Hamburger Combo Test" />
+          <AnswerEngineSection quizTitle="햄버거 조합 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Hamburger Combo Test" />
+          <LandingConversionSection quizTitle="햄버거 조합 스타일 테스트" />
         </div>
 
         <div className="mt-12">

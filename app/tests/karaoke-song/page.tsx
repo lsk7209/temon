@@ -169,11 +169,11 @@ export default function KaraokeSongIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="karaoke-song" />
 
-          <AnswerEngineSection quizTitle="Karaoke Song Test" />
+          <AnswerEngineSection quizTitle="노래방 곡 선택 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Karaoke Song Test" />
+          <LandingConversionSection quizTitle="노래방 곡 선택 테스트" />
         </div>
 
         <div className="mt-12">

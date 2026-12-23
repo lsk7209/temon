@@ -109,9 +109,9 @@ export default function RamenMBTI() {
               </div>
             </section>
 
-            <AnswerEngineSection quizTitle="Ramen MBTI" />
+            <AnswerEngineSection quizTitle="라면 MBTI" />
 
-            <LandingConversionSection quizTitle="Ramen MBTI" />
+            <LandingConversionSection quizTitle="라면 MBTI" />
 
             <RelatedTestsSection testId="ramen-mbti" />
 

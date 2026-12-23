@@ -190,8 +190,8 @@ export default function WeekendRestIntro() {
             />
           </div>
 
-          <div className="mt-12"><AnswerEngineSection quizTitle="Weekend Rest Test" /></div>
-          <div className="mt-12"><LandingConversionSection quizTitle="Weekend Rest Test" /></div>
+          <div className="mt-12"><AnswerEngineSection quizTitle="주말 충전 방식 테스트" /></div>
+          <div className="mt-12"><LandingConversionSection quizTitle="주말 충전 방식 테스트" /></div>
           <div className="mt-12"><RelatedTestsSection testId="weekend-rest" /></div>
           <section className="mb-8 mt-12">
             <FAQSection faqs={faqs} title="주말 충전 방식 테스트 자주 묻는 질문" />

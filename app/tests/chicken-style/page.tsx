@@ -243,11 +243,11 @@ export default function ChickenStyleIntro() {
         <AutoGscLandingBoost testId="chicken-style" />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Chicken Style Test" />
+          <AnswerEngineSection quizTitle="치킨 주문 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Chicken Style Test" />
+          <LandingConversionSection quizTitle="치킨 주문 스타일 테스트" />
         </div>
 
         <div className="mt-12">

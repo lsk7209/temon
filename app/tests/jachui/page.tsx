@@ -182,8 +182,8 @@ export default function JachuiIntro() {
             />
           </div>
 
-          <div className="mt-12"><AnswerEngineSection quizTitle="Jachui Test" /></div>
-          <div className="mt-12"><LandingConversionSection quizTitle="Jachui Test" /></div>
+          <div className="mt-12"><AnswerEngineSection quizTitle="자취 밥상 스타일 테스트" /></div>
+          <div className="mt-12"><LandingConversionSection quizTitle="자취 밥상 스타일 테스트" /></div>
           <div className="mt-12"><RelatedTestsSection testId="jachui" /></div>
           <section className="mb-8 mt-12">
             <FAQSection faqs={faqs} title="자취 밥상 스타일 테스트 자주 묻는 질문" />

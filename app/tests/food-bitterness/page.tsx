@@ -105,11 +105,11 @@ export default function FoodBitternessPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-bitterness" />
 
-          <AnswerEngineSection quizTitle="Food Bitterness Test" />
+          <AnswerEngineSection quizTitle="쓴맛 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Bitterness Test" />
+          <LandingConversionSection quizTitle="쓴맛 선호도 테스트" />
         </div>
 
         <div className="mt-12">

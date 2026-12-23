@@ -245,9 +245,9 @@ export default function NTRPTestIntro() {
           </Card>
         </div>
 
-        <AnswerEngineSection quizTitle="NTRP Tennis Level Test" />
+        <AnswerEngineSection quizTitle="NTRP 테스트" />
 
-        <LandingConversionSection quizTitle="NTRP Tennis Level Test" />
+        <LandingConversionSection quizTitle="NTRP 테스트" />
 
         <RelatedTestsSection testId="ntrp-test" />
 

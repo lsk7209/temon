@@ -106,9 +106,9 @@ export default function SnowWhiteMBTI() {
         </div>
 
         <div className="max-w-2xl mx-auto">
-          <AnswerEngineSection quizTitle="Snow White Personality Test" />
+          <AnswerEngineSection quizTitle="백설공주 에겐테토 테스트" />
 
-          <LandingConversionSection quizTitle="Snow White Personality Test" />
+          <LandingConversionSection quizTitle="백설공주 에겐테토 테스트" />
 
           <RelatedTestsSection testId="snowwhite-mbti" />
         </div>

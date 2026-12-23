@@ -197,11 +197,11 @@ export default function BedMakingIntro() {
         </div>
       
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Bed Making Test" />
+          <AnswerEngineSection quizTitle="침대 정리 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Bed Making Test" />
+          <LandingConversionSection quizTitle="침대 정리 스타일 테스트" />
         </div>
 
         <div className="mt-12">

@@ -105,11 +105,11 @@ export default function FoodUmamiPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-umami" />
 
-          <AnswerEngineSection quizTitle="Food Umami Test" />
+          <AnswerEngineSection quizTitle="감칠맛 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Umami Test" />
+          <LandingConversionSection quizTitle="감칠맛 선호도 테스트" />
         </div>
 
         <div className="mt-12">

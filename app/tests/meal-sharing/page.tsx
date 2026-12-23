@@ -105,11 +105,11 @@ export default function MealSharingPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="meal-sharing" />
 
-          <AnswerEngineSection quizTitle="Meal Sharing Test" />
+          <AnswerEngineSection quizTitle="음식 공유 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Meal Sharing Test" />
+          <LandingConversionSection quizTitle="음식 공유 스타일 테스트" />
         </div>
 
         <div className="mt-12">

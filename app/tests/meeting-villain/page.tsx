@@ -106,11 +106,11 @@ export default function MeetingVillainIntro() {
             <div className="mt-12">
               <AutoGscLandingBoost testId="meeting-villain" />
 
-              <AnswerEngineSection quizTitle="Meeting Villain Test" />
+              <AnswerEngineSection quizTitle="회의 빌런 테스트" />
             </div>
 
             <div className="mt-12">
-              <LandingConversionSection quizTitle="Meeting Villain Test" />
+              <LandingConversionSection quizTitle="회의 빌런 테스트" />
             </div>
 
             <div className="mt-12">

@@ -105,11 +105,11 @@ export default function FoodGarnishingStylePage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-garnishing-style" />
 
-          <AnswerEngineSection quizTitle="Food Garnishing Style Test" />
+          <AnswerEngineSection quizTitle="음식 장식 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Garnishing Style Test" />
+          <LandingConversionSection quizTitle="음식 장식 선호도 테스트" />
         </div>
 
         <div className="mt-12">

@@ -105,11 +105,11 @@ export default function RestaurantPricePage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="restaurant-price" />
 
-          <AnswerEngineSection quizTitle="Restaurant Price Test" />
+          <AnswerEngineSection quizTitle="가격대 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Restaurant Price Test" />
+          <LandingConversionSection quizTitle="가격대 선호도 테스트" />
         </div>
 
         <div className="mt-12">

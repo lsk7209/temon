@@ -243,11 +243,11 @@ export default function OTTHabitsIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="ott-habits" />
 
-          <AnswerEngineSection quizTitle="Ott Habits Test" />
+          <AnswerEngineSection quizTitle="OTT 시청 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Ott Habits Test" />
+          <LandingConversionSection quizTitle="OTT 시청 습관 테스트" />
         </div>
 
         <div className="mt-12">

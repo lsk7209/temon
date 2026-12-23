@@ -105,11 +105,11 @@ export default function LunchPreferencePage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="lunch-preference" />
 
-          <AnswerEngineSection quizTitle="Lunch Preference Test" />
+          <AnswerEngineSection quizTitle="점심 식사 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Lunch Preference Test" />
+          <LandingConversionSection quizTitle="점심 식사 선호도 테스트" />
         </div>
 
         <div className="mt-12">

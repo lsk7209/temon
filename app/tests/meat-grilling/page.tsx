@@ -169,11 +169,11 @@ export default function MeatGrillingIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="meat-grilling" />
 
-          <AnswerEngineSection quizTitle="Meat Grilling Test" />
+          <AnswerEngineSection quizTitle="고기 굽는 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Meat Grilling Test" />
+          <LandingConversionSection quizTitle="고기 굽는 스타일 테스트" />
         </div>
 
         <div className="mt-12">

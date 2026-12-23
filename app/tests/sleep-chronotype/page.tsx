@@ -169,11 +169,11 @@ export default function SleepChronotypeIntro() {
         </div>
       
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Sleep Chronotype Test" />
+          <AnswerEngineSection quizTitle="수면 크로노타입 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Sleep Chronotype Test" />
+          <LandingConversionSection quizTitle="수면 크로노타입 테스트" />
         </div>
 
         <div className="mt-12">

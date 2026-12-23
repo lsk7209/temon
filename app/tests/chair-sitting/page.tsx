@@ -182,8 +182,8 @@ export default function ChairSittingIntro() {
             />
           </div>
 
-          <div className="mt-12"><AnswerEngineSection quizTitle="Chair Sitting Test" /></div>
-          <div className="mt-12"><LandingConversionSection quizTitle="Chair Sitting Test" /></div>
+          <div className="mt-12"><AnswerEngineSection quizTitle="의자 앉는 스타일 테스트" /></div>
+          <div className="mt-12"><LandingConversionSection quizTitle="의자 앉는 스타일 테스트" /></div>
           <div className="mt-12"><RelatedTestsSection testId="chair-sitting" /></div>
           <section className="mb-8 mt-12">
             <FAQSection faqs={faqs} title="의자 앉는 스타일 테스트 자주 묻는 질문" />

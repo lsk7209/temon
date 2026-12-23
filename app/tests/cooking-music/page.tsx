@@ -105,11 +105,11 @@ export default function CookingMusicPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="cooking-music" />
 
-          <AnswerEngineSection quizTitle="Cooking Music Test" />
+          <AnswerEngineSection quizTitle="요리할 때 음악 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Cooking Music Test" />
+          <LandingConversionSection quizTitle="요리할 때 음악 스타일 테스트" />
         </div>
 
         <div className="mt-12">

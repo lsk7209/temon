@@ -105,11 +105,11 @@ export default function CookingFollowPage() {
         <AutoGscLandingBoost testId="cooking-follow" />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Cooking Follow Test" />
+          <AnswerEngineSection quizTitle="레시피 따르기 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Cooking Follow Test" />
+          <LandingConversionSection quizTitle="레시피 따르기 스타일 테스트" />
         </div>
 
         <div className="mt-12">

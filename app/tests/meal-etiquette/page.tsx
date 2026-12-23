@@ -105,11 +105,11 @@ export default function MealEtiquettePage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="meal-etiquette" />
 
-          <AnswerEngineSection quizTitle="Meal Etiquette Test" />
+          <AnswerEngineSection quizTitle="식사 예절 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Meal Etiquette Test" />
+          <LandingConversionSection quizTitle="식사 예절 스타일 테스트" />
         </div>
 
         <div className="mt-12">

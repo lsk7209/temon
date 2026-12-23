@@ -169,11 +169,11 @@ export default function FoodAllergyIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-allergy" />
 
-          <AnswerEngineSection quizTitle="Food Allergy Test" />
+          <AnswerEngineSection quizTitle="알레르기 대처 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Allergy Test" />
+          <LandingConversionSection quizTitle="알레르기 대처 스타일 테스트" />
         </div>
 
         <div className="mt-12">

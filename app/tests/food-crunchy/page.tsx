@@ -105,11 +105,11 @@ export default function FoodCrunchyPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-crunchy" />
 
-          <AnswerEngineSection quizTitle="Food Crunchy Test" />
+          <AnswerEngineSection quizTitle="아삭함 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Crunchy Test" />
+          <LandingConversionSection quizTitle="아삭함 선호도 테스트" />
         </div>
 
         <div className="mt-12">

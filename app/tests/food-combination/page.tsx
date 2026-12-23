@@ -169,11 +169,11 @@ export default function FoodCombinationIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-combination" />
 
-          <AnswerEngineSection quizTitle="Food Combination Test" />
+          <AnswerEngineSection quizTitle="음식 조합 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Combination Test" />
+          <LandingConversionSection quizTitle="음식 조합 스타일 테스트" />
         </div>
 
         <div className="mt-12">

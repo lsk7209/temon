@@ -169,11 +169,11 @@ export default function ShowerHabitIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="shower-habit" />
 
-          <AnswerEngineSection quizTitle="Shower Habit Test" />
+          <AnswerEngineSection quizTitle="샤워 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Shower Habit Test" />
+          <LandingConversionSection quizTitle="샤워 습관 테스트" />
         </div>
 
         <div className="mt-12">

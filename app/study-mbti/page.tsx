@@ -252,9 +252,9 @@ export default function StudyMBTIIntro() {
           </Card>
         </div>
 
-        <AnswerEngineSection quizTitle="Study MBTI" />
+        <AnswerEngineSection quizTitle="공부 MBTI" />
 
-        <LandingConversionSection quizTitle="Study MBTI" />
+        <LandingConversionSection quizTitle="공부 MBTI" />
 
         <RelatedTestsSection testId="study-mbti" />
 

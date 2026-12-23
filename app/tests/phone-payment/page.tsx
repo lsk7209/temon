@@ -237,11 +237,11 @@ export default function PhonePaymentIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="phone-payment" />
 
-          <AnswerEngineSection quizTitle="Phone Payment Test" />
+          <AnswerEngineSection quizTitle="모바일 결제 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Phone Payment Test" />
+          <LandingConversionSection quizTitle="모바일 결제 스타일 테스트" />
         </div>
 
         <div className="mt-12">

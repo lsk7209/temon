@@ -273,11 +273,11 @@ export default function ConvenienceSnackIntro() {
         </div>
       
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Convenience Snack Test" />
+          <AnswerEngineSection quizTitle="편의점 간식 루틴 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Convenience Snack Test" />
+          <LandingConversionSection quizTitle="편의점 간식 루틴 테스트" />
         </div>
 
         <div className="mt-12">

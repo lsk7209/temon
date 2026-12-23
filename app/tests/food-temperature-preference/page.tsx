@@ -105,11 +105,11 @@ export default function FoodTemperaturePreferencePage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-temperature-preference" />
 
-          <AnswerEngineSection quizTitle="Food Temperature Preference Test" />
+          <AnswerEngineSection quizTitle="음식 온도 세밀 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Temperature Preference Test" />
+          <LandingConversionSection quizTitle="음식 온도 세밀 선호도 테스트" />
         </div>
 
         <div className="mt-12">

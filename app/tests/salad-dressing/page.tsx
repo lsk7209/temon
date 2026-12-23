@@ -182,8 +182,8 @@ export default function SaladDressingIntro() {
             />
           </div>
 
-          <div className="mt-12"><AnswerEngineSection quizTitle="Salad Dressing Test" /></div>
-          <div className="mt-12"><LandingConversionSection quizTitle="Salad Dressing Test" /></div>
+          <div className="mt-12"><AnswerEngineSection quizTitle="샐러드 드레싱 선택 테스트" /></div>
+          <div className="mt-12"><LandingConversionSection quizTitle="샐러드 드레싱 선택 테스트" /></div>
           <div className="mt-12"><RelatedTestsSection testId="salad-dressing" /></div>
           <section className="mb-8 mt-12">
             <FAQSection faqs={faqs} title="샐러드 드레싱 선택 테스트 자주 묻는 질문" />

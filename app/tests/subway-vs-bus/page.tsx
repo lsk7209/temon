@@ -169,11 +169,11 @@ export default function SubwayVsBusIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="subway-vs-bus" />
 
-          <AnswerEngineSection quizTitle="Subway Vs Bus Test" />
+          <AnswerEngineSection quizTitle="지하철 vs 버스 선택 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Subway Vs Bus Test" />
+          <LandingConversionSection quizTitle="지하철 vs 버스 선택 테스트" />
         </div>
 
         <div className="mt-12">

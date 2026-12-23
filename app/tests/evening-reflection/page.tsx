@@ -265,11 +265,11 @@ export default function EveningReflectionIntro() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Evening Reflection Test" />
+          <AnswerEngineSection quizTitle="저녁 하루 돌아보기 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Evening Reflection Test" />
+          <LandingConversionSection quizTitle="저녁 하루 돌아보기 테스트" />
         </div>
 
         <div className="mt-12">

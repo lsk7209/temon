@@ -105,11 +105,11 @@ export default function CookingComplexityPage() {
         <AutoGscLandingBoost testId="cooking-complexity" />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Cooking Complexity Test" />
+          <AnswerEngineSection quizTitle="요리 복잡도 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Cooking Complexity Test" />
+          <LandingConversionSection quizTitle="요리 복잡도 선호도 테스트" />
         </div>
 
         <div className="mt-12">

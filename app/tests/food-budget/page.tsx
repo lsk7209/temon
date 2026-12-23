@@ -105,11 +105,11 @@ export default function FoodBudgetPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-budget" />
 
-          <AnswerEngineSection quizTitle="Food Budget Test" />
+          <AnswerEngineSection quizTitle="음식 예산 관리 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Budget Test" />
+          <LandingConversionSection quizTitle="음식 예산 관리 스타일 테스트" />
         </div>
 
         <div className="mt-12">

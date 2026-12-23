@@ -249,9 +249,9 @@ export default function BungeoppangIntro() {
 
         <AutoGscLandingBoost testId="bungeoppang" />
 
-        <AnswerEngineSection quizTitle="Bungeoppang Style Test" />
+        <AnswerEngineSection quizTitle="붕어빵 취향 테스트" />
 
-        <LandingConversionSection quizTitle="Bungeoppang Style Test" />
+        <LandingConversionSection quizTitle="붕어빵 취향 테스트" />
 
         <RelatedTestsSection testId="bungeoppang" />
 

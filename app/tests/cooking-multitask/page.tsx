@@ -134,11 +134,11 @@ export default function CookingMultitaskPage() {
         />
       
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Cooking Multitask Test" />
+          <AnswerEngineSection quizTitle="멀티태스킹 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Cooking Multitask Test" />
+          <LandingConversionSection quizTitle="멀티태스킹 테스트" />
         </div>
 
         <div className="mt-12">

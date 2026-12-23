@@ -105,11 +105,11 @@ export default function MealSoloPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="meal-solo" />
 
-          <AnswerEngineSection quizTitle="Meal Solo Test" />
+          <AnswerEngineSection quizTitle="혼밥 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Meal Solo Test" />
+          <LandingConversionSection quizTitle="혼밥 스타일 테스트" />
         </div>
 
         <div className="mt-12">

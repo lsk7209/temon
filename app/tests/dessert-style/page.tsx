@@ -273,11 +273,11 @@ export default function DessertStyleIntro() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Dessert Style Test" />
+          <AnswerEngineSection quizTitle="디저트 취향 성격 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Dessert Style Test" />
+          <LandingConversionSection quizTitle="디저트 취향 성격 테스트" />
         </div>
 
         <div className="mt-12">

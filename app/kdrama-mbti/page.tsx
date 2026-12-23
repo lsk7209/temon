@@ -59,10 +59,10 @@ export default function KDramaMBTIIntro() {
       <article>
         <KDramaClient />
         <section className="container mx-auto px-4 pb-4 max-w-2xl">
-          <AnswerEngineSection quizTitle="K-Drama MBTI Test" />
+          <AnswerEngineSection quizTitle="K-드라마 클리셰 테스트" />
         </section>
         <section className="container mx-auto px-4 pb-4 max-w-2xl">
-          <LandingConversionSection quizTitle="K-Drama MBTI Test" />
+          <LandingConversionSection quizTitle="K-드라마 클리셰 테스트" />
         </section>
         <section className="container mx-auto px-4 py-4 max-w-2xl">
           <RelatedTestsSection testId="kdrama-mbti" />

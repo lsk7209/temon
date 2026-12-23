@@ -267,11 +267,11 @@ export default function PhoneNotificationIntro() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Phone Notification Test" />
+          <AnswerEngineSection quizTitle="알림 대하는 방식 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Phone Notification Test" />
+          <LandingConversionSection quizTitle="알림 대하는 방식 테스트" />
         </div>
 
         <div className="mt-12">

@@ -133,11 +133,11 @@ export default function CookingExperimentPage() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Cooking Experiment Test" />
+          <AnswerEngineSection quizTitle="요리 실험 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Cooking Experiment Test" />
+          <LandingConversionSection quizTitle="요리 실험 스타일 테스트" />
         </div>
 
         <div className="mt-12">

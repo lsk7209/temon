@@ -6,7 +6,7 @@ import { generateMbtiResultMetadata } from "@/lib/quiz-seo-utils"
 const defaultResult = MEETING_VILLAIN_RESULTS.ISTJ
 
 export const metadata: Metadata = generateMbtiResultMetadata({
-  quizTitle: "Meeting Villain Test",
+  quizTitle: "회의 빌런 테스트",
   resultName: defaultResult.name,
   resultCode: defaultResult.mbti,
   summary: defaultResult.summary,
@@ -17,7 +17,7 @@ export default function MeetingVillainResultPage() {
   return (
     <MbtiResultPage
       testId="meeting-villain"
-      quizTitle="Meeting Villain Test"
+      quizTitle="회의 빌런 테스트"
       testPath="/tests/meeting-villain/test"
       results={MEETING_VILLAIN_RESULTS}
       theme={{

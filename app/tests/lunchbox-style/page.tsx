@@ -169,11 +169,11 @@ export default function LunchboxStyleIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="lunchbox-style" />
 
-          <AnswerEngineSection quizTitle="Lunchbox Style Test" />
+          <AnswerEngineSection quizTitle="도시락 싸는 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Lunchbox Style Test" />
+          <LandingConversionSection quizTitle="도시락 싸는 스타일 테스트" />
         </div>
 
         <div className="mt-12">

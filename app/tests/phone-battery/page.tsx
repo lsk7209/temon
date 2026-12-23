@@ -237,11 +237,11 @@ export default function PhoneBatteryIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="phone-battery" />
 
-          <AnswerEngineSection quizTitle="Phone Battery Test" />
+          <AnswerEngineSection quizTitle="배터리 관리 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Phone Battery Test" />
+          <LandingConversionSection quizTitle="배터리 관리 테스트" />
         </div>
 
         <div className="mt-12">

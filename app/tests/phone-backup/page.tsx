@@ -237,11 +237,11 @@ export default function PhoneBackupIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="phone-backup" />
 
-          <AnswerEngineSection quizTitle="Phone Backup Test" />
+          <AnswerEngineSection quizTitle="폰 백업 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Phone Backup Test" />
+          <LandingConversionSection quizTitle="폰 백업 습관 테스트" />
         </div>
 
         <div className="mt-12">

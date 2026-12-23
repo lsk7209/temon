@@ -105,11 +105,11 @@ export default function FoodChewyPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-chewy" />
 
-          <AnswerEngineSection quizTitle="Food Chewy Test" />
+          <AnswerEngineSection quizTitle="쫄깃함 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Chewy Test" />
+          <LandingConversionSection quizTitle="쫄깃함 선호도 테스트" />
         </div>
 
         <div className="mt-12">

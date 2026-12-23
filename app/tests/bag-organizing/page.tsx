@@ -195,11 +195,11 @@ export default function BagOrganizingIntro() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Bag Organizing Test" />
+          <AnswerEngineSection quizTitle="가방 정리 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Bag Organizing Test" />
+          <LandingConversionSection quizTitle="가방 정리 스타일 테스트" />
         </div>
 
         <div className="mt-12">

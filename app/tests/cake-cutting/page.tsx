@@ -195,11 +195,11 @@ export default function CakeCuttingIntro() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Cake Cutting Test" />
+          <AnswerEngineSection quizTitle="케이크 자르는 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Cake Cutting Test" />
+          <LandingConversionSection quizTitle="케이크 자르는 스타일 테스트" />
         </div>
 
         <div className="mt-12">

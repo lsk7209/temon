@@ -237,11 +237,11 @@ export default function PhoneMessageIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="phone-message" />
 
-          <AnswerEngineSection quizTitle="Phone Message Test" />
+          <AnswerEngineSection quizTitle="메시지 답장 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Phone Message Test" />
+          <LandingConversionSection quizTitle="메시지 답장 스타일 테스트" />
         </div>
 
         <div className="mt-12">

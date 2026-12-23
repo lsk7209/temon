@@ -133,11 +133,11 @@ export default function StoreChoicePage() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Store Choice Test" />
+          <AnswerEngineSection quizTitle="매장 선택 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Store Choice Test" />
+          <LandingConversionSection quizTitle="매장 선택 스타일 테스트" />
         </div>
 
         <div className="mt-12">

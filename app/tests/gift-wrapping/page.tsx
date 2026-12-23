@@ -169,11 +169,11 @@ export default function GiftWrappingIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="gift-wrapping" />
 
-          <AnswerEngineSection quizTitle="Gift Wrapping Test" />
+          <AnswerEngineSection quizTitle="포장지 뜯는 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Gift Wrapping Test" />
+          <LandingConversionSection quizTitle="포장지 뜯는 스타일 테스트" />
         </div>
 
         <div className="mt-12">

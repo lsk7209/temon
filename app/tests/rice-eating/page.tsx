@@ -169,11 +169,11 @@ export default function RiceEatingIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="rice-eating" />
 
-          <AnswerEngineSection quizTitle="Rice Eating Test" />
+          <AnswerEngineSection quizTitle="밥 먹는 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Rice Eating Test" />
+          <LandingConversionSection quizTitle="밥 먹는 스타일 테스트" />
         </div>
 
         <div className="mt-12">

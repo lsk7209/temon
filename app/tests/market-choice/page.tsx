@@ -105,11 +105,11 @@ export default function MarketChoicePage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="market-choice" />
 
-          <AnswerEngineSection quizTitle="Market Choice Test" />
+          <AnswerEngineSection quizTitle="시장 선택 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Market Choice Test" />
+          <LandingConversionSection quizTitle="시장 선택 스타일 테스트" />
         </div>
 
         <div className="mt-12">

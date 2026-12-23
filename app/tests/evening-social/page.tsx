@@ -186,8 +186,8 @@ export default function EveningSocialIntro() {
             />
           </div>
 
-          <div className="mt-12"><AnswerEngineSection quizTitle="Evening Social Test" /></div>
-          <div className="mt-12"><LandingConversionSection quizTitle="Evening Social Test" /></div>
+          <div className="mt-12"><AnswerEngineSection quizTitle="저녁 약속 대하는 방식 테스트" /></div>
+          <div className="mt-12"><LandingConversionSection quizTitle="저녁 약속 대하는 방식 테스트" /></div>
           <div className="mt-12"><RelatedTestsSection testId="evening-social" /></div>
           <section className="mb-8 mt-12">
             <FAQSection faqs={faqs} title="저녁 약속 대하는 방식 테스트 자주 묻는 질문" />

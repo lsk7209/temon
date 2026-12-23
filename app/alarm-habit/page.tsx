@@ -248,9 +248,9 @@ export default function AlarmHabitIntro() {
           </Card>
         </div>
 
-        <AnswerEngineSection quizTitle="Alarm Habit MBTI" />
+        <AnswerEngineSection quizTitle="알람 습관 MBTI" />
 
-        <LandingConversionSection quizTitle="Alarm Habit MBTI" />
+        <LandingConversionSection quizTitle="알람 습관 MBTI" />
 
         <RelatedTestsSection testId="alarm-habit" />
 

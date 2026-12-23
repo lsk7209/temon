@@ -243,11 +243,11 @@ export default function LoveReactionIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="love-reaction" />
 
-          <AnswerEngineSection quizTitle="Love Reaction Test" />
+          <AnswerEngineSection quizTitle="연애 상황 반응 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Love Reaction Test" />
+          <LandingConversionSection quizTitle="연애 상황 반응 테스트" />
         </div>
 
         <div className="mt-12">

@@ -265,11 +265,11 @@ export default function PhonePhotoIntro() {
         </div>
       
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Phone Photo Test" />
+          <AnswerEngineSection quizTitle="사진 찍는 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Phone Photo Test" />
+          <LandingConversionSection quizTitle="사진 찍는 습관 테스트" />
         </div>
 
         <div className="mt-12">

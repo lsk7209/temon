@@ -6,7 +6,7 @@ import { generateMbtiResultMetadata } from "@/lib/quiz-seo-utils"
 const defaultResult = ZOMBIE_SURVIVAL_RESULTS.ISTJ
 
 export const metadata: Metadata = generateMbtiResultMetadata({
-  quizTitle: "Zombie Survival Test",
+  quizTitle: "좀비 아포칼립스 생존 테스트",
   resultName: defaultResult.name,
   resultCode: defaultResult.mbti,
   summary: defaultResult.summary,
@@ -17,7 +17,7 @@ export default function ZombieSurvivalResultPage() {
   return (
     <MbtiResultPage
       testId="zombie-survival"
-      quizTitle="Zombie Survival Test"
+      quizTitle="좀비 아포칼립스 생존 테스트"
       testPath="/tests/zombie-survival/test"
       results={ZOMBIE_SURVIVAL_RESULTS}
       theme={{
