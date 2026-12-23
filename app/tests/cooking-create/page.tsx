@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { FlaskConical } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "레시피 창조 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "영감을 얻고 기록하고 고치는 방식으로 보는 나만의 레시피 창조 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "레시피 창조 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 레시피 창조 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "레시피 창조 스타일 테스트는 새로운 레시피를 만들 때 어디서 영감을 얻는지, 만든 레시피를 기록하고 개선하는지, 실패했을 때 어떻게 하는지를 봅니다. 12문항으로 나만의 요리를 만드는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-create",

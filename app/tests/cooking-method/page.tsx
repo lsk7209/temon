@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { ChefHat } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "조리 방법 선호도로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "재료나 시간이 부족할 때 고르는 조리법으로 보는 조리 방법 선호도 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "조리 방법 선호도 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 조리 방법 선호도 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "조리 방법 선호도 테스트는 굽기, 볶기, 끓이기 같은 조리법을 고르다가 재료가 없을 때, 시간이 부족할 때, 요리를 망쳤을 때 어떻게 하는지를 봅니다. 12문항으로 조리법을 정하는 기준에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-method",

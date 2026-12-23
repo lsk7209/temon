@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Palette } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "플레이팅 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "예쁘게 담고 사진 찍고 보여 주는 방식으로 보는 플레이팅 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "플레이팅 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 플레이팅 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "플레이팅 스타일 테스트는 음식이 예쁘지 않게 나왔을 때, 너무 예뻐서 먹기 아까울 때, 사진을 찍어 올리려는데 맛이 없을 때의 반응을 봅니다. 12문항으로 음식을 담고 보여 주는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-presentation",

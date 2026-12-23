@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Share2 } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "요리 공유 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "레시피를 알려 주고 사진을 올리고 선물하는 방식으로 보는 요리 공유 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "요리 공유 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 요리 공유 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "요리 공유 스타일 테스트는 맛있는 요리를 만들었을 때 레시피를 알려 주는지, 사진을 올리는지, 음식을 선물하는지, 피드백을 받는 태도를 봅니다. 12문항으로 요리를 나누는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-share",

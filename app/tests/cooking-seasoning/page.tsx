@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Sprout } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "양념 사용 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "소금을 쏟았을 때, 양념이 없을 때 간 맞추는 방식으로 보는 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "양념 사용 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 양념 사용 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "양념 사용 스타일 테스트는 소금을 너무 많이 쏟았을 때, 필요한 고춧가루가 집에 없을 때, 간을 봤는데 맛이 이상할 때의 대처를 봅니다. 12문항으로 계량대로 넣는지 감으로 넣는지, 간을 맞추는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-seasoning",

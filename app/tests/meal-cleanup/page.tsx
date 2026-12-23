@@ -13,9 +13,9 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "식사 후 정리 스타일로 알아보는 나의 성격 유형 테스트"
+const shortDescription = "설거지를 바로 할지 미룰지, 식사 후 뒷정리 습관으로 보는 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "식사 후 정리 스타일 테스트로 알아보는 나의 성격! 12개의 질문으로 16가지 유형 중 당신은 어떤 유형일까요? 재미있는 식사 후 정리 스타일 테스트를 지금 바로 무료로 시작해보세요."
+const fullDescription = "식사 후 정리 스타일 테스트는 설거지가 쌓였을 때 바로 하는지 미루는지, 정리하는 순서, 같이 사는 사람과 정리를 나누는 방식을 봅니다. 12문항으로 식사 뒤 뒷정리 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "meal-cleanup",
