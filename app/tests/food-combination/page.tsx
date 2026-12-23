@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, UtensilsCrossed, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식 섞어 먹기 vs 따로 먹기로 16유형 성향을 분석합니다. 조합 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "밥과 반찬을 섞어 먹을지 따로 먹을지로 보는 음식 조합 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "음식 섞어 먹기 vs 따로 먹기로 16유형 성향을 분석합니다. 조합 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "음식 조합 스타일 테스트는 밥과 반찬을 섞어 먹는지 따로 먹는지, 국물에 밥을 말아 먹는지, 새로운 조합을 시도하는지를 봅니다. 12문항으로 섞어 먹기와 따로 먹기 사이에서 드러나는 16가지 식사 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-combination",

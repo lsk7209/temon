@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Camera, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식 사진 찍는 방식으로 16유형 성향을 분석합니다. 사진 한 장에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "먹기 전에 구도를 잡을지 바로 먹을지로 보는 음식 사진 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "음식 사진 찍는 방식으로 16유형 성향을 분석합니다. 사진 한 장에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "음식 사진 스타일 테스트는 먹기 전에 구도를 고민해 사진을 찍는지, 바로 먹는지, SNS에 올리는지를 봅니다. 12문항으로 음식 앞에서 드러나는 기록 습관과 공유 방식을 16가지 결과로 정리합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-photography",

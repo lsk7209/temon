@@ -16,7 +16,7 @@ import { Clock, Cake, Sparkles } from "lucide-react"
 // Naver-optimized description (under 80 chars)
 const shortDescription = "케이크 자르는 방식, 조각 선택으로 16유형 성향을 분석합니다. 케이크 자르는 습관으로 알아보는 나의 성격. 12문항, 결과 공유 이미지 ..."
 // Full description for Google/AI
-const fullDescription = "케이크 자르는 방식, 조각 선택으로 16유형 성향을 분석합니다. 케이크 자르는 습관으로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "케이크 자르는 스타일 테스트는 생일 케이크를 몇 조각으로 어떻게 자르는지, 장식이 예쁠 때, 여러 사람에게 나눠 줄 때 어떤 조각을 고르는지를 봅니다. 12문항으로 케이크를 나누는 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cake-cutting",

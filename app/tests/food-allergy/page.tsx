@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, AlertTriangle, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "알레르기 음식 피하는 방식으로 16유형 성향을 분석합니다. 알레르기 대처 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "알레르기 성분을 확인하고 알리는 방식으로 보는 재미용 성향 테스트 16유형"
 // Full description for Google/AI
-const fullDescription = "알레르기 음식 피하는 방식으로 16유형 성향을 분석합니다. 알레르기 대처 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "알레르기 대처 스타일 테스트는 메뉴에 알레르기 성분이 있을 때 어떻게 확인하는지, 주변에 내 알레르기를 알리는 방식을 봅니다. 12문항으로 조심하는 방식에서 드러나는 16가지 성향을 재미로 확인하며, 의학적 판단을 대신하지는 않습니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-allergy",

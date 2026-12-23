@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, ChefHat, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "양념 사용량과 방식으로 16유형 성향을 분석합니다. 양념 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "양념의 양과 조합, 새 양념 도전으로 보는 양념 사용 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "양념 사용량과 방식으로 16유형 성향을 분석합니다. 양념 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "양념 선택 스타일 테스트는 요리에 넣을 양념의 양을 정하는 방식, 여러 양념을 섞어 쓰는지, 새로운 양념을 시도하는지를 봅니다. 12문항으로 양념을 고르고 쓰는 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-seasoning",

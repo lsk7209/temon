@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, UtensilsCrossed, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "식당 고르는 기준과 방식으로 16유형 성향을 분석합니다. 식당 선택 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "리뷰를 따질지 익숙한 곳으로 갈지, 식당 고르는 방식으로 보는 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "식당 고르는 기준과 방식으로 16유형 성향을 분석합니다. 식당 선택 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "식당 선택 스타일 테스트는 리뷰와 정보를 따져 식당을 고르는지, 익숙한 곳으로 가는지, 그날 기분대로 정하는지를 봅니다. 12문항으로 외식 장소를 정할 때 드러나는 결정 방식을 16가지 결과로 정리합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "restaurant-choice",

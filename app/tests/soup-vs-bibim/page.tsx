@@ -16,7 +16,7 @@ import { Clock, UtensilsCrossed, Sparkles } from "lucide-react"
 // Naver-optimized description (under 80 chars)
 const shortDescription = "국물 있는 음식 vs 비빔 음식 선호도로 16유형 성향을 분석합니다. 국물파 vs 비빔파로 알아보는 나의 성격. 12문항, 결과 공유 이미..."
 // Full description for Google/AI
-const fullDescription = "국물 있는 음식 vs 비빔 음식 선호도로 16유형 성향을 분석합니다. 국물파 vs 비빔파로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "국물 vs 비빔 스타일 테스트는 된장찌개와 비빔밥 중 무엇을 고르는지, 국물이 너무 뜨거울 때, 비빔 재료가 다 섞였을 때의 반응을 봅니다. 12문항으로 국물파와 비빔파 사이에서 드러나는 16가지 식사 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "soup-vs-bibim",

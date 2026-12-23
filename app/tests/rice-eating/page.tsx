@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, UtensilsCrossed, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "밥 먹는 방식과 반찬 조합으로 16유형 성향을 분석합니다. 밥 한 숟가락에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "반찬 조합과 먹는 순서로 보는 밥 먹는 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "밥 먹는 방식과 반찬 조합으로 16유형 성향을 분석합니다. 밥 한 숟가락에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "밥 먹는 스타일 테스트는 반찬 조합을 계획적으로 맞추는지, 익숙한 반찬부터 먹는지, 천천히 꼼꼼하게 먹는지를 봅니다. 12문항으로 한 끼 식사에서 드러나는 식습관과 성향을 16가지 결과로 정리합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "rice-eating",

@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Share2, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식을 나누는 방식과 태도로 16유형 성향을 분석합니다. 나눔 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "똑같이 나눌지 골고루 챙길지, 함께 먹을 때의 배려로 보는 음식 나눔 16유형"
 // Full description for Google/AI
-const fullDescription = "음식을 나누는 방식과 태도로 16유형 성향을 분석합니다. 나눔 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "음식 나눔 스타일 테스트는 함께 먹을 때 정확히 똑같이 나누는지, 골고루 챙겨 주는지, 분위기를 보며 나누는지를 봅니다. 12문항으로 나눠 먹는 자리에서 드러나는 배려 방식을 16가지 결과로 정리합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-sharing",

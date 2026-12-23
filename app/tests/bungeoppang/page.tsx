@@ -15,7 +15,7 @@ import { generateQuizMetadata, generateQuizSchemas, getDefaultQuizFAQs } from "@
 // Naver-optimized description (under 80 chars)
 const shortDescription = "붕어빵 취향 테스트. 맛 선택·구매 방식·먹는 습관 16유형 분석!"
 // Full description for Google/AI
-const fullDescription = "붕어빵 취향 테스트로 알아보는 나의 유형! 붕어빵 맛 선택, 구매 방식, 먹는 습관으로 16유형을 분석합니다. 팥, 슈크림, 고구마 등 다양한 맛 선택부터 구매 방식, 먹는 습관까지. 12문항, 약 3분 소요, 결과 공유 이미지 자동 생성. 재미있는 붕어빵 테스트를 지금 시작해보세요."
+const fullDescription = "붕어빵 취향 테스트는 팥, 슈크림, 고구마 중 무엇을 고르는지, 몇 개를 사는지, 막 구운 붕어빵을 어떻게 먹는지를 봅니다. 12문항으로 맛 선택과 구매 방식, 먹는 습관에서 드러나는 나의 붕어빵 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "bungeoppang",
