@@ -427,6 +427,24 @@ export function generateGenericResultMetadata(config: {
  * Generate metadata for test pages (/test/page.tsx)
  * These are client component pages, so we need a server wrapper
  */
+/**
+ * 문항 진행 페이지(/tests/{quizId}/test)용 메타데이터.
+ * 이 페이지들은 "use client"라 자체 metadata를 export할 수 없어서,
+ * 각 test/layout.tsx가 이 함수로 퀴즈별 제목·대표 주소·noindex를 지정한다.
+ * 없으면 상위 app/tests 레이아웃이나 루트 레이아웃의 제목과 canonical을 물려받는다.
+ */
+export function generateQuestionFlowMetadata(quizId: string, quizName: string): Metadata {
+  const quizTitle = quizName.replace(/\s*테스트$/, "");
+  return generateTestPageMetadata({
+    quizId,
+    quizTitle,
+    shortDescription: `${quizName} 문항 진행 페이지. 답을 고르면 나와 가까운 유형을 알려드려요.`,
+    fullDescription: `${quizName} 문항에 답하고 나와 가장 가까운 결과 유형을 확인해 보세요. 가입 없이 무료로 진행할 수 있습니다.`,
+    keywords: `${quizName}, 성격 테스트, 무료 테스트`,
+    canonical: `/tests/${quizId}/test`,
+  });
+}
+
 export function generateTestPageMetadata(config: {
   quizId: string;
   quizTitle: string;
