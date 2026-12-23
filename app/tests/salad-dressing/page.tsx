@@ -174,7 +174,7 @@ export default function SaladDressingIntro() {
               summary="샐러드 드레싱 선택 테스트는 샐러드 테스트, 드레싱 테스트, 샐러드 드레싱 테스트를 찾는 검색 의도에 맞춘 무료 성향 테스트입니다. 드레싱 종류와 양, 맛과 건강의 우선순위, 재료 조합 기준을 바탕으로 16가지 샐러드 취향 유형을 보여줍니다."
               guides={gscGuides}
               relatedLinks={[
-                { href: "/tests/taste-preference", label: "입맛 취향 테스트" },
+                { href: "/tests/food-sweetness", label: "단맛 선호도 테스트" },
                 { href: "/tests/food-ordering", label: "음식 주문 스타일 테스트" },
                 { href: "/tests/dessert-style", label: "디저트 취향 테스트" },
               ]}

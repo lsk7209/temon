@@ -806,8 +806,8 @@ const BLOG_POSTS: BlogPost[] = [
         reason: "식사 습관을 더 구체적으로 비교할 수 있습니다.",
       },
       {
-        title: "매운맛 취향 테스트",
-        href: "/tests/spice-tolerance",
+        title: "매운맛 선호도 테스트",
+        href: "/tests/food-spiciness",
         reason: "자극과 안정감의 균형을 가볍게 볼 수 있습니다.",
       },
     ],
@@ -1511,7 +1511,7 @@ const BLOG_POSTS: BlogPost[] = [
     relatedTests: [
       {
         title: "완벽주의 균형 테스트",
-        href: "/tests/study-mbti",
+        href: "/tests/perfection-balance-1xQC",
         reason: "높은 기준과 실행 피로의 균형을 확인하기 좋습니다.",
       },
       {

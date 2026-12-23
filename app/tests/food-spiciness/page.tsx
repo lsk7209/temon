@@ -136,7 +136,7 @@ export default function FoodSpicinessPage() {
           guides={gscGuides}
           relatedLinks={[
             { href: "/tests/ramen-mbti", label: "라면 테스트" },
-            { href: "/tests/taste-preference", label: "입맛 취향 테스트" },
+            { href: "/tests/food-sweetness", label: "단맛 선호도 테스트" },
             { href: "/tests/food-temperature", label: "음식 온도 취향 테스트" },
           ]}
           tone="orange"

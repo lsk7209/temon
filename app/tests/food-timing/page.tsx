@@ -192,7 +192,7 @@ export default function FoodTimingIntro() {
             relatedLinks={[
               { href: "/tests/food-ordering", label: "주문 방식 테스트" },
               { href: "/tests/evening-meal", label: "저녁 식사 루틴 테스트" },
-              { href: "/tests/breakfast-style", label: "아침 식사 스타일 테스트" },
+              { href: "/tests/breakfast-preference", label: "아침 식사 선호도 테스트" },
             ]}
             tone="orange"
           />
