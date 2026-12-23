@@ -1753,7 +1753,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-method",
     title: "👨‍🍳 조리 방법 선호도 테스트",
-    description: "조리 방법 선호도 테스트는 요리 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "조리 방법 선호도 테스트는 굽기, 볶기, 끓이기 같은 조리법을 고르다가 재료가 없을 때, 시간이 부족할 때, 요리를 망쳤을 때 어떻게 하는지를 봅니다. 12문항으로 조리법을 정하는 기준에서 드러나는 16가지 유형을 확인합니다.",
     icon: ChefHat,
     href: "/tests/cooking-method",
     color: "from-orange-500 via-red-500 to-pink-500",
@@ -1767,7 +1767,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-time",
     title: "⏱️ 조리 시간 선호도 테스트",
-    description: "조리 시간 선호도 테스트는 요리 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "조리 시간 선호도 테스트는 타이머가 울렸는데 아직 안 익었을 때, 넣어야 할 재료를 깜빡했을 때, 친구가 맛보자고 할 때의 대처를 봅니다. 12문항으로 요리에 시간을 쓰는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Timer,
     href: "/tests/cooking-time",
     color: "from-blue-500 via-indigo-500 to-purple-500",
@@ -1781,7 +1781,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-complexity",
     title: "🎯 요리 복잡도 선호도 테스트",
-    description: "요리 복잡도 선호도 테스트는 조리 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "요리 복잡도 선호도 테스트는 손이 많이 가는 요리를 하려다 재료나 시간이 부족할 때, 배가 너무 고플 때 그대로 밀고 가는지 간단한 요리로 바꾸는지를 봅니다. 12문항으로 요리 난이도를 고르는 16가지 유형을 확인합니다.",
     icon: Layers,
     href: "/tests/cooking-complexity",
     color: "from-purple-500 via-violet-500 to-fuchsia-500",
@@ -1795,7 +1795,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-experiment",
     title: "🧪 요리 실험 스타일 테스트",
-    description: "요리 실험 스타일 테스트는 조리 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "요리 실험 스타일 테스트는 재료를 낯설게 조합해 볼 때, 맛이 이상하게 나왔을 때, 실험하다 요리를 망쳤을 때의 반응을 봅니다. 12문항으로 새로운 맛에 도전하는 방식에서 드러나는 16가지 요리 실험 유형을 확인합니다.",
     icon: FlaskConical,
     href: "/tests/cooking-experiment",
     color: "from-yellow-500 via-amber-500 to-orange-500",
@@ -1809,7 +1809,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-recipe",
     title: "📖 레시피 사용 스타일 테스트",
-    description: "레시피 사용 스타일 테스트는 요리, 조리 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "레시피 사용 스타일 테스트는 달걀 2개가 필요한데 하나뿐일 때, 결과가 레시피 사진과 다를 때, 30분 끓이라는데 배가 고플 때 어떻게 하는지를 봅니다. 12문항으로 레시피를 대하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: BookOpen,
     href: "/tests/cooking-recipe",
     color: "from-green-500 via-emerald-500 to-teal-500",
@@ -1935,7 +1935,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-seasoning",
     title: "🌶️ 양념 사용 스타일 테스트",
-    description: "양념 사용 스타일 테스트는 조미료, 요리 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "양념 사용 스타일 테스트는 소금을 너무 많이 쏟았을 때, 필요한 고춧가루가 집에 없을 때, 간을 봤는데 맛이 이상할 때의 대처를 봅니다. 12문항으로 계량대로 넣는지 감으로 넣는지, 간을 맞추는 16가지 유형을 확인합니다.",
     icon: Sprout,
     href: "/tests/cooking-seasoning",
     color: "from-red-500 to-pink-500",
@@ -1949,7 +1949,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-garnishing",
     title: "✨ 음식 장식 스타일 테스트",
-    description: "음식 장식 스타일 테스트는 플레이팅, 요리 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 장식 스타일 테스트는 다 만든 음식에 장식을 하려는데 재료나 시간이 없을 때, 친구가 빨리 먹자고 할 때의 선택을 봅니다. 12문항으로 플레이팅, 색감, 마무리 장식 취향에서 드러나는 16가지 유형을 확인합니다.",
     icon: Sparkles,
     href: "/tests/cooking-garnishing",
     color: "from-pink-500 to-rose-500",
@@ -1963,7 +1963,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-presentation",
     title: "🎨 플레이팅 스타일 테스트",
-    description: "플레이팅 스타일 테스트는 배치, 요리 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "플레이팅 스타일 테스트는 음식이 예쁘지 않게 나왔을 때, 너무 예뻐서 먹기 아까울 때, 사진을 찍어 올리려는데 맛이 없을 때의 반응을 봅니다. 12문항으로 음식을 담고 보여 주는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Palette,
     href: "/tests/cooking-presentation",
     color: "from-indigo-500 to-purple-500",
@@ -1977,7 +1977,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-cleanup",
     title: "🧹 요리 후 정리 스타일 테스트",
-    description: "요리 후 정리 스타일 테스트는 청소, 습관 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "요리 후 정리 스타일 테스트는 요리 뒤 주방이 엉망일 때, 설거지가 쌓였을 때, 정리하다 또 배가 고파질 때 어떻게 하는지를 봅니다. 12문항으로 요리하면서 치우는지 끝나고 몰아서 치우는지, 16가지 정리 유형을 확인합니다.",
     icon: Recycle,
     href: "/tests/cooking-cleanup",
     color: "from-slate-500 to-gray-500",
@@ -2007,7 +2007,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-music",
     title: "🎵 요리할 때 음악 스타일 테스트",
-    description: "요리할 때 음악 스타일 테스트는 환경 선택 장면에서 드러나는 감상 취향과 몰입 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 콘텐츠를 고르고 즐기는 기준, 반응 속도, 공유 방식에서 드러나는 취향을 16가지 결과로 정리합니다.",
+    description: "요리할 때 음악 스타일 테스트는 요리하면서 음악을 켜는지, 어떤 장르와 볼륨을 고르는지, 음악이 집중에 도움이 되는지를 봅니다. 12문항으로 주방에서 음악을 즐기는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Music,
     href: "/tests/cooking-music",
     color: "from-purple-500 via-fuchsia-500 to-pink-500",
@@ -2021,7 +2021,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-timing",
     title: "⏰ 요리 타이밍 스타일 테스트",
-    description: "요리 타이밍 스타일 테스트는 관리 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "요리 타이밍 스타일 테스트는 요리 시간을 미리 계획하는지, 타이머를 쓰는지, 시간이 부족할 때와 타이밍을 놓쳤을 때 어떻게 대처하는지를 봅니다. 12문항으로 요리 시간을 관리하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Timer,
     href: "/tests/cooking-timing",
     color: "from-green-500 via-emerald-500 to-teal-500",
@@ -2035,7 +2035,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-multitask",
     title: "🔄 요리 멀티태스킹 스타일 테스트",
-    description: "요리 멀티태스킹 스타일 테스트는 효율 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "요리 멀티태스킹 스타일 테스트는 요리하면서 전화나 메시지에 답할 때, 청소를 같이 할 때, 두 가지 요리를 동시에 할 때의 우선순위를 봅니다. 12문항으로 여러 일을 처리하는 방식과 집중 전환 속도에서 드러나는 16가지 유형을 확인합니다.",
     icon: Layers,
     href: "/tests/cooking-multitask",
     color: "from-cyan-500 via-blue-500 to-indigo-500",
@@ -2049,7 +2049,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-improvise",
     title: "✨ 즉흥 요리 스타일 테스트",
-    description: "즉흥 요리 스타일 테스트는 자유로운 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "즉흥 요리 스타일 테스트는 냉장고에 계란, 양파, 당근만 있을 때 무엇을 만드는지, 필요한 양념이 없을 때 어떻게 대신하는지를 봅니다. 12문항으로 있는 재료로 요리를 완성하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Sparkles,
     href: "/tests/cooking-improvise",
     color: "from-pink-500 via-rose-500 to-red-500",
@@ -2063,7 +2063,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-follow",
     title: "📖 레시피 따르기 스타일 테스트",
-    description: "레시피 따르기 스타일 테스트는 요리, 방법 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "레시피 따르기 스타일 테스트는 처음 보는 레시피를 따라 할 때 계량과 순서를 얼마나 지키는지, 없는 재료가 있을 때와 실패했을 때의 대처를 봅니다. 12문항으로 레시피에 충실한 정도에서 드러나는 16가지 유형을 확인합니다.",
     icon: BookOpen,
     href: "/tests/cooking-follow",
     color: "from-violet-500 via-purple-500 to-fuchsia-500",
@@ -2077,7 +2077,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-modify",
     title: "✏️ 레시피 수정 스타일 테스트",
-    description: "레시피 수정 스타일 테스트는 요리, 방법 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "레시피 수정 스타일 테스트는 레시피를 내 입맛에 맞게 바꾸는 이유와 기준, 얼마나 자주 고치는지, 수정이 실패했을 때의 반응을 봅니다. 12문항으로 레시피를 내 것으로 만드는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: PencilRuler,
     href: "/tests/cooking-modify",
     color: "from-emerald-500 via-teal-500 to-cyan-500",
@@ -2091,7 +2091,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-create",
     title: "🧪 레시피 창조 스타일 테스트",
-    description: "레시피 창조 스타일 테스트는 요리, 방법 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "레시피 창조 스타일 테스트는 새로운 레시피를 만들 때 어디서 영감을 얻는지, 만든 레시피를 기록하고 개선하는지, 실패했을 때 어떻게 하는지를 봅니다. 12문항으로 나만의 요리를 만드는 16가지 유형을 확인합니다.",
     icon: Wand2,
     href: "/tests/cooking-create",
     color: "from-amber-500 via-orange-500 to-red-500",
@@ -2105,7 +2105,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-share",
     title: "📤 요리 공유 스타일 테스트",
-    description: "요리 공유 스타일 테스트는 방법 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "요리 공유 스타일 테스트는 맛있는 요리를 만들었을 때 레시피를 알려 주는지, 사진을 올리는지, 음식을 선물하는지, 피드백을 받는 태도를 봅니다. 12문항으로 요리를 나누는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Share2,
     href: "/tests/cooking-share",
     color: "from-sky-500 via-blue-500 to-indigo-500",
