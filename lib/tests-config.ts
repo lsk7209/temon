@@ -97,7 +97,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "commute-style",
     title: "🚇 출퇴근 스타일 테스트",
-    description: "출퇴근 스타일 테스트는 통근, 출퇴근길 상황에서 드러나는 업무 습관과 협업 반응을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일 처리 순서, 커뮤니케이션 방식, 마감 대응에서 드러나는 업무 스타일을 16가지 결과로 정리합니다.",
+    description: "출퇴근 스타일 테스트는 출근할 때 어떤 대중교통을 고르는지, 사무실에 도착해 무엇부터 하는지, 퇴근 후 시간을 어떻게 쓰는지를 봅니다. 12문항으로 일상 속 통근 패턴에서 드러나는 16가지 통근 캐릭터를 확인합니다.",
     icon: Train,
     href: "/tests/commute-style",
     color: "from-sky-500 via-indigo-500 to-violet-500",
@@ -112,7 +112,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meeting-villain",
     title: "😈 회의 빌런 테스트",
-    description: "회의 빌런 테스트는 역할, 행동 상황에서 드러나는 업무 습관과 협업 반응을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일 처리 순서, 커뮤니케이션 방식, 마감 대응에서 드러나는 업무 스타일을 16가지 결과로 정리합니다.",
+    description: "회의 빌런 테스트는 회의에서 팩트를 바로 짚는 편인지, 분위기를 살피며 조율하는 편인지, 회의 중 어떤 행동을 반복하는지를 봅니다. 12문항으로 16가지 회의 유형과 강점, 주의할 점, 잘 맞는 동료 유형을 확인합니다.",
     icon: Users,
     href: "/tests/meeting-villain",
     color: "from-gray-500 to-slate-600",
@@ -126,7 +126,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "breakup-style",
     title: "💔 이별 후유증 유형",
-    description: "이별 후유증 유형은 연애, 심리 상황에서 드러나는 관계 반응과 표현 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 약속, 대화, 배려 상황에서 드러나는 거리감과 소통 패턴을 16가지 결과로 정리합니다.",
+    description: "이별 후유증 유형 테스트는 이별 뒤 감정을 어떻게 정리하는지, 미련과 연락 충동을 어떻게 다루는지, 얼마나 빨리 회복하는지를 봅니다. 12문항으로 16가지 이별 극복 스타일과 마음 정리 팁을 확인합니다.",
     icon: Heart,
     href: "/tests/breakup-style",
     color: "from-rose-500 to-pink-600",
@@ -140,7 +140,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "hotel-breakfast",
     title: "🥞 호텔 조식 공략법",
-    description: "호텔 조식 공략법은 여행, 뷔페 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "호텔 조식 공략법 테스트는 뷔페에서 음식을 담는 순서, 가성비와 분위기 중 무엇을 챙기는지, 여행지 아침을 보내는 방식을 봅니다. 12문항으로 16가지 조식 스타일과 잘 맞는 조식 메이트를 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/hotel-breakfast",
     color: "from-orange-500 to-yellow-600",
@@ -154,7 +154,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "investment-style",
     title: "📈 주식 투자 스타일",
-    description: "주식 투자 스타일은 위험 감수와 안정 선호에서 드러나는 투자 성향과 리스크 판단을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 정보 확인, 위험 감수, 장기 계획에서 드러나는 재테크 스타일을 16가지 결과로 정리합니다.",
+    description: "주식 투자 스타일 테스트는 장기 보유와 단타 중 어느 쪽에 가까운지, 손실과 급등 앞에서 어떻게 반응하는지를 봅니다. 12문항으로 16가지 투자 성향과 장단점을 재미로 확인하며, 실제 투자 조언은 아닙니다.",
     icon: DollarSign,
     href: "/tests/investment-style",
     color: "from-green-500 to-emerald-600",
@@ -168,7 +168,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "zombie-survival",
     title: "🧟‍♂️ 좀비 아포칼립스 생존",
-    description: "좀비 아포칼립스 생존은 상상, 발생 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "좀비 아포칼립스 생존 테스트는 위기 상황에서 도망, 수색, 방어, 팀플 중 무엇을 먼저 고르는지를 봅니다. 12개 상황 질문으로 16가지 생존 유형과 팀 안에서 맡을 법한 역할을 친구와 비교해 볼 수 있습니다.",
     icon: AlertTriangle,
     href: "/tests/zombie-survival",
     color: "from-red-900 to-gray-900",
@@ -196,7 +196,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "kdrama-mbti",
     title: "🎬 K-드라마 클리셰",
-    description: "K-드라마 클리셰는 캐릭터 선택 장면에서 드러나는 감상 취향과 몰입 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 콘텐츠를 고르고 즐기는 기준, 반응 속도, 공유 방식에서 드러나는 취향을 16가지 결과로 정리합니다.",
+    description: "K-드라마 클리셰 테스트는 비 오는 날 우산 장면, 첫사랑의 재등장, 고백과 엔딩씬 같은 드라마 상황에서 나의 선택을 봅니다. 서브 남주, 국밥 조연처럼 내가 닮은 16가지 드라마 캐릭터 유형을 확인합니다.",
     icon: Clapperboard,
     href: "/tests/kdrama-mbti",
     color: "from-pink-500 to-purple-600",
@@ -210,7 +210,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "snowwhite-mbti",
     title: "🍎 백설공주 에겐테토",
-    description: "백설공주 에겐테토는 선호와 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "백설공주 에겐테토 테스트는 독사과, 거울, 난장이 집 같은 동화 상황에서 감정과 공감을 먼저 보는지, 효율과 판단을 먼저 보는지를 봅니다. 12문항으로 백설 에겐공주, 테토여왕 등 4가지 밈 성향을 확인합니다.",
     icon: Heart,
     href: "/tests/snowwhite-mbti",
     color: "from-pink-500 to-purple-600",
@@ -261,7 +261,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "alarm-habit",
     title: "⏰ 알람 습관",
-    description: "알람 습관은 아침 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "알람 습관 테스트는 알람을 몇 개 맞추는지, 울리면 바로 일어나는지 스누즈를 누르는지, 늦잠 잔 날 어떻게 대처하는지를 봅니다. 12문항으로 스누즈파와 칼기상파 사이에서 나의 아침 기상 유형을 확인합니다.",
     icon: AlarmClock,
     href: "/tests/alarm-habit",
     color: "from-purple-500 to-indigo-600",
@@ -341,7 +341,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cafe-style",
     title: "☕ 카페 스타일 성격 테스트",
-    description: "카페 스타일 성격 테스트는 카공족, 커피 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "카페 스타일 테스트는 커피 메뉴를 고르는 방식, 좌석 선택, 카공 습관, 동행과 대화하는 방식을 봅니다. 12문항으로 16가지 카페 유형 중 나와 가까운 결과와 나에게 맞는 카페 활용법을 확인합니다.",
     icon: Coffee,
     href: "/tests/cafe-style",
     color: "from-amber-500 to-brown-600",
@@ -674,7 +674,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "bungeoppang",
     title: "🐟 붕어빵 취향 테스트",
-    description: "붕어빵 취향 테스트는 겨울, 간식 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "붕어빵 취향 테스트는 팥, 슈크림, 고구마 중 무엇을 고르는지, 몇 개를 사는지, 막 구운 붕어빵을 어떻게 먹는지를 봅니다. 12문항으로 맛 선택과 구매 방식, 먹는 습관에서 드러나는 나의 붕어빵 유형을 확인합니다.",
     icon: Cake,
     href: "/tests/bungeoppang",
     color: "from-orange-500 to-red-600",
@@ -939,7 +939,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "bed-making",
     title: "🛏️ 침대 정리 스타일 테스트",
-    description: "침대 정리 스타일 테스트는 베개, 배치 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "침대 정리 스타일 테스트는 출근 10분 전에도 침대를 정리하는지, 이불과 베개 중 무엇부터 펴는지, 완벽하게 펴지지 않을 때 어떻게 하는지를 봅니다. 12문항으로 아침 정리 습관과 꼼꼼함을 확인합니다.",
     icon: Bed,
     href: "/tests/bed-making",
     color: "from-blue-500 to-indigo-600",
@@ -967,7 +967,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "bathroom-habit",
     title: "🚿 화장실 사용 습관 테스트",
-    description: "화장실 사용 습관 테스트는 정리 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "화장실 사용 습관 테스트는 휴지가 떨어졌을 때, 핸드폰 알림이 울릴 때, 친구가 문 밖에서 기다릴 때의 반응을 봅니다. 12문항으로 급하고 난처한 순간에 드러나는 대처 방식과 정리 습관을 확인합니다.",
     icon: Droplets,
     href: "/tests/bathroom-habit",
     color: "from-cyan-500 to-blue-600",
@@ -1023,7 +1023,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "bag-organizing",
     title: "🎒 가방 정리 스타일 테스트",
-    description: "가방 정리 스타일 테스트는 조합 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "가방 정리 스타일 테스트는 필요한 물건이 안 보일 때, 가방이 너무 무거울 때, 버릴까 말까 고민될 때의 선택을 봅니다. 12문항으로 소지품을 챙기고 정리하는 방식에서 드러나는 나의 유형을 확인합니다.",
     icon: ShoppingBag,
     href: "/tests/bag-organizing",
     color: "from-amber-500 to-orange-600",
@@ -1093,7 +1093,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "book-reading",
     title: "📚 책 읽는 습관 테스트",
-    description: "책 읽는 습관 테스트는 읽기 선택 장면에서 드러나는 학습 태도와 참여 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 수업, 과제, 기록 상황에서 반복되는 공부 루틴과 집중 방식을 16가지 결과로 정리합니다.",
+    description: "책 읽는 습관 테스트는 책을 고르는 기준, 읽는 속도와 장소, 다 읽은 뒤 후기를 남기거나 친구와 나누는 방식을 봅니다. 12문항으로 독서 계획을 세우는지 마음 가는 대로 읽는지, 나의 읽기 유형을 확인합니다.",
     icon: BookOpen,
     href: "/tests/book-reading",
     color: "from-violet-500 to-purple-600",
@@ -1613,7 +1613,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "breakfast-preference",
     title: "🌅 아침 식사 선호도 테스트",
-    description: "아침 식사 선호도 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "아침 식사 선호도 테스트는 아침 메뉴를 고르기 어려울 때, 새 메뉴를 발견했을 때, 양이 많아 다 못 먹을 때의 선택을 봅니다. 12문항으로 하루를 시작하는 식사 방식에서 드러나는 취향과 성향을 확인합니다.",
     icon: Sun,
     href: "/tests/breakfast-preference",
     color: "from-yellow-500 via-orange-500 to-amber-500",
