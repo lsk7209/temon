@@ -34,9 +34,12 @@ jobs:
           curl --retry 12 --retry-all-errors --retry-delay 2 --fail --silent --show-error \
             --output /dev/null http://127.0.0.1:3300/
           printf 'home_http=200\n' >> release-evidence/image.txt
+          docker save temon:hosted-pilot | gzip -1 > release-evidence/image.tar.gz
+          (cd release-evidence && sha256sum image.tar.gz > image.sha256)
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: temon-hosted-build-evidence
           path: release-evidence/
+          compression-level: 0
           retention-days: 1
           if-no-files-found: error
