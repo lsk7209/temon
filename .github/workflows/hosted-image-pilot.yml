@@ -1,0 +1,42 @@
+name: Temon hosted image build pilot
+on:
+  push:
+    branches: [codex/temon-hosted-build-pilot-20261224]
+
+permissions:
+  contents: read
+
+jobs:
+  image:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      SOURCE_REVISION: 736681bb67f762500f90881ed23f79b9d0522697
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805da76410c181273ba90b1
+        with:
+          ref: ${{ env.SOURCE_REVISION }}
+          persist-credentials: false
+      - name: Build isolated image and record evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$SOURCE_REVISION"
+          mkdir -p release-evidence
+          git archive "$SOURCE_REVISION" | docker build --platform linux/amd64 \
+            --label "org.opencontainers.image.revision=$SOURCE_REVISION" \
+            --build-arg NEXT_PUBLIC_TEMON_STAGING=true --tag temon:hosted-pilot -
+          docker image inspect temon:hosted-pilot --format '{{.Id}} {{.Os}}/{{.Architecture}} {{index .Config.Labels "org.opencontainers.image.revision"}}' \
+            > release-evidence/image.txt
+          grep -F "linux/amd64 $SOURCE_REVISION" release-evidence/image.txt
+          docker run --detach --name temon-pilot --publish 127.0.0.1:3300:3000 temon:hosted-pilot
+          trap 'docker rm -f temon-pilot >/dev/null' EXIT
+          curl --retry 12 --retry-all-errors --retry-delay 2 --fail --silent --show-error \
+            --output /dev/null http://127.0.0.1:3300/
+          printf 'home_http=200\n' >> release-evidence/image.txt
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: temon-hosted-build-evidence
+          path: release-evidence/
+          retention-days: 1
+          if-no-files-found: error
