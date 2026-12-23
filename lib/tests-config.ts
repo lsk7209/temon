@@ -182,7 +182,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "coffee-mbti",
     title: "☕ 커피 MBTI",
-    description: "커피 MBTI는 음료, 취향 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "커피 MBTI는 카페에 도착해 주문하는 순서, 원두와 온도를 고르는 기준, 테이크아웃 컵과 머그컵 중 무엇을 쓰는지, 첫 모금이 기대와 다를 때의 반응을 봅니다. 12문항으로 커피 취향에서 드러나는 16가지 유형을 확인합니다.",
     icon: Coffee,
     href: "/tests/coffee-mbti",
     color: "from-amber-500 to-orange-600",
@@ -313,7 +313,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "jachui",
     title: "🍳 자취 밥상 스타일",
-    description: "자취 밥상 스타일은 요리와 일상 식사 장면에서 드러나는 감상 취향과 몰입 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 콘텐츠를 고르고 즐기는 기준, 반응 속도, 공유 방식에서 드러나는 취향을 16가지 결과로 정리합니다.",
+    description: "자취 밥상 스타일 테스트는 냉장고를 열었을 때 무엇으로 끼니를 해결하는지, 남은 김치를 어떻게 쓰는지, 배달앱과 직접 요리 중 무엇을 고르는지를 봅니다. 12문항으로 혼자 사는 집의 식사 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: ChefHat,
     href: "/tests/jachui",
     color: "from-orange-500 to-amber-600",
@@ -440,7 +440,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "clean-style",
     title: "🧹 방 청소 스타일 테스트",
-    description: "방 청소 스타일 테스트는 정리, 습관 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "방 청소 스타일 테스트는 청소를 시작하는 마음가짐, 버릴까 말까 고민될 때의 선택, 청소 중 연락이 오면 어떻게 하는지, 대청소를 얼마나 자주 하는지를 봅니다. 12문항으로 방을 치우는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Sparkles,
     href: "/tests/clean-style",
     color: "from-blue-500 to-cyan-600",
@@ -729,7 +729,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "pizza-topping",
     title: "🍕 피자 토핑 선택 테스트",
-    description: "피자 토핑 선택 테스트는 페퍼로니, 치즈 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "피자 토핑 선택 테스트는 토핑을 고르는 기준, 치즈와 야채 토핑을 얼마나 챙기는지, 피자 조각을 고르는 방식과 먹는 순서를 봅니다. 12문항으로 피자 한 판을 주문하고 나눠 먹는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/pizza-topping",
     color: "from-red-500 to-orange-600",
@@ -911,7 +911,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "salad-dressing",
     title: "🥗 샐러드 드레싱 선택 테스트",
-    description: "샐러드 드레싱 선택 테스트는 올리브오일, 발사믹 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "샐러드 드레싱 선택 테스트는 샐러드바에서 드레싱을 고르는 기준, 뿌리는 양과 방식, 샐러드 재료를 고르고 먹는 순서를 봅니다. 12문항으로 샐러드 한 그릇을 완성하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Salad,
     href: "/tests/salad-dressing",
     color: "from-green-500 to-lime-600",
@@ -1051,7 +1051,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "chair-sitting",
     title: "🪑 의자 앉는 스타일 테스트",
-    description: "의자 앉는 스타일 테스트는 앉기, 자세 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "의자 앉는 스타일 테스트는 카페에서 어떤 자리를 고르는지, 의자에 앉을 때의 자세와 속도, 앉고 나서 주변을 확인하는 습관을 봅니다. 12문항으로 앉는 자세와 자리 선택에서 드러나는 16가지 유형을 확인합니다.",
     icon: Bed,
     href: "/tests/chair-sitting",
     color: "from-emerald-500 to-teal-600",
@@ -1431,7 +1431,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-layering",
     title: "📚 음식 층별 먹기 스타일 테스트",
-    description: "음식 층별 먹기 스타일 테스트는 식사, 습관 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 층별 먹기 스타일 테스트는 샌드위치나 버거, 케이크를 층별로 나눠 먹는지 한입에 먹는지, 맛이 예상과 다를 때 어떻게 하는지를 봅니다. 12문항으로 층이 있는 음식을 먹는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Layers,
     href: "/tests/food-layering",
     color: "from-blue-500 via-indigo-500 to-purple-500",
@@ -1445,7 +1445,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-dipping",
     title: "💧 찍어 먹기 스타일 테스트",
-    description: "찍어 먹기 스타일 테스트는 식사, 습관 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "찍어 먹기 스타일 테스트는 치킨을 소스에 찍어 먹는지, 회에 초장을 얼마나 찍는지, 소스 맛이 예상과 다를 때의 반응을 봅니다. 12문항으로 소스와 양념을 곁들여 먹는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Droplets,
     href: "/tests/food-dipping",
     color: "from-cyan-500 via-blue-500 to-indigo-500",
@@ -1459,7 +1459,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-scooping",
     title: "🥄 떠 먹기 스타일 테스트",
-    description: "떠 먹기 스타일 테스트는 식사, 습관 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "떠 먹기 스타일 테스트는 국밥과 국수의 국물을 떠먹는 방식, 국물이 너무 뜨겁거나 맛이 예상과 다를 때의 반응을 봅니다. 12문항으로 숟가락으로 음식을 떠먹는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Soup,
     href: "/tests/food-scooping",
     color: "from-orange-500 via-amber-500 to-yellow-500",
@@ -1473,7 +1473,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-frequency",
     title: "⏰ 식사 빈도 테스트",
-    description: "식사 빈도 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "식사 빈도 테스트는 점심까지 3시간 남았는데 배가 고플 때, 주말에 늦잠을 자 식사 시간이 밀렸을 때 끼니를 어떻게 조절하는지를 봅니다. 12문항으로 하루에 몇 번 어떻게 먹는지에서 드러나는 16가지 유형을 확인합니다.",
     icon: Timer,
     href: "/tests/meal-frequency",
     color: "from-emerald-500 via-teal-500 to-cyan-500",
@@ -1487,7 +1487,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-duration",
     title: "🕐 식사 시간 테스트",
-    description: "식사 시간 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "식사 시간 테스트는 점심시간이 짧아 서둘러야 할 때, 회의 전에 먹을 시간이 부족할 때 식사를 어떻게 마치는지를 봅니다. 12문항으로 한 끼에 들이는 시간과 여유에서 드러나는 16가지 유형을 확인합니다.",
     icon: Clock,
     href: "/tests/meal-duration",
     color: "from-violet-500 via-purple-500 to-fuchsia-500",
@@ -1501,7 +1501,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-pacing",
     title: "⚡ 식사 속도 테스트",
-    description: "식사 속도 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "식사 속도 테스트는 시간이 부족할 때 빨리 먹는지, 음식이 뜨겁거나 맛이 없을 때 속도를 어떻게 조절하는지, 같이 먹는 사람에게 맞추는지를 봅니다. 12문항으로 먹는 속도에서 드러나는 16가지 유형을 확인합니다.",
     icon: Timer,
     href: "/tests/meal-pacing",
     color: "from-rose-500 via-pink-500 to-red-500",
@@ -1515,7 +1515,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-order",
     title: "🔄 식사 순서 테스트",
-    description: "식사 순서 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "식사 순서 테스트는 한식당에서 밥, 국, 반찬을 어떤 순서로 먹는지, 코스 요리의 순서를 지키는지, 맛이 예상과 다를 때 순서를 바꾸는지를 봅니다. 12문항으로 먹는 순서에서 드러나는 16가지 유형을 확인합니다.",
     icon: ArrowUpDown,
     href: "/tests/meal-order",
     color: "from-indigo-500 via-purple-500 to-pink-500",
@@ -1529,7 +1529,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-balance",
     title: "⚖️ 식사 균형 테스트",
-    description: "식사 균형 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "식사 균형 테스트는 밥, 국, 반찬의 비율을 맞추는지, 메인과 사이드를 어떻게 고르는지, 균형이 깨졌을 때 어떻게 하는지를 봅니다. 12문항으로 한 끼를 구성하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Scale,
     href: "/tests/meal-balance",
     color: "from-emerald-500 via-teal-500 to-cyan-500",
@@ -1543,7 +1543,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-planning",
     title: "📅 식사 계획 스타일 테스트",
-    description: "식사 계획 스타일 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "식사 계획 스타일 테스트는 식단을 미리 계획하는지, 계획을 바꿔야 할 때와 계획이 틀어졌을 때 어떻게 하는지, 식사 계획을 기록하거나 공유하는지를 봅니다. 12문항으로 식사를 계획하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Calendar,
     href: "/tests/meal-planning",
     color: "from-blue-500 via-indigo-500 to-purple-500",
@@ -1557,7 +1557,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-preparation",
     title: "👨‍🍳 식사 준비 스타일 테스트",
-    description: "식사 준비 스타일 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "식사 준비 스타일 테스트는 밥을 차리다가 재료가 없을 때, 시간이 부족할 때, 실수로 망쳤을 때, 배가 너무 고플 때의 대처를 봅니다. 12문항으로 한 끼를 준비하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: ChefHat,
     href: "/tests/meal-preparation",
     color: "from-orange-500 via-red-500 to-pink-500",
@@ -1571,7 +1571,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-serving",
     title: "🍽️ 음식 나누기 스타일 테스트",
-    description: "음식 나누기 스타일 테스트는 식사, 습관 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 나누기 스타일 테스트는 피자와 치킨을 여럿이 나눌 때 누가 어떻게 나누는지, 음식이 뜨겁거나 맛이 예상과 다를 때의 반응을 봅니다. 12문항으로 함께 먹는 음식을 나누는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/meal-serving",
     color: "from-amber-500 via-yellow-500 to-orange-500",
@@ -1585,7 +1585,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-sharing",
     title: "🤝 음식 공유 스타일 테스트",
-    description: "음식 공유 스타일 테스트는 식사, 습관 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 공유 스타일 테스트는 맛있는 음식을 먹을 때 주변과 나누는지, 누구와 어떻게 나누는지, 나누는 이유와 나눈 뒤의 반응을 봅니다. 12문항으로 음식을 함께 즐기는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Users,
     href: "/tests/meal-sharing",
     color: "from-green-500 via-emerald-500 to-teal-500",
@@ -1599,7 +1599,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-leftover",
     title: "♻️ 남은 음식 처리 스타일 테스트",
-    description: "남은 음식 처리 스타일 테스트는 식사, 습관 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "남은 음식 처리 스타일 테스트는 남은 음식을 보관하려는데 냉장고에 자리가 없을 때, 음식이 상했을 때, 친구가 같이 먹자고 할 때의 선택을 봅니다. 12문항으로 남은 음식을 다루는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Recycle,
     href: "/tests/meal-leftover",
     color: "from-slate-500 via-gray-500 to-zinc-500",
@@ -1683,7 +1683,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-social",
     title: "👥 식사 사회성 테스트",
-    description: "식사 사회성 테스트는 습관과 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "식사 사회성 테스트는 대화하다 음식을 흘렸을 때, 이야기하느라 음식이 식어 갈 때, 음식이 맛없을 때 어떻게 하는지를 봅니다. 12문항으로 함께 먹는 자리에서 대화와 식사를 오가는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Users,
     href: "/tests/meal-social",
     color: "from-cyan-500 via-teal-500 to-emerald-500",
@@ -1697,7 +1697,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meal-solo",
     title: "🍽️ 혼밥 스타일 테스트",
-    description: "혼밥 스타일 테스트는 식사, 습관 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "혼밥 스타일 테스트는 혼자 먹다가 친구가 같이 먹자고 할 때, 옆 테이블이 신경 쓰일 때, 메뉴를 한참 못 고를 때 어떻게 하는지를 봅니다. 12문항으로 혼자 먹는 시간을 보내는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: User,
     href: "/tests/meal-solo",
     color: "from-gray-500 via-slate-500 to-zinc-500",
@@ -1823,7 +1823,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-measurement",
     title: "⚖️ 계량 스타일 테스트",
-    description: "계량 스타일 테스트는 요리, 조리 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "계량 스타일 테스트는 레시피에 밀가루 200g이라고 적혀 있는데 계량컵이 없을 때, 설탕과 소금을 헷갈렸을 때 어떻게 하는지를 봅니다. 12문항으로 정확히 재는지 감으로 넣는지, 계량 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Scale,
     href: "/tests/cooking-measurement",
     color: "from-cyan-500 via-teal-500 to-blue-500",
@@ -1993,7 +1993,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cooking-solo",
     title: "🧑‍🍳 혼자 요리 스타일 테스트",
-    description: "혼자 요리 스타일 테스트는 독립 선택 장면에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "혼자 요리 스타일 테스트는 혼자 먹을 요리를 고르는 기준, 1인분 분량을 맞추는 방식, 혼자 요리할 때의 집중과 실수, 요리를 마친 뒤의 습관을 봅니다. 12문항으로 나를 위한 요리 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: ChefHat,
     href: "/tests/cooking-solo",
     color: "from-orange-500 via-amber-500 to-yellow-500",
@@ -2119,7 +2119,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "grocery-shopping",
     title: "🛒 장보기 스타일 테스트",
-    description: "장보기 스타일 테스트는 구매와 선택 장면에서 드러나는 구매 기준과 소비 판단을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 가격, 할인, 장바구니, 결제 전 고민에서 드러나는 소비 스타일을 16가지 결과로 정리합니다.",
+    description: "장보기 스타일 테스트는 장보기 목록을 미리 만드는지, 마트를 도는 순서, 계획에 없는 상품이나 신상품을 봤을 때, 목록을 잊었을 때의 대처를 봅니다. 12문항으로 장 보는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: ShoppingCart,
     href: "/tests/grocery-shopping",
     color: "from-green-500 via-emerald-500 to-teal-500",
@@ -2217,7 +2217,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "restaurant-service",
     title: "🤝 서비스 선호도 테스트",
-    description: "서비스 선호도 테스트는 구매와 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "서비스 선호도 테스트는 직원이 친절하게 맞이할 때, 메뉴를 추천하거나 대화를 걸어올 때, 서비스가 불만족스러울 때의 반응을 봅니다. 12문항으로 식당에서 바라는 서비스 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: HandHeart,
     href: "/tests/restaurant-service",
     color: "from-emerald-500 via-teal-500 to-cyan-500",
@@ -2231,7 +2231,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "restaurant-ambiance",
     title: "✨ 분위기 선호도 테스트",
-    description: "분위기 선호도 테스트는 구매와 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "분위기 선호도 테스트는 어둡고 로맨틱한 조명, 크게 나오는 음악, 화려한 인테리어, 조용한 공간, 북적이는 식당 중 어디가 편한지를 봅니다. 12문항으로 식당 분위기 취향에서 드러나는 16가지 유형을 확인합니다.",
     icon: Sparkles,
     href: "/tests/restaurant-ambiance",
     color: "from-indigo-500 via-blue-500 to-sky-500",
@@ -2302,7 +2302,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "morning-alarm",
     title: "⏰ 아침 알람 대하는 방식",
-    description: "아침 알람 대하는 방식은 기상, 루틴 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "아침 알람 대하는 방식 테스트는 알람이 울리면 바로 끄는지, 여러 개를 맞추는지, 알람을 깜빡했을 때와 아직 졸릴 때 어떻게 하는지를 봅니다. 12문항으로 알람과 함께 아침을 시작하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: AlarmClock,
     href: "/tests/morning-alarm",
     color: "from-orange-500 to-red-500",
@@ -2316,7 +2316,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "morning-coffee",
     title: "☕ 아침 커피 마시는 방식",
-    description: "아침 커피 마시는 방식은 습관, 루틴 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "아침 커피 마시는 방식 테스트는 아침 커피를 직접 내리는지 사 오는지, 어디서 언제 마시는지, 커피가 식거나 맛이 이상할 때의 반응을 봅니다. 12문항으로 아침 커피 루틴에서 드러나는 나의 하루 시작 스타일을 확인합니다.",
     icon: Coffee,
     href: "/tests/morning-coffee",
     color: "from-amber-500 to-orange-500",
@@ -2400,7 +2400,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "morning-energy",
     title: "⚡ 아침 에너지 관리",
-    description: "아침 에너지 관리는 건강, 루틴 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "아침 에너지 관리 테스트는 아침에 피곤할 때와 에너지가 넘칠 때 어떻게 하는지, 부족한 에너지를 무엇으로 채우는지를 봅니다. 12문항으로 아침 컨디션을 관리하는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Sun,
     href: "/tests/morning-energy",
     color: "from-yellow-500 to-orange-500",
@@ -2484,7 +2484,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "evening-social",
     title: "💬 저녁 약속 대하는 방식",
-    description: "저녁 약속 대하는 방식은 사회성, 루틴 상황에서 드러나는 관계 반응과 표현 방식을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 약속, 대화, 배려 상황에서 드러나는 거리감과 소통 패턴을 16가지 결과로 정리합니다.",
+    description: "저녁 약속 대하는 방식 테스트는 저녁 약속이 생겼을 때와 취소해야 할 때의 반응, 약속 장소를 정하는 방식, 약속을 마친 뒤의 기분을 봅니다. 12문항으로 퇴근 후 사람을 만나는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: MessageSquare,
     href: "/tests/evening-social",
     color: "from-blue-500 to-cyan-500",
@@ -2694,7 +2694,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "weekend-rest",
     title: "🌙 주말 충전 방식",
-    description: "주말 충전 방식은 휴식, 에너지 상황에서 드러나는 생활 루틴과 선택 습관을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 일상적인 결정, 감정 반응, 루틴 관리에서 반복되는 성향을 16가지 결과로 정리합니다.",
+    description: "주말 충전 방식 테스트는 주말에 완전히 쉬고 싶을 때 무엇을 하는지, 에너지를 채우는 방법과 시간, 충전 방식을 고르는 기준을 봅니다. 12문항으로 주말에 회복하는 방식에서 드러나는 16가지 휴식 유형을 확인합니다.",
     icon: Moon,
     href: "/tests/weekend-rest",
     color: "from-violet-500 to-purple-500",
