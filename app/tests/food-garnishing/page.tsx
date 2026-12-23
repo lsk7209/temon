@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Sprout, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식 꾸미기와 장식 선호로 16유형 성향을 분석합니다. 장식 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "화려하게 꾸밀지 심플하게 끝낼지로 보는 음식 장식 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "음식 꾸미기와 장식 선호로 16유형 성향을 분석합니다. 장식 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "음식 장식 스타일 테스트는 음식을 화려하게 꾸미는지 심플하게 마무리하는지, 장식 방법과 기준을 어떻게 정하는지, 시간이 부족할 때의 선택을 봅니다. 12문항으로 음식을 꾸미는 취향에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-garnishing",

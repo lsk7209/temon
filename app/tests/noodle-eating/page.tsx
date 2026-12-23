@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, UtensilsCrossed, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "면 먹는 방식과 속도로 16유형 성향을 분석합니다. 면 한 젓가락에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "천천히 꼼꼼하게냐 빠르게냐, 면 먹는 방식으로 보는 식습관 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "면 먹는 방식과 속도로 16유형 성향을 분석합니다. 면 한 젓가락에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "면 먹는 스타일 테스트는 면을 천천히 꼼꼼하게 먹는지, 처음부터 순서를 정해 먹는지, 속도를 내는지를 봅니다. 12문항으로 라면과 국수를 먹는 방식에서 드러나는 식습관과 성향을 16가지 결과로 정리합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "noodle-eating",

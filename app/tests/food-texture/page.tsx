@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Cookie, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "부드러운 vs 쫄깃한 질감 선호로 16유형 성향을 분석합니다. 질감 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "부드러운 식감이냐 쫄깃한 식감이냐로 보는 음식 질감 선호도 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "부드러운 vs 쫄깃한 질감 선호로 16유형 성향을 분석합니다. 질감 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "음식 질감 선호도 테스트는 디저트와 면 요리를 고를 때 부드러운 질감과 쫄깃한 질감 중 무엇을 택하는지, 새로운 식감에 도전하는지를 봅니다. 12문항으로 식감 취향에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-texture",

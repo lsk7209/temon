@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Snowflake, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "냉장고 정리와 보관 방식으로 16유형 성향을 분석합니다. 보관 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "냉장고 정리 주기와 용기, 유통기한 확인 습관으로 보는 음식 보관 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "냉장고 정리와 보관 방식으로 16유형 성향을 분석합니다. 보관 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "음식 보관 스타일 테스트는 냉장고를 얼마나 자주 정리하는지, 음식을 용기에 옮겨 담는지, 유통기한을 확인하는 습관을 봅니다. 12문항으로 냉장고 정리와 보관 방식에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-storage",

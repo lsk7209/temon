@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Coffee, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음료 고르는 기준과 선호도로 16유형 성향을 분석합니다. 음료 한 잔에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "늘 마시던 음료냐 새로운 메뉴냐, 주문 습관으로 보는 음료 선택 스타일 16유형"
 // Full description for Google/AI
-const fullDescription = "음료 고르는 기준과 선호도로 16유형 성향을 분석합니다. 음료 한 잔에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "음료 선택 스타일 테스트는 카페나 편의점에서 늘 마시던 음료를 고르는지, 새 메뉴를 시도하는지를 봅니다. 12문항으로 주문 기준과 마시는 상황에서 드러나는 음료 취향을 16가지 결과로 정리합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "drink-preference",

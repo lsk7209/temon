@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Star, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식 리뷰 쓰는 방식으로 16유형 성향을 분석합니다. 리뷰 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "맛집 리뷰를 남길지, 얼마나 자세히 쓸지로 보는 음식 리뷰 작성 스타일 16유형"
 // Full description for Google/AI
-const fullDescription = "음식 리뷰 쓰는 방식으로 16유형 성향을 분석합니다. 리뷰 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "음식 리뷰 작성 스타일 테스트는 맛집에서 식사를 마친 뒤 리뷰를 남기는지, 무엇을 얼마나 자세히 쓰는지, 쓴 리뷰를 친구와 공유하는지를 봅니다. 12문항으로 리뷰를 쓰는 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-review",

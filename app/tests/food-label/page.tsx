@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, FileText, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "식품 라벨 읽는 습관으로 16유형 성향을 분석합니다. 라벨 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "마트에서 라벨을 읽는지, 무엇부터 보는지로 보는 식품 라벨 확인 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "식품 라벨 읽는 습관으로 16유형 성향을 분석합니다. 라벨 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "식품 라벨 확인 스타일 테스트는 마트에서 식품을 고를 때 라벨을 읽는지, 성분과 칼로리, 원산지 중 무엇을 먼저 보는지, 시간이 부족할 때 어떻게 하는지를 봅니다. 12문항으로 라벨을 읽는 습관에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-label",

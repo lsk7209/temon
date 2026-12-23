@@ -16,7 +16,7 @@ import { Clock, UtensilsCrossed, Sparkles } from "lucide-react"
 // Naver-optimized description (under 80 chars)
 const shortDescription = "햄버거 조합 선택 습관으로 16유형 성향을 분석합니다. 패티, 빵, 야채, 소스 선택으로 알아보는 나의 성격. 12문항, 결과 공유 이미지..."
 // Full description for Google/AI
-const fullDescription = "햄버거 조합 선택 습관으로 16유형 성향을 분석합니다. 패티, 빵, 야채, 소스 선택으로 알아보는 나의 성격. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "햄버거 조합 스타일 테스트는 패티와 빵, 야채, 소스, 치즈 추가를 어떻게 고르는지, 사이드 메뉴를 무엇으로 정하는지를 봅니다. 12문항으로 햄버거 한 개를 주문하는 방식에서 드러나는 16가지 조합 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "hamburger-combo",

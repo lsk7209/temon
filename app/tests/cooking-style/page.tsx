@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, ChefHat, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "요리하는 방식과 선호도로 16유형 성향을 분석합니다. 요리 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "레시피대로 할지 즉흥으로 할지, 요리하는 방식으로 보는 요리 스타일 16유형 테스트"
 // Full description for Google/AI
-const fullDescription = "요리하는 방식과 선호도로 16유형 성향을 분석합니다. 요리 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "요리 스타일 테스트는 레시피를 그대로 따르는지, 계획부터 세우는지, 여유롭게 즉흥으로 만드는지를 봅니다. 12문항으로 재료 준비와 조리 순서에서 드러나는 나의 요리 방식을 16가지 결과로 정리합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-style",

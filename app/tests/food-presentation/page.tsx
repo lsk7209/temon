@@ -14,9 +14,9 @@ import { Badge } from "@/components/ui/badge"
 import { Clock, Palette, Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식 모양과 배치 선호로 16유형 성향을 분석합니다. 플레이팅 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const shortDescription = "음식을 담고 배치하는 방식과 보여 주는 습관으로 보는 플레이팅 선호도 16유형"
 // Full description for Google/AI
-const fullDescription = "음식 모양과 배치 선호로 16유형 성향을 분석합니다. 플레이팅 한 번에 내 성격이. 12문항, 결과 공유 이미지 자동 생성."
+const fullDescription = "음식 플레이팅 선호도 테스트는 음식을 접시에 담고 배치하는 방식, 플레이팅 스타일을 고르는 기준, 완성한 접시를 친구에게 보여 주는지를 봅니다. 12문항으로 음식 모양과 배치 취향에서 드러나는 16가지 유형을 확인합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-presentation",
