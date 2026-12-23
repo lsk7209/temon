@@ -148,8 +148,8 @@ export default function WeekendChoreIntro() {
 
                   <div className="space-y-4">
                     <div className="p-4 bg-emerald-50 dark:bg-emerald-950 rounded-lg">
-                      <p className="font-medium">4. 주말에 집안일을 하는 시간</p>
-                      <p className="text-sm text-muted-foreground mt-1">정해진 시간에 한다 vs 그때그때 한다</p>
+                      <p className="font-medium">4. 주말 대청소를 할 때</p>
+                      <p className="text-sm text-muted-foreground mt-1">미리 정해 둔 순서대로 한다 vs 눈에 띄는 곳부터 한다</p>
                     </div>
                     <div className="p-4 bg-green-50 dark:bg-green-950 rounded-lg">
                       <p className="font-medium">5. 주말에 집안일을 하는 이유</p>

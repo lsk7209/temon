@@ -51,8 +51,8 @@ const questions: QuizQuestion[] = [
   {
     id: 7,
     q: "남은 음식을 처리하다가 음식이 너무 오래 되었을 때",
-    a1: { text: "당황해서 바로 버린다", tags: ["E", "F"] },
-    a2: { text: "침착하게 확인하고 버린다", tags: ["I", "T"] },
+    a1: { text: "오래된 걸 보고 놀라 바로 버린다", tags: ["E", "F"] },
+    a2: { text: "날짜와 상태를 확인하고 정리한다", tags: ["I", "T"] },
   },
   {
     id: 8,

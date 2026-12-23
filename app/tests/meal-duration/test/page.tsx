@@ -81,8 +81,8 @@ const questions: QuizQuestion[] = [
   {
     id: 12,
     q: "식사 중에 음식이 식어갈 때",
-    a1: { text: "빨리 먹는다", tags: ["E", "P"] },
-    a2: { text: "천천히 먹는다", tags: ["I", "J"] },
+    a1: { text: "식기 전에 빨리 먹는다", tags: ["E", "P"] },
+    a2: { text: "식어도 내 속도대로 먹는다", tags: ["I", "J"] },
   },
 ]
 

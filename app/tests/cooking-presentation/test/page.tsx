@@ -81,8 +81,8 @@ const questions: QuizQuestion[] = [
   {
     id: 12,
     q: "요리한 음식을 플레이팅하다가 맛이 식어갈 때",
-    a1: { text: "빨리 끝내고 먹는다", tags: ["E", "P"] },
-    a2: { text: "완성될 때까지 기다린다", tags: ["I", "J"] },
+    a1: { text: "대충 담고 바로 먹는다", tags: ["E", "P"] },
+    a2: { text: "식더라도 플레이팅을 끝까지 마친다", tags: ["I", "J"] },
   },
 ]
 

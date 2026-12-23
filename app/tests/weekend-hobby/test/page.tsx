@@ -32,9 +32,9 @@ const questions: QuizQuestion[] = [
   },
   {
     id: 4,
-    q: "주말에 취미 활동을 하는 시간",
-    a1: { text: "정해진 시간에 한다", tags: ["J", "S"] },
-    a2: { text: "그때그때 한다", tags: ["P", "N"] },
+    q: "주말 취미 시간을 정할 때",
+    a1: { text: "일정을 정해 꾸준히 한다", tags: ["J", "S"] },
+    a2: { text: "하고 싶을 때 한다", tags: ["P", "N"] },
   },
   {
     id: 5,
