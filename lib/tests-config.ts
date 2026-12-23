@@ -426,7 +426,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "dessert-style",
     title: "🍰 디저트 취향 성격 테스트",
-    description: "디저트 취향 성격 테스트는 카페 메뉴와 디저트 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "디저트 취향 테스트는 카페에서 케이크와 마카롱 중 무엇을 고르는지, 달콤한 디저트와 담백한 디저트 중 어느 쪽인지, 친구 디저트가 더 맛있을 때의 반응을 봅니다. 12문항으로 16가지 디저트 취향 유형을 확인합니다.",
     icon: Cake,
     href: "/tests/dessert-style",
     color: "from-amber-500 to-orange-600",
@@ -518,7 +518,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "chicken-style",
     title: "🍗 치킨 주문 스타일 테스트",
-    description: "치킨 주문 스타일 테스트는 반반, 배달 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "치킨 주문 스타일 테스트는 후라이드와 양념 중 무엇을 고르는지, 신메뉴에 도전하는지, 같이 먹을 사람을 모으고 정산하는 방식을 봅니다. 12문항으로 치킨을 시키고 나눠 먹는 과정에서 드러나는 16가지 유형을 확인합니다.",
     icon: Drumstick,
     href: "/tests/chicken-style",
     color: "from-yellow-500 to-orange-600",
@@ -715,7 +715,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "hamburger-combo",
     title: "🍔 햄버거 조합 스타일 테스트",
-    description: "햄버거 조합 스타일 테스트는 패티, 소스 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "햄버거 조합 스타일 테스트는 패티와 빵, 야채, 소스, 치즈 추가를 어떻게 고르는지, 사이드 메뉴를 무엇으로 정하는지를 봅니다. 12문항으로 햄버거 한 개를 주문하는 방식에서 드러나는 16가지 조합 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/hamburger-combo",
     color: "from-orange-500 to-red-600",
@@ -799,7 +799,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "soup-vs-bibim",
     title: "🍜 국물 vs 비빔 스타일 테스트",
-    description: "국물 vs 비빔 스타일 테스트는 국물파, 비빔파 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "국물 vs 비빔 스타일 테스트는 된장찌개와 비빔밥 중 무엇을 고르는지, 국물이 너무 뜨거울 때, 비빔 재료가 다 섞였을 때의 반응을 봅니다. 12문항으로 국물파와 비빔파 사이에서 드러나는 16가지 식사 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/soup-vs-bibim",
     color: "from-blue-500 to-green-600",
@@ -813,7 +813,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "lunchbox-style",
     title: "🍱 도시락 싸는 스타일 테스트",
-    description: "도시락 싸는 스타일 테스트는 포장, 구성 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "도시락 싸는 스타일 테스트는 도시락 구성을 정하는 방식, 재료 고르기와 포장, 준비하는 시간, 먹기 전에 사진을 찍는지를 봅니다. 12문항으로 도시락을 싸고 먹는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/lunchbox-style",
     color: "from-amber-500 to-orange-600",
@@ -855,7 +855,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "chicken-vs-jjimdak",
     title: "🍗 찜닭 vs 치킨 선택 테스트",
-    description: "찜닭 vs 치킨 선택 테스트는 찜닭파, 치킨파 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "찜닭 vs 치킨 선택 테스트는 배고플 때 둘 중 무엇을 고르는지, 힘든 날 위로가 필요할 때 무엇이 당기는지, 함께 곁들이고 싶은 음식을 봅니다. 12문항으로 국물과 바삭함, 매운맛 기준에서 드러나는 음식 선택 성향을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/chicken-vs-jjimdak",
     color: "from-orange-500 to-red-600",
@@ -869,7 +869,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "cake-cutting",
     title: "🍰 케이크 자르는 스타일 테스트",
-    description: "케이크 자르는 스타일 테스트는 자르기, 조각 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "케이크 자르는 스타일 테스트는 생일 케이크를 몇 조각으로 어떻게 자르는지, 장식이 예쁠 때, 여러 사람에게 나눠 줄 때 어떤 조각을 고르는지를 봅니다. 12문항으로 케이크를 나누는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Cake,
     href: "/tests/cake-cutting",
     color: "from-pink-500 to-rose-600",
@@ -883,7 +883,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "kimbap-ingredient",
     title: "🍙 김밥 재료 선택 테스트",
-    description: "김밥 재료 선택 테스트는 조합 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "김밥 재료 선택 테스트는 기본 재료를 고집하는지 특별한 재료를 넣어 보는지, 재료의 양과 배치, 김밥을 써는 방식을 봅니다. 12문항으로 김밥 한 줄을 만들고 먹는 방식에서 드러나는 16가지 김밥 취향 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/kimbap-ingredient",
     color: "from-green-500 to-emerald-600",
@@ -897,7 +897,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "stew-vs-soup",
     title: "🍲 찌개 vs 국물 스타일 테스트",
-    description: "찌개 vs 국물 스타일 테스트는 된장찌개, 김치찌개 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "찌개 vs 국물 스타일 테스트는 식당에서 어떤 찌개를 고르는지, 국물을 얼마나 마시는지, 찌개를 끓이는 시간과 재료, 나눠 먹는 방식을 봅니다. 12문항으로 찌개 한 그릇을 먹는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: Soup,
     href: "/tests/stew-vs-soup",
     color: "from-orange-500 to-red-600",
@@ -925,7 +925,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "meat-grilling",
     title: "🍖 고기 굽는 스타일 테스트",
-    description: "고기 굽는 스타일 테스트는 굽기, 레어 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "고기 굽는 스타일 테스트는 고기가 덜 익었는데 친구들이 먹자고 할 때, 불이 세서 타기 시작할 때, 여러 점을 한꺼번에 구울 때의 대처를 봅니다. 12문항으로 고기 굽는 역할과 익힘 취향에서 드러나는 16가지 유형을 확인합니다.",
     icon: Drumstick,
     href: "/tests/meat-grilling",
     color: "from-red-500 to-orange-600",
@@ -1107,7 +1107,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-temperature",
     title: "🌡️ 음식 온도 선호도 테스트",
-    description: "음식 온도 선호도 테스트는 식습관, 뜨거운 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 온도 선호도 테스트는 국물 음식과 음료를 뜨겁게 먹는지 차갑게 먹는지, 계절에 따라 온도를 바꾸는지를 봅니다. 12문항으로 뜨거운 음식과 차가운 음식 중 어느 쪽이 편한지, 16가지 음식 온도 취향 유형을 확인합니다.",
     icon: Thermometer,
     href: "/tests/food-temperature",
     color: "from-red-500 to-blue-500",
@@ -1121,7 +1121,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-texture",
     title: "🍮 음식 질감 선호도 테스트",
-    description: "음식 질감 선호도 테스트는 식감, 부드러운 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 질감 선호도 테스트는 디저트와 면 요리를 고를 때 부드러운 질감과 쫄깃한 질감 중 무엇을 택하는지, 새로운 식감에 도전하는지를 봅니다. 12문항으로 식감 취향에서 드러나는 16가지 유형을 확인합니다.",
     icon: Cookie,
     href: "/tests/food-texture",
     color: "from-purple-500 to-pink-500",
@@ -1135,7 +1135,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-presentation",
     title: "🎨 음식 플레이팅 선호도 테스트",
-    description: "음식 플레이팅 선호도 테스트는 예술, 시각적 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 플레이팅 선호도 테스트는 음식을 접시에 담고 배치하는 방식, 플레이팅 스타일을 고르는 기준, 완성한 접시를 친구에게 보여 주는지를 봅니다. 12문항으로 음식 모양과 배치 취향에서 드러나는 16가지 유형을 확인합니다.",
     icon: Palette,
     href: "/tests/food-presentation",
     color: "from-indigo-500 to-purple-500",
@@ -1149,7 +1149,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-combination",
     title: "🍱 음식 조합 스타일 테스트",
-    description: "음식 조합 스타일 테스트는 섞어, 먹기 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 조합 스타일 테스트는 밥과 반찬을 섞어 먹는지 따로 먹는지, 국물에 밥을 말아 먹는지, 새로운 조합을 시도하는지를 봅니다. 12문항으로 섞어 먹기와 따로 먹기 사이에서 드러나는 16가지 식사 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/food-combination",
     color: "from-teal-500 to-cyan-500",
@@ -1163,7 +1163,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-timing",
     title: "⏰ 식사 시간대 테스트",
-    description: "식사 시간대 테스트는 규칙성, 16 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "식사 시간대 테스트는 아침, 점심, 저녁을 정해진 시간에 먹는지, 그날 상황에 따라 끼니 시간을 조절하는지를 봅니다. 12문항으로 하루 식사 리듬에서 드러나는 16가지 식사 루틴 유형을 확인합니다.",
     icon: Timer,
     href: "/tests/food-timing",
     color: "from-orange-500 to-red-500",
@@ -1177,7 +1177,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-waste",
     title: "♻️ 음식 낭비 대처 테스트",
-    description: "음식 낭비 대처 테스트는 절약, 환경 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "음식 낭비 대처 테스트는 식사를 마치고 음식이 남았을 때 어떻게 하는지, 남기지 않으려고 미리 무엇을 하는지, 버릴지 보관할지 정하는 기준을 봅니다. 12문항으로 음식 낭비를 대하는 태도에서 드러나는 16가지 유형을 확인합니다.",
     icon: Recycle,
     href: "/tests/food-waste",
     color: "from-green-500 to-emerald-500",
@@ -1191,7 +1191,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-allergy",
     title: "⚠️ 알레르기 대처 스타일 테스트",
-    description: "알레르기 대처 스타일 테스트는 건강, 주의 상황에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "알레르기 대처 스타일 테스트는 메뉴에 알레르기 성분이 있을 때 어떻게 확인하는지, 주변에 내 알레르기를 알리는 방식을 봅니다. 12문항으로 조심하는 방식에서 드러나는 16가지 성향을 재미로 확인하며, 의학적 판단을 대신하지는 않습니다.",
     icon: AlertTriangle,
     href: "/tests/food-allergy",
     color: "from-yellow-500 to-orange-500",
@@ -1205,7 +1205,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-spiciness",
     title: "🌶️ 매운맛 선호도 테스트",
-    description: "매운맛 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "매운맛 선호도 테스트는 매운 음식과 순한 음식 중 무엇을 고르는지, 너무 매울 때 어떻게 버티는지, 친구가 왜 매운 걸 골랐냐고 물을 때의 반응을 봅니다. 12문항으로 매운맛 도전 성향에서 드러나는 음식 성격 유형을 확인합니다.",
     icon: Flame,
     href: "/tests/food-spiciness",
     color: "from-red-500 to-orange-500",
@@ -1219,7 +1219,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-sweetness",
     title: "🍬 단맛 선호도 테스트",
-    description: "단맛 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "단맛 선호도 테스트는 메뉴판에서 단 음식과 짠 음식 중 무엇을 고르는지, 단맛이 너무 강할 때 어떻게 하는지, 단 음식을 고르는 이유를 봅니다. 12문항으로 단맛 취향에서 드러나는 16가지 유형을 확인합니다.",
     icon: Candy,
     href: "/tests/food-sweetness",
     color: "from-pink-500 to-purple-500",
@@ -1233,7 +1233,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-sourness",
     title: "🍋 신맛 선호도 테스트",
-    description: "신맛 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "신맛 선호도 테스트는 메뉴판에서 새콤한 음식과 단 음식 중 무엇을 고르는지, 신맛이 너무 강할 때 어떻게 하는지, 신 음식을 고르는 이유를 봅니다. 12문항으로 신맛 취향에서 드러나는 16가지 유형을 확인합니다.",
     icon: Star,
     href: "/tests/food-sourness",
     color: "from-yellow-500 to-orange-500",
@@ -1247,7 +1247,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-saltiness",
     title: "🧂 짠맛 선호도 테스트",
-    description: "짠맛 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "짠맛 선호도 테스트는 메뉴판에서 짠 음식과 단 음식 중 무엇을 고르는지, 너무 짤 때 어떻게 하는지, 간이 센 음식을 고르는 이유를 봅니다. 12문항으로 짠맛 취향과 간 맞추는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: UtensilsCrossed,
     href: "/tests/food-saltiness",
     color: "from-blue-500 to-teal-500",
@@ -1261,7 +1261,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-bitterness",
     title: "☕ 쓴맛 선호도 테스트",
-    description: "쓴맛 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "쓴맛 선호도 테스트는 커피나 쌉싸름한 음식을 즐기는지, 쓴맛이 너무 강할 때 어떻게 하는지, 쓴 음식을 고르는 이유를 봅니다. 12문항으로 쓴맛을 대하는 취향에서 드러나는 16가지 유형을 확인합니다.",
     icon: Coffee,
     href: "/tests/food-bitterness",
     color: "from-amber-500 to-brown-500",
@@ -1275,7 +1275,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-umami",
     title: "🍖 감칠맛 선호도 테스트",
-    description: "감칠맛 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "감칠맛 선호도 테스트는 진한 감칠맛 음식과 담백한 음식 중 무엇을 고르는지, 맛이 너무 진할 때 어떻게 하는지, 감칠맛을 찾는 이유를 봅니다. 12문항으로 깊은 맛을 즐기는 취향에서 드러나는 16가지 유형을 확인합니다.",
     icon: Drumstick,
     href: "/tests/food-umami",
     color: "from-red-500 to-orange-500",
@@ -1289,7 +1289,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-crispy",
     title: "🍪 바삭함 선호도 테스트",
-    description: "바삭함 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "바삭함 선호도 테스트는 바삭한 치킨과 부드러운 스테이크 중 무엇을 고르는지, 너무 딱딱할 때 어떻게 하는지, 바삭한 식감을 찾는 이유를 봅니다. 12문항으로 바삭한 음식을 좋아하는 정도에서 드러나는 16가지 유형을 확인합니다.",
     icon: Cookie,
     href: "/tests/food-crispy",
     color: "from-yellow-500 to-orange-500",
@@ -1303,7 +1303,7 @@ export const ALL_TESTS: Test[] = [
   {
     id: "food-chewy",
     title: "💗 쫄깃함 선호도 테스트",
-    description: "쫄깃함 선호도 테스트는 취향과 선호 선택 장면에서 드러나는 취향과 메뉴 선택 기준을 살펴봅니다. 12문항 답변으로 선택 기준과 반응 패턴을 확인하고, 먹는 방식, 주문 기준, 함께 먹는 상황에서 반복되는 취향을 16가지 결과로 정리합니다.",
+    description: "쫄깃함 선호도 테스트는 쫄깃한 떡볶이와 부드러운 라면 중 무엇을 고르는지, 떡이 너무 쫄깃해 턱이 아플 때 어떻게 하는지를 봅니다. 12문항으로 쫄깃한 식감을 좋아하는 정도에서 드러나는 16가지 유형을 확인합니다.",
     icon: Heart,
     href: "/tests/food-chewy",
     color: "from-pink-500 to-red-500",
