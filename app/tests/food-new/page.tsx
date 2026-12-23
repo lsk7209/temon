@@ -105,11 +105,11 @@ export default function FoodNewPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-new" />
 
-          <AnswerEngineSection quizTitle="Food New Test" />
+          <AnswerEngineSection quizTitle="신상품 시도 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food New Test" />
+          <LandingConversionSection quizTitle="신상품 시도 스타일 테스트" />
         </div>
 
         <div className="mt-12">

@@ -6,7 +6,7 @@ import { generateMbtiResultMetadata } from "@/lib/quiz-seo-utils"
 const defaultResult = FOOD_BRAND_RESULTS.ISTJ
 
 export const metadata: Metadata = generateMbtiResultMetadata({
-  quizTitle: "Food Brand Style Test",
+  quizTitle: "브랜드 선호도 테스트",
   resultName: defaultResult.name,
   resultCode: defaultResult.mbti,
   summary: defaultResult.summary,
@@ -17,7 +17,7 @@ export default function FoodBrandResultPage() {
   return (
     <MbtiResultPage
       testId="food-brand"
-      quizTitle="Food Brand Test"
+      quizTitle="브랜드 선호도 테스트"
       testPath="/tests/food-brand/test"
       results={FOOD_BRAND_RESULTS}
       theme={{

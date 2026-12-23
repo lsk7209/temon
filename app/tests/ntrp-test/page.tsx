@@ -320,11 +320,11 @@ export default function NTRPTestIntro() {
           <div className="mt-12">
             <AutoGscLandingBoost testId="ntrp-test" />
 
-            <AnswerEngineSection quizTitle="Ntrp Test Test" />
+            <AnswerEngineSection quizTitle="NTRP 테스트" />
           </div>
 
           <div className="mt-12">
-            <LandingConversionSection quizTitle="Ntrp Test Test" />
+            <LandingConversionSection quizTitle="NTRP 테스트" />
           </div>
 
           <div className="mt-12">

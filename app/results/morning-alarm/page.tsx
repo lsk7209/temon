@@ -422,8 +422,8 @@ function ResultContent() {
   const resultId = searchParams.get("id") || undefined
   const character = alarmTypes[mbtiType]
   const [loadedResult, setLoadedResult] = useState<{ id: string; testId: string } | null>(null)
-  const useCases = getTopicResultUseCases("Morning Alarm Habit Test", character.label)
-  const faqs = getTopicResultFAQs("Morning Alarm Habit Test", character.label)
+  const useCases = getTopicResultUseCases("아침 알람 대하는 방식 테스트", character.label)
+  const faqs = getTopicResultFAQs("아침 알람 대하는 방식 테스트", character.label)
 
   useEffect(() => {
     if (resultId) {
@@ -439,7 +439,7 @@ function ResultContent() {
 
   return (
     <div className="min-h-screen bg-[#F7FAFC] dark:bg-gray-950">
-      <ResultFaqSchema quizTitle="Morning Alarm Habit Test" resultName={character.label} />
+      <ResultFaqSchema quizTitle="아침 알람 대하는 방식 테스트" resultName={character.label} />
       <main className="container max-w-[720px] mx-auto px-4 py-8">
         {/* Character Card */}
         <Card className="border-0 shadow-2xl bg-white/90 backdrop-blur mb-8">

@@ -105,11 +105,11 @@ export default function FoodDippingPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-dipping" />
 
-          <AnswerEngineSection quizTitle="Food Dipping Test" />
+          <AnswerEngineSection quizTitle="찍어 먹기 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Dipping Test" />
+          <LandingConversionSection quizTitle="찍어 먹기 스타일 테스트" />
         </div>
 
         <div className="mt-12">

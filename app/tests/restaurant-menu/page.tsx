@@ -105,11 +105,11 @@ export default function RestaurantMenuPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="restaurant-menu" />
 
-          <AnswerEngineSection quizTitle="Restaurant Menu Test" />
+          <AnswerEngineSection quizTitle="메뉴 선택 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Restaurant Menu Test" />
+          <LandingConversionSection quizTitle="메뉴 선택 스타일 테스트" />
         </div>
 
         <div className="mt-12">

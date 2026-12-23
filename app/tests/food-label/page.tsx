@@ -169,11 +169,11 @@ export default function FoodLabelIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-label" />
 
-          <AnswerEngineSection quizTitle="Food Label Test" />
+          <AnswerEngineSection quizTitle="식품 라벨 확인 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Label Test" />
+          <LandingConversionSection quizTitle="식품 라벨 확인 스타일 테스트" />
         </div>
 
         <div className="mt-12">

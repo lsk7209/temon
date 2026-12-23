@@ -114,9 +114,9 @@ export default function CoffeeMBTI() {
               </div>
             </section>
 
-            <AnswerEngineSection quizTitle="Coffee MBTI" />
+            <AnswerEngineSection quizTitle="커피 MBTI" />
 
-            <LandingConversionSection quizTitle="Coffee MBTI" />
+            <LandingConversionSection quizTitle="커피 MBTI" />
 
             <RelatedTestsSection testId="coffee-mbti" />
 

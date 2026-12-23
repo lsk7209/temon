@@ -169,11 +169,11 @@ export default function DoorClosingIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="door-closing" />
 
-          <AnswerEngineSection quizTitle="Door Closing Test" />
+          <AnswerEngineSection quizTitle="문 닫는 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Door Closing Test" />
+          <LandingConversionSection quizTitle="문 닫는 스타일 테스트" />
         </div>
 
         <div className="mt-12">

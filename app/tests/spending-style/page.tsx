@@ -171,11 +171,11 @@ export default function SpendingStyleIntro() {
         </div>
       
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Spending Style Test" />
+          <AnswerEngineSection quizTitle="소비성향 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Spending Style Test" />
+          <LandingConversionSection quizTitle="소비성향 테스트" />
         </div>
 
         <div className="mt-12">

@@ -105,11 +105,11 @@ export default function FoodScoopingPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-scooping" />
 
-          <AnswerEngineSection quizTitle="Food Scooping Test" />
+          <AnswerEngineSection quizTitle="떠 먹기 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Scooping Test" />
+          <LandingConversionSection quizTitle="떠 먹기 스타일 테스트" />
         </div>
 
         <div className="mt-12">

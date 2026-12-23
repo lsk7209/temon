@@ -237,11 +237,11 @@ export default function MorningCommuteIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="morning-commute" />
 
-          <AnswerEngineSection quizTitle="Morning Commute Test" />
+          <AnswerEngineSection quizTitle="출근길 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Morning Commute Test" />
+          <LandingConversionSection quizTitle="출근길 습관 테스트" />
         </div>
 
         <div className="mt-12">

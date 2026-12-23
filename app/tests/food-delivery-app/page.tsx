@@ -105,11 +105,11 @@ export default function FoodDeliveryAppPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-delivery-app" />
 
-          <AnswerEngineSection quizTitle="Food Delivery App Test" />
+          <AnswerEngineSection quizTitle="배달 앱 사용 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Delivery App Test" />
+          <LandingConversionSection quizTitle="배달 앱 사용 스타일 테스트" />
         </div>
 
         <div className="mt-12">

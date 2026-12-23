@@ -237,11 +237,11 @@ export default function MorningShowerIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="morning-shower" />
 
-          <AnswerEngineSection quizTitle="Morning Shower Test" />
+          <AnswerEngineSection quizTitle="아침 샤워 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Morning Shower Test" />
+          <LandingConversionSection quizTitle="아침 샤워 습관 테스트" />
         </div>
 
         <div className="mt-12">

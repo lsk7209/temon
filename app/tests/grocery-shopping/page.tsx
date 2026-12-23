@@ -105,11 +105,11 @@ export default function GroceryShoppingPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="grocery-shopping" />
 
-          <AnswerEngineSection quizTitle="Grocery Shopping Test" />
+          <AnswerEngineSection quizTitle="장보기 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Grocery Shopping Test" />
+          <LandingConversionSection quizTitle="장보기 스타일 테스트" />
         </div>
 
         <div className="mt-12">

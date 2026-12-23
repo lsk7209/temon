@@ -265,11 +265,11 @@ export default function MorningMoodIntro() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Morning Mood Test" />
+          <AnswerEngineSection quizTitle="아침 기분 관리 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Morning Mood Test" />
+          <LandingConversionSection quizTitle="아침 기분 관리 테스트" />
         </div>
 
         <div className="mt-12">

@@ -108,11 +108,11 @@ export default function MealPacingPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="meal-pacing" />
 
-          <AnswerEngineSection quizTitle="Meal Pacing Test" />
+          <AnswerEngineSection quizTitle="식사 속도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Meal Pacing Test" />
+          <LandingConversionSection quizTitle="식사 속도 테스트" />
         </div>
 
         <div className="mt-12">

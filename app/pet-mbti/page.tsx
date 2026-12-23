@@ -313,11 +313,11 @@ export default function PetMBTIIntro() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Pet MBTI" />
+          <AnswerEngineSection quizTitle="반려동물 MBTI" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Pet MBTI" />
+          <LandingConversionSection quizTitle="반려동물 MBTI" />
         </div>
 
         <div className="mt-12">

@@ -131,11 +131,11 @@ export default function BreakfastPreferencePage() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Breakfast Preference Test" />
+          <AnswerEngineSection quizTitle="아침 식사 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Breakfast Preference Test" />
+          <LandingConversionSection quizTitle="아침 식사 선호도 테스트" />
         </div>
 
         <div className="mt-12">

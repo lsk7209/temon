@@ -141,11 +141,11 @@ export default function SkinRoutineIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="skin-routine" />
 
-          <AnswerEngineSection quizTitle="Skin Routine Test" />
+          <AnswerEngineSection quizTitle="피부 루틴 성향 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Skin Routine Test" />
+          <LandingConversionSection quizTitle="피부 루틴 성향 테스트" />
         </div>
 
         <div className="mt-12">

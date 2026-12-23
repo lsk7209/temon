@@ -169,11 +169,11 @@ export default function FoodStorageIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-storage" />
 
-          <AnswerEngineSection quizTitle="Food Storage Test" />
+          <AnswerEngineSection quizTitle="음식 보관 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Storage Test" />
+          <LandingConversionSection quizTitle="음식 보관 스타일 테스트" />
         </div>
 
         <div className="mt-12">

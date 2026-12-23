@@ -105,11 +105,11 @@ export default function CookingTimePage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="cooking-time" />
 
-          <AnswerEngineSection quizTitle="Cooking Time Test" />
+          <AnswerEngineSection quizTitle="조리 시간 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Cooking Time Test" />
+          <LandingConversionSection quizTitle="조리 시간 선호도 테스트" />
         </div>
 
         <div className="mt-12">

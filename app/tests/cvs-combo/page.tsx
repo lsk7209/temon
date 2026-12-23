@@ -243,11 +243,11 @@ export default function CvsComboIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="cvs-combo" />
 
-          <AnswerEngineSection quizTitle="Cvs Combo Test" />
+          <AnswerEngineSection quizTitle="편의점 조합 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Cvs Combo Test" />
+          <LandingConversionSection quizTitle="편의점 조합 스타일 테스트" />
         </div>
 
         <div className="mt-12">

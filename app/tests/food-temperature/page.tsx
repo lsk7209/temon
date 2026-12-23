@@ -199,11 +199,11 @@ export default function FoodTemperatureIntro() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Food Temperature Test" />
+          <AnswerEngineSection quizTitle="음식 온도 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Temperature Test" />
+          <LandingConversionSection quizTitle="음식 온도 선호도 테스트" />
         </div>
 
         <div className="mt-12">

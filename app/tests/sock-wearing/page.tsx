@@ -169,11 +169,11 @@ export default function SockWearingIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="sock-wearing" />
 
-          <AnswerEngineSection quizTitle="Sock Wearing Test" />
+          <AnswerEngineSection quizTitle="양말 신는 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Sock Wearing Test" />
+          <LandingConversionSection quizTitle="양말 신는 스타일 테스트" />
         </div>
 
         <div className="mt-12">

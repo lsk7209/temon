@@ -106,11 +106,11 @@ export default function HotelBreakfastIntro() {
             <div className="mt-12">
               <AutoGscLandingBoost testId="hotel-breakfast" />
 
-              <AnswerEngineSection quizTitle="Hotel Breakfast Style Test" />
+              <AnswerEngineSection quizTitle="호텔 조식 공략법 테스트" />
             </div>
 
             <div className="mt-12">
-              <LandingConversionSection quizTitle="Hotel Breakfast Style Test" />
+              <LandingConversionSection quizTitle="호텔 조식 공략법 테스트" />
             </div>
 
             <div className="mt-12">

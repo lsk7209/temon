@@ -272,11 +272,11 @@ export default function CafeStyleIntro() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Cafe Style Test" />
+          <AnswerEngineSection quizTitle="카페 스타일 성격 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Cafe Style Test" />
+          <LandingConversionSection quizTitle="카페 스타일 성격 테스트" />
         </div>
 
         <div className="mt-12">

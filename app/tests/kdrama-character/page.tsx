@@ -333,11 +333,11 @@ export default function KdramaCharacterIntro() {
             <div className="mt-12">
               <AutoGscLandingBoost testId="kdrama-character" />
 
-              <AnswerEngineSection quizTitle="Kdrama Character Test" />
+              <AnswerEngineSection quizTitle="K-드라마 인물 매칭 테스트" />
             </div>
 
             <div className="mt-12">
-              <LandingConversionSection quizTitle="Kdrama Character Test" />
+              <LandingConversionSection quizTitle="K-드라마 인물 매칭 테스트" />
             </div>
 
             <div className="mt-12">

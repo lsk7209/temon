@@ -135,11 +135,11 @@ export default function CookingGarnishingPage() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Cooking Garnishing Test" />
+          <AnswerEngineSection quizTitle="음식 장식 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Cooking Garnishing Test" />
+          <LandingConversionSection quizTitle="음식 장식 스타일 테스트" />
         </div>
 
         <div className="mt-12">

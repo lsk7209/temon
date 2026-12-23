@@ -169,11 +169,11 @@ export default function MirrorHabitIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="mirror-habit" />
 
-          <AnswerEngineSection quizTitle="Mirror Habit Test" />
+          <AnswerEngineSection quizTitle="거울 보는 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Mirror Habit Test" />
+          <LandingConversionSection quizTitle="거울 보는 습관 테스트" />
         </div>
 
         <div className="mt-12">

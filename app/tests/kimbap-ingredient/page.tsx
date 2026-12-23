@@ -199,11 +199,11 @@ export default function KimbapIngredientIntro() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Kimbap Ingredient Test" />
+          <AnswerEngineSection quizTitle="김밥 재료 선택 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Kimbap Ingredient Test" />
+          <LandingConversionSection quizTitle="김밥 재료 선택 테스트" />
         </div>
 
         <div className="mt-12">

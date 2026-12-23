@@ -169,11 +169,11 @@ export default function InstagramStoryIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="instagram-story" />
 
-          <AnswerEngineSection quizTitle="Instagram Story Test" />
+          <AnswerEngineSection quizTitle="인스타그램 스토리 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Instagram Story Test" />
+          <LandingConversionSection quizTitle="인스타그램 스토리 스타일 테스트" />
         </div>
 
         <div className="mt-12">

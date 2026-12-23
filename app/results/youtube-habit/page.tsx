@@ -166,8 +166,8 @@ function ResultContent() {
   const resultId = searchParams.get("id") || undefined
   const character = youtubeTypes[mbtiType]
   const [loadedResult, setLoadedResult] = useState<{ id: string; testId: string } | null>(null)
-  const useCases = getTopicResultUseCases("YouTube Habit Test", character.label)
-  const faqs = getTopicResultFAQs("YouTube Habit Test", character.label)
+  const useCases = getTopicResultUseCases("유튜브 시청 습관 테스트", character.label)
+  const faqs = getTopicResultFAQs("유튜브 시청 습관 테스트", character.label)
 
   // 결과 ID가 있으면 결과 정보 로드
   useEffect(() => {
@@ -184,7 +184,7 @@ function ResultContent() {
 
   return (
     <div className="min-h-screen bg-[#F7FAFC] dark:bg-gray-950">
-      <ResultFaqSchema quizTitle="YouTube Habit Test" resultName={character.label} />
+      <ResultFaqSchema quizTitle="유튜브 시청 습관 테스트" resultName={character.label} />
       {/* Main Result */}
       <main className="container max-w-[720px] mx-auto px-4 py-8">
         {/* Character Card */}

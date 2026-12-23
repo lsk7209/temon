@@ -169,11 +169,11 @@ export default function TastePreferenceIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="taste-preference" />
 
-          <AnswerEngineSection quizTitle="Taste Preference Test" />
+          <AnswerEngineSection quizTitle="맛 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Taste Preference Test" />
+          <LandingConversionSection quizTitle="맛 선호도 테스트" />
         </div>
 
         <div className="mt-12">

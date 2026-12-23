@@ -265,11 +265,11 @@ export default function WeekendSocialIntro() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Weekend Social Test" />
+          <AnswerEngineSection quizTitle="주말 모임 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Weekend Social Test" />
+          <LandingConversionSection quizTitle="주말 모임 스타일 테스트" />
         </div>
 
         <div className="mt-12">

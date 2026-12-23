@@ -265,11 +265,11 @@ export default function MorningOutfitIntro() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Morning Outfit Test" />
+          <AnswerEngineSection quizTitle="아침 옷 고르기 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Morning Outfit Test" />
+          <LandingConversionSection quizTitle="아침 옷 고르기 테스트" />
         </div>
 
         <div className="mt-12">

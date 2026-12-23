@@ -138,11 +138,11 @@ export default function BreakupStyleIntro() {
             </div>
 
             <div className="mt-12">
-              <AnswerEngineSection quizTitle="Breakup Style Test" />
+              <AnswerEngineSection quizTitle="이별 후유증 유형 테스트" />
             </div>
 
             <div className="mt-12">
-              <LandingConversionSection quizTitle="Breakup Style Test" />
+              <LandingConversionSection quizTitle="이별 후유증 유형 테스트" />
             </div>
 
             <div className="mt-12">

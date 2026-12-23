@@ -277,11 +277,11 @@ export default function LunchDeciderIntro() {
         </div>
       
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Lunch Decider Test" />
+          <AnswerEngineSection quizTitle="회사 점심 뭐 먹지 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Lunch Decider Test" />
+          <LandingConversionSection quizTitle="회사 점심 뭐 먹지 테스트" />
         </div>
 
         <div className="mt-12">

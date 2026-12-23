@@ -190,8 +190,8 @@ export default function MorningCoffeeIntro() {
             />
           </div>
 
-          <div className="mt-12"><AnswerEngineSection quizTitle="Morning Coffee Test" /></div>
-          <div className="mt-12"><LandingConversionSection quizTitle="Morning Coffee Test" /></div>
+          <div className="mt-12"><AnswerEngineSection quizTitle="아침 커피 마시는 방식 테스트" /></div>
+          <div className="mt-12"><LandingConversionSection quizTitle="아침 커피 마시는 방식 테스트" /></div>
           <div className="mt-12"><RelatedTestsSection testId="morning-coffee" /></div>
           <section className="mb-8 mt-12">
             <FAQSection faqs={faqs} title="아침 커피 마시는 방식 테스트 자주 묻는 질문" />

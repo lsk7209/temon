@@ -6,7 +6,7 @@ import { generateMbtiResultMetadata } from "@/lib/quiz-seo-utils"
 const defaultResult = INVESTMENT_STYLE_RESULTS.ISTJ
 
 export const metadata: Metadata = generateMbtiResultMetadata({
-  quizTitle: "Investment Style Test",
+  quizTitle: "주식 투자 스타일 테스트",
   resultName: defaultResult.name,
   resultCode: defaultResult.mbti,
   summary: defaultResult.summary,
@@ -17,7 +17,7 @@ export default function InvestmentStyleResultPage() {
   return (
     <MbtiResultPage
       testId="investment-style"
-      quizTitle="Investment Style Test"
+      quizTitle="주식 투자 스타일 테스트"
       testPath="/tests/investment-style/test"
       results={INVESTMENT_STYLE_RESULTS}
       theme={{

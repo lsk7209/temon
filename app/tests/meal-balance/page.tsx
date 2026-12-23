@@ -108,11 +108,11 @@ export default function MealBalancePage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="meal-balance" />
 
-          <AnswerEngineSection quizTitle="Meal Balance Test" />
+          <AnswerEngineSection quizTitle="식사 균형 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Meal Balance Test" />
+          <LandingConversionSection quizTitle="식사 균형 테스트" />
         </div>
 
         <div className="mt-12">

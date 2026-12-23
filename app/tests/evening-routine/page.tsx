@@ -245,11 +245,11 @@ export default function EveningRoutineIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="evening-routine" />
 
-          <AnswerEngineSection quizTitle="Evening Routine Test" />
+          <AnswerEngineSection quizTitle="퇴근 후 루틴 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Evening Routine Test" />
+          <LandingConversionSection quizTitle="퇴근 후 루틴 테스트" />
         </div>
 
         <div className="mt-12">

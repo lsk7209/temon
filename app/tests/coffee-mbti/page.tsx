@@ -177,9 +177,9 @@ export default function CoffeeMBTI() {
               tone="orange"
             />
 
-            <AnswerEngineSection quizTitle="Coffee MBTI" />
+            <AnswerEngineSection quizTitle="커피 MBTI 테스트" />
 
-            <LandingConversionSection quizTitle="Coffee MBTI" />
+            <LandingConversionSection quizTitle="커피 MBTI 테스트" />
 
             <RelatedTestsSection testId="coffee-mbti" />
 

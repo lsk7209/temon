@@ -6,7 +6,7 @@ import { generateMbtiResultMetadata } from "@/lib/quiz-seo-utils"
 const defaultResult = HOTEL_BREAKFAST_RESULTS.ISTJ
 
 export const metadata: Metadata = generateMbtiResultMetadata({
-  quizTitle: "Hotel Breakfast Style Test",
+  quizTitle: "호텔 조식 공략법 테스트",
   resultName: defaultResult.name,
   resultCode: defaultResult.mbti,
   summary: defaultResult.summary,
@@ -17,7 +17,7 @@ export default function HotelBreakfastResultPage() {
   return (
     <MbtiResultPage
       testId="hotel-breakfast"
-      quizTitle="Hotel Breakfast Test"
+      quizTitle="호텔 조식 공략법 테스트"
       testPath="/tests/hotel-breakfast/test"
       results={HOTEL_BREAKFAST_RESULTS}
       theme={{

@@ -105,11 +105,11 @@ export default function RestaurantAmbiancePage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="restaurant-ambiance" />
 
-          <AnswerEngineSection quizTitle="Restaurant Ambiance Test" />
+          <AnswerEngineSection quizTitle="분위기 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Restaurant Ambiance Test" />
+          <LandingConversionSection quizTitle="분위기 선호도 테스트" />
         </div>
 
         <div className="mt-12">

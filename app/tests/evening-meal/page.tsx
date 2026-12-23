@@ -267,11 +267,11 @@ export default function EveningMealIntro() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Evening Meal Test" />
+          <AnswerEngineSection quizTitle="저녁 식사 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Evening Meal Test" />
+          <LandingConversionSection quizTitle="저녁 식사 스타일 테스트" />
         </div>
 
         <div className="mt-12">

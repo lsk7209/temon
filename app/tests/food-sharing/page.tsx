@@ -169,11 +169,11 @@ export default function FoodSharingIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-sharing" />
 
-          <AnswerEngineSection quizTitle="Food Sharing Test" />
+          <AnswerEngineSection quizTitle="음식 나눔 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Sharing Test" />
+          <LandingConversionSection quizTitle="음식 나눔 스타일 테스트" />
         </div>
 
         <div className="mt-12">

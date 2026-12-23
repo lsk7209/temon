@@ -169,11 +169,11 @@ export default function SpiceToleranceIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="spice-tolerance" />
 
-          <AnswerEngineSection quizTitle="Spice Tolerance Test" />
+          <AnswerEngineSection quizTitle="매운맛 선호도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Spice Tolerance Test" />
+          <LandingConversionSection quizTitle="매운맛 선호도 테스트" />
         </div>
 
         <div className="mt-12">

@@ -105,11 +105,11 @@ export default function RestaurantReservationPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="restaurant-reservation" />
 
-          <AnswerEngineSection quizTitle="Restaurant Reservation Test" />
+          <AnswerEngineSection quizTitle="식당 예약 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Restaurant Reservation Test" />
+          <LandingConversionSection quizTitle="식당 예약 스타일 테스트" />
         </div>
 
         <div className="mt-12">

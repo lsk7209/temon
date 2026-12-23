@@ -108,11 +108,11 @@ export default function MealDurationPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="meal-duration" />
 
-          <AnswerEngineSection quizTitle="Meal Duration Test" />
+          <AnswerEngineSection quizTitle="식사 시간 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Meal Duration Test" />
+          <LandingConversionSection quizTitle="식사 시간 테스트" />
         </div>
 
         <div className="mt-12">

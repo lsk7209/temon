@@ -169,11 +169,11 @@ export default function NoodleEatingIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="noodle-eating" />
 
-          <AnswerEngineSection quizTitle="Noodle Eating Test" />
+          <AnswerEngineSection quizTitle="면 먹는 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Noodle Eating Test" />
+          <LandingConversionSection quizTitle="면 먹는 스타일 테스트" />
         </div>
 
         <div className="mt-12">

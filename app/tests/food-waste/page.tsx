@@ -169,11 +169,11 @@ export default function FoodWasteIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-waste" />
 
-          <AnswerEngineSection quizTitle="Food Waste Test" />
+          <AnswerEngineSection quizTitle="음식 낭비 대처 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Food Waste Test" />
+          <LandingConversionSection quizTitle="음식 낭비 대처 테스트" />
         </div>
 
         <div className="mt-12">

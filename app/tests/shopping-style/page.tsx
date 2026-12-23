@@ -243,11 +243,11 @@ export default function ShoppingStyleIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="shopping-style" />
 
-          <AnswerEngineSection quizTitle="Shopping Style Test" />
+          <AnswerEngineSection quizTitle="쇼핑 스타일 성격 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Shopping Style Test" />
+          <LandingConversionSection quizTitle="쇼핑 스타일 성격 테스트" />
         </div>
 
         <div className="mt-12">

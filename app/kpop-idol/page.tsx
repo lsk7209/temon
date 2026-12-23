@@ -59,10 +59,10 @@ export default function KpopIdolIntro() {
       <article>
         <KpopClient />
         <section className="container mx-auto px-4 pb-4 max-w-2xl">
-          <AnswerEngineSection quizTitle="K-Pop Idol Position Test" />
+          <AnswerEngineSection quizTitle="K-팝 아이돌 포지션 테스트" />
         </section>
         <section className="container mx-auto px-4 pb-4 max-w-2xl">
-          <LandingConversionSection quizTitle="K-Pop Idol Position Test" />
+          <LandingConversionSection quizTitle="K-팝 아이돌 포지션 테스트" />
         </section>
         <section className="container mx-auto px-4 py-4 max-w-2xl">
           <RelatedTestsSection testId="kpop-idol" />

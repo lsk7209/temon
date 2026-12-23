@@ -6,7 +6,7 @@ import { generateMbtiResultMetadata } from "@/lib/quiz-seo-utils"
 const defaultResult = BREAKUP_STYLE_RESULTS.ISTJ
 
 export const metadata: Metadata = generateMbtiResultMetadata({
-  quizTitle: "Breakup Style Test",
+  quizTitle: "이별 후유증 유형 테스트",
   resultName: defaultResult.name,
   resultCode: defaultResult.mbti,
   summary: defaultResult.summary,
@@ -17,7 +17,7 @@ export default function BreakupStyleResultPage() {
   return (
     <MbtiResultPage
       testId="breakup-style"
-      quizTitle="Breakup Style Test"
+      quizTitle="이별 후유증 유형 테스트"
       testPath="/tests/breakup-style/test"
       results={BREAKUP_STYLE_RESULTS}
       theme={{

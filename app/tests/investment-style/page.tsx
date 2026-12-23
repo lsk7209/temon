@@ -106,11 +106,11 @@ export default function InvestmentStyleIntro() {
             <div className="mt-12">
               <AutoGscLandingBoost testId="investment-style" />
 
-              <AnswerEngineSection quizTitle="Investment Style Test" />
+              <AnswerEngineSection quizTitle="주식 투자 스타일 테스트" />
             </div>
 
             <div className="mt-12">
-              <LandingConversionSection quizTitle="Investment Style Test" />
+              <LandingConversionSection quizTitle="주식 투자 스타일 테스트" />
             </div>
 
             <div className="mt-12">

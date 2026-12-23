@@ -237,11 +237,11 @@ export default function PhoneStorageIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="phone-storage" />
 
-          <AnswerEngineSection quizTitle="Phone Storage Test" />
+          <AnswerEngineSection quizTitle="저장공간 관리 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Phone Storage Test" />
+          <LandingConversionSection quizTitle="저장공간 관리 테스트" />
         </div>
 
         <div className="mt-12">

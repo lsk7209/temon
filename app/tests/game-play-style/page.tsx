@@ -197,11 +197,11 @@ export default function GamePlayStyleIntro() {
         />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Game Play Style Test" />
+          <AnswerEngineSection quizTitle="게임 플레이 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Game Play Style Test" />
+          <LandingConversionSection quizTitle="게임 플레이 스타일 테스트" />
         </div>
 
         <div className="mt-12">

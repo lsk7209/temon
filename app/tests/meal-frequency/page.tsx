@@ -108,11 +108,11 @@ export default function MealFrequencyPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="meal-frequency" />
 
-          <AnswerEngineSection quizTitle="Meal Frequency Test" />
+          <AnswerEngineSection quizTitle="식사 빈도 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Meal Frequency Test" />
+          <LandingConversionSection quizTitle="식사 빈도 테스트" />
         </div>
 
         <div className="mt-12">

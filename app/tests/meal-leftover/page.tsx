@@ -105,11 +105,11 @@ export default function MealLeftoverPage() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="meal-leftover" />
 
-          <AnswerEngineSection quizTitle="Meal Leftover Test" />
+          <AnswerEngineSection quizTitle="남은 음식 처리 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Meal Leftover Test" />
+          <LandingConversionSection quizTitle="남은 음식 처리 스타일 테스트" />
         </div>
 
         <div className="mt-12">

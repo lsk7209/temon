@@ -105,11 +105,11 @@ export default function CookingImprovisePage() {
         <AutoGscLandingBoost testId="cooking-improvise" />
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="Cooking Improvise Test" />
+          <AnswerEngineSection quizTitle="즉흥 요리 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="Cooking Improvise Test" />
+          <LandingConversionSection quizTitle="즉흥 요리 스타일 테스트" />
         </div>
 
         <div className="mt-12">
