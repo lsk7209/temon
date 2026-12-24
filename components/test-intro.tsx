@@ -13,7 +13,6 @@ import {
 import { AnswerEngineSection } from "@/components/answer-engine-section";
 import { ContentToc } from "@/components/content-toc";
 import { FAQSection } from "@/components/faq-section";
-import { JsonLd, createQuizSchema } from "@/components/json-ld";
 import { RelatedTestsSection } from "@/components/related-tests-section";
 import { Button } from "@/components/ui/button";
 import {
@@ -89,18 +88,10 @@ export function TestIntro({
   const highlights = getIntroHighlights(title);
   const landingParagraphs = getIntroLandingParagraphs(title);
   const useCases = getIntroUseCases(title);
-  const jsonLd = createQuizSchema({
-    name: title,
-    description,
-    url: `https://temon.kr/tests/${id}`,
-    questionCount,
-    duration: `PT${avgMinutes}M`,
-    image: `https://temon.kr/api/og?title=${encodeURIComponent(title)}`,
-  });
+  // Quiz·FAQ 구조화 데이터는 이 컴포넌트를 쓰는 페이지(app/tests/[testId]/page.tsx)가 한 번만 넣는다.
 
   return (
     <div className="temon-flow min-h-screen bg-[#f6f7f9]">
-      <JsonLd id="quiz-schema" data={jsonLd} />
       <article className="mx-auto max-w-6xl px-4 py-5 sm:px-6 lg:px-8">
         <header className="mb-4 flex items-center justify-between rounded-lg border border-slate-200 bg-white/90 px-4 py-3 shadow-sm backdrop-blur">
           <Link href="/tests" className="font-bold text-slate-950">
