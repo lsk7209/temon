@@ -15,7 +15,6 @@ import { getTopicQuizFAQs } from "@/lib/quiz-topic-copy";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Clock, Users, Clapperboard, Sparkles } from "lucide-react";
-import Script from "next/script";
 
 // Naver-optimized description (under 80 chars)
 const shortDescription =
@@ -65,25 +64,6 @@ export default function KdramaCharacterIntro() {
       )}
 
       <>
-        {/* SEO, AEO, GEO 최적화를 위한 구조화 데이터 */}
-        <Script
-          id="quiz-schema"
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: schemas.quiz }}
-        />
-        {schemas.faq && (
-          <Script
-            id="faq-schema"
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: schemas.faq }}
-          />
-        )}
-        <Script
-          id="breadcrumb-schema"
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: schemas.breadcrumb }}
-        />
-
         <div className="min-h-screen bg-[#F7FAFC] dark:bg-gray-950">
           <main className="container max-w-[720px] mx-auto px-4 py-8">
             <div className="text-center space-y-8">
