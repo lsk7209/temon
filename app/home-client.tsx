@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import { getHomeFAQs } from "@/lib/quiz-seo-utils";
 import type { LucideIcon } from "lucide-react";
-import { getHomePageTests, ALL_TESTS } from "@/lib/tests-config";
+import { getHomePageTests, getHomeNewTests, ALL_TESTS } from "@/lib/tests-config";
 
 interface Feature {
   icon: LucideIcon;
@@ -91,7 +91,7 @@ const quickLinks = [
 
 export default function HomeClient() {
   const displayTests = getHomePageTests();
-  const newTests = ALL_TESTS.filter((test) => test.new).slice(0, 8);
+  const newTests = getHomeNewTests();
   const hasMoreTests = ALL_TESTS.length > 9;
   // 화면 FAQ와 app/page.tsx의 JSON-LD FAQPage가 항상 같은 문항을 쓰도록
   // 단일 소스(lib/quiz-seo-utils.ts)에서만 가져온다 (F12).
