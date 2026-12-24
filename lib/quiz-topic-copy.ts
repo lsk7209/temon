@@ -1,3 +1,29 @@
+// 한국어 주제 조사(은/는)를 앞말의 받침에 맞춰 붙인다.
+// 퀴즈 제목·결과 이름 뒤에 고정으로 "는"/"은"을 붙이면
+// "탐험가은", "…알아볼까요?는"처럼 어색한 문장이 생긴다.
+
+function hasFinalConsonant(char: string): boolean | null {
+  const code = char.charCodeAt(0);
+  if (code < 0xac00 || code > 0xd7a3) return null;
+  return (code - 0xac00) % 28 !== 0;
+}
+
+/** 제목 끝의 물음·느낌표 꼬리를 정리한다. "과제 시작 방식: 당신의 성향은?" → "과제 시작 방식" */
+export function subjectLabel(text: string): string {
+  // "완벽주의 테스트 | 나의 완벽주의 성향 알아보기" → "완벽주의 테스트"
+  const trimmed = text.split(/\s+\|\s+/)[0].trim();
+  if (!/[?!]$/.test(trimmed)) return trimmed;
+  const head = trimmed.split(/\s*[:|]\s*/)[0]?.trim();
+  return head && head !== trimmed ? head : "이 테스트";
+}
+
+/** 앞말에 맞는 은/는을 붙인다. 받침을 알 수 없는 글자(영문·숫자)는 "는"을 쓴다. */
+export function withTopic(text: string): string {
+  const label = subjectLabel(text);
+  const last = label.replace(/[\s"'’”)\]]+$/, "").slice(-1);
+  return `${label}${hasFinalConsonant(last) ? "은" : "는"}`;
+}
+
 export function getTopicQuizFAQs(
   quizTitle: string,
 ): Array<{ question: string; answer: string }> {
@@ -6,7 +32,7 @@ export function getTopicQuizFAQs(
   if (lowerTitle.includes("k-drama") || lowerTitle.includes("드라마")) {
     return [
       {
-        question: `${quizTitle}는 어떻게 결과를 결정하나요?`,
+        question: `${withTopic(quizTitle)} 어떻게 결과를 결정하나요?`,
         answer:
           "긴장감·애정 표현·페이스 조절·사회적 주목 방식을 비교해 드라마 속 캐릭터 아키타입으로 연결해요. 팬덤 지식보다 실제 행동 패턴이 중요해요.",
       },
@@ -35,7 +61,7 @@ export function getTopicQuizFAQs(
   ) {
     return [
       {
-        question: `${quizTitle}는 실제로 무엇을 측정하나요?`,
+        question: `${withTopic(quizTitle)} 실제로 무엇을 측정하나요?`,
         answer:
           "그룹 안에서 에너지가 자연스럽게 향하는 방향을 측정해요: 리더십·표현력·감성 톤·모멘텀·조율 능력. 팬덤 문화에 익숙하지 않아도 결과가 유용한 이유예요.",
       },
@@ -85,7 +111,7 @@ export function getTopicQuizFAQs(
   if (lowerTitle.includes("ramen") || lowerTitle.includes("라면")) {
     return [
       {
-        question: `${quizTitle}는 왜 음식 선택을 활용하나요?`,
+        question: `${withTopic(quizTitle)} 왜 음식 선택을 활용하나요?`,
         answer:
           "익숙한 음식 선택이 습관·반복 패턴·컴포트존·실험 의지를 자연스럽게 드러내줘요. 빠르게 답하면서도 개인적인 결과를 얻을 수 있어요.",
       },
@@ -159,7 +185,7 @@ export function getTopicQuizFAQs(
 
   return [
     {
-      question: `${quizTitle}는 어떻게 작동하나요?`,
+      question: `${withTopic(quizTitle)} 어떻게 작동하나요?`,
       answer:
         "짧은 선택지에 직관적으로 답하면 돼요. 이상적인 모습보다 실제 행동 습관을 기반으로 답할 때 결과가 더 정확해요.",
     },
@@ -253,7 +279,7 @@ export function getTopicResultFAQs(
     return [
       {
         question: `${quizTitle}에서 ${resultName} 결과는 무슨 뜻인가요?`,
-        answer: `${resultName}은 갈등, 애정 표현, 모임 안에서 드러나는 역할 에너지를 요약한 결과입니다. 실제 인물 유형을 단정하기보다 반복되는 행동 패턴을 읽는 데 쓰는 해석입니다.`,
+        answer: `${withTopic(resultName)} 갈등, 애정 표현, 모임 안에서 드러나는 역할 에너지를 요약한 결과입니다. 실제 인물 유형을 단정하기보다 반복되는 행동 패턴을 읽는 데 쓰는 해석입니다.`,
       },
       {
         question: "드라마형 결과가 왜 구체적으로 느껴지나요?",
@@ -276,7 +302,7 @@ export function getTopicResultFAQs(
     return [
       {
         question: `${quizTitle}에서 ${resultName} 결과는 어떤 의미인가요?`,
-        answer: `${resultName}은 그룹 안에서 자연스럽게 맡는 방향 제시, 에너지, 분위기 조율, 정리 역할을 보여주는 결과입니다.`,
+        answer: `${withTopic(resultName)} 그룹 안에서 자연스럽게 맡는 방향 제시, 에너지, 분위기 조율, 정리 역할을 보여주는 결과입니다.`,
       },
       {
         question: "이 결과는 재능보다 성격에 가까운가요?",
@@ -295,7 +321,7 @@ export function getTopicResultFAQs(
     return [
       {
         question: `${quizTitle}의 ${resultName} 결과는 어떻게 읽어야 하나요?`,
-        answer: `${resultName}은 애착 방식, 편안함을 느끼는 조건, 자극 선호, 루틴 패턴을 동물 이미지로 요약한 결과입니다. 실제 동물과 맞춘다는 뜻보다 생활 패턴을 비유로 읽는 데 초점이 있습니다.`,
+        answer: `${withTopic(resultName)} 애착 방식, 편안함을 느끼는 조건, 자극 선호, 루틴 패턴을 동물 이미지로 요약한 결과입니다. 실제 동물과 맞춘다는 뜻보다 생활 패턴을 비유로 읽는 데 초점이 있습니다.`,
       },
       {
         question: "반려동물형 결과가 왜 잘 맞는 것처럼 느껴지나요?",
@@ -321,7 +347,7 @@ export function getTopicResultFAQs(
     return [
       {
         question: `${quizTitle}에서 ${resultName} 결과는 무슨 뜻인가요?`,
-        answer: `${resultName}은 음식 선택에서 드러나는 반복적인 취향과 습관 신호를 성격식으로 풀어낸 결과입니다. 맛 자체보다 선택 기준을 보는 것이 핵심입니다.`,
+        answer: `${withTopic(resultName)} 음식 선택에서 드러나는 반복적인 취향과 습관 신호를 성격식으로 풀어낸 결과입니다. 맛 자체보다 선택 기준을 보는 것이 핵심입니다.`,
       },
       {
         question: "음식 취향 테스트 결과가 왜 잘 맞게 느껴지나요?",
@@ -340,7 +366,7 @@ export function getTopicResultFAQs(
     return [
       {
         question: `${quizTitle}에서 ${resultName} 결과는 어떤 학습 패턴인가요?`,
-        answer: `${resultName}은 구조화, 몰입, 유연성, 압박 대응처럼 답변에서 가장 강하게 드러난 학습 패턴을 요약한 결과입니다.`,
+        answer: `${withTopic(resultName)} 구조화, 몰입, 유연성, 압박 대응처럼 답변에서 가장 강하게 드러난 학습 패턴을 요약한 결과입니다.`,
       },
       {
         question: "이 결과를 공부 방식 개선에 활용할 수 있나요?",
@@ -367,7 +393,7 @@ export function getTopicResultFAQs(
     return [
       {
         question: `${quizTitle}에서 ${resultName} 결과는 무슨 의미인가요?`,
-        answer: `${resultName}은 매일 반복되는 습관 루프 안에서 시작, 반응, 미루기, 회복 방식이 어떻게 나타나는지 보여주는 결과입니다.`,
+        answer: `${withTopic(resultName)} 매일 반복되는 습관 루프 안에서 시작, 반응, 미루기, 회복 방식이 어떻게 나타나는지 보여주는 결과입니다.`,
       },
       {
         question: "이 결과를 바로 실행 가능한 팁으로 바꾸려면 어떻게 하나요?",
@@ -385,7 +411,7 @@ export function getTopicResultFAQs(
   return [
     {
       question: `${quizTitle}에서 ${resultName} 결과는 무슨 뜻인가요?`,
-      answer: `${resultName}은 답변에서 가장 강하게 드러난 선호 패턴을 요약한 결과입니다. 고정된 정체성이라기보다 내 선택 기준을 읽는 실용적인 해석으로 보는 것이 좋습니다.`,
+      answer: `${withTopic(resultName)} 답변에서 가장 강하게 드러난 선호 패턴을 요약한 결과입니다. 고정된 정체성이라기보다 내 선택 기준을 읽는 실용적인 해석으로 보는 것이 좋습니다.`,
     },
     {
       question: "나중에 결과가 달라질 수 있나요?",

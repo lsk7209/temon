@@ -3,6 +3,7 @@
  * Reusable functions for generating SEO metadata and structured data for quiz pages
  */
 
+import { withTopic } from "@/lib/quiz-topic-copy";
 import type { Metadata } from "next";
 import {
   createQuizSchema,
@@ -161,7 +162,7 @@ export function getDefaultQuizFAQs(
 ): Array<{ question: string; answer: string }> {
   return [
     {
-      question: `${quizTitle}는 어떻게 진행되나요?`,
+      question: `${withTopic(quizTitle)} 어떻게 진행되나요?`,
       answer: `12개의 간단한 질문에 답변하시면 됩니다. 각 질문은 일상적인 선택 상황을 제시하며, 솔직하게 답변하시면 더 정확한 결과를 얻을 수 있습니다. 소요 시간은 약 3분입니다.`,
     },
     {
@@ -183,7 +184,7 @@ export function getDefaultQuizFAQs(
 
 export function getIntroHighlights(quizTitle: string): string[] {
   return [
-    `${quizTitle}는 회원가입·결제 없이 빠르게 완료할 수 있어요.`,
+    `${withTopic(quizTitle)} 회원가입·결제 없이 빠르게 완료할 수 있어요.`,
     "실제 습관을 기반으로 답하면 이상적인 자아보다 더 정확한 결과를 얻을 수 있어요.",
     "나중에 다시 해보면 상황·기분·타이밍에 따라 성향이 어떻게 달라지는지 확인할 수 있어요.",
   ];
@@ -191,7 +192,7 @@ export function getIntroHighlights(quizTitle: string): string[] {
 
 export function getIntroUseCases(quizTitle: string): string[] {
   return [
-    `${quizTitle}는 명확한 주제와 빠른 결과를 원하는 분께 딱 맞아요.`,
+    `${withTopic(quizTitle)} 명확한 주제와 빠른 결과를 원하는 분께 딱 맞아요.`,
     "결과를 친구·파트너와 공유하며 비교해보고 싶을 때도 유용해요.",
     "다른 테스트와 비교해서 같은 성향 패턴이 반복되는지 확인하는 데도 좋아요.",
   ];
@@ -247,7 +248,7 @@ export function getIntroLandingParagraphs(quizTitle: string): string[] {
   }
 
   return [
-    `${quizTitle}는 짧은 선택지를 통해 나만의 습관·성격 패턴을 빠르게 파악하는 테스트예요.`,
+    `${withTopic(quizTitle)} 짧은 선택지를 통해 나만의 습관·성격 패턴을 빠르게 파악하는 테스트예요.`,
     "결과는 현재 나의 선호 패턴을 실용적으로 해석하는 도구로 활용하세요. 이상적인 자아보다 실제 반복 행동에 기반해 답할 때 더 정확해요.",
   ];
 }
