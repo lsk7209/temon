@@ -24,7 +24,7 @@ const expected = {
     canonical: "/results/pet-mbti",
   },
   "phone-usage": {
-    quizTitle: "스마트폰 사용 스타일 테스트",
+    quizTitle: "스마트폰 하루 습관 테스트",
     title: "스마트폰 사용 습관과 관리 팁",
     canonical: "/results/phone-usage",
   },

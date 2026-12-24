@@ -22,7 +22,7 @@ const cases = {
   "kdrama-mbti": ["K-Drama MBTI Test", "K-드라마 클리셰 테스트"],
   "kpop-idol": ["K-Pop Idol Test", "아이돌 포지션 테스트"],
   "pet-mbti": ["Pet MBTI Test", "반려동물 MBTI 테스트"],
-  "phone-usage": ["Phone Usage Style Test", "스마트폰 사용 스타일 테스트"],
+  "phone-usage": ["Phone Usage Style Test", "스마트폰 하루 습관 테스트"],
   "ramen-mbti": ["Ramen MBTI Test", "라면 테스트"],
   "snowwhite-mbti": ["Snow White MBTI Test", "백설공주 에겐테토 테스트"],
   "study-mbti": ["Study MBTI Test", "공부 MBTI 테스트"],

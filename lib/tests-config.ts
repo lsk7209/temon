@@ -369,7 +369,7 @@ export const ALL_TESTS: Test[] = [
   },
   {
     id: "phone-style",
-    title: "📱 스마트폰 사용 습관 테스트",
+    title: "📱 스마트폰 사용 스타일 테스트",
     description: "스마트폰 사용 습관 테스트는 하루 중 스마트폰을 언제 어떻게 쓰는지, 연락과 콘텐츠, 정리 습관에서 어떤 선택을 하는지를 봅니다. 12문항으로 스마트폰을 대하는 태도에서 드러나는 16가지 사용 유형을 확인합니다.",
     icon: Smartphone,
     href: "/tests/phone-style",
@@ -383,7 +383,7 @@ export const ALL_TESTS: Test[] = [
   },
   {
     id: "phone-usage",
-    title: "📱 스마트폰 사용 스타일",
+    title: "📱 스마트폰 하루 습관 테스트",
     description:
       "스마트폰 사용 스타일 테스트는 알림을 처리하는 방식, 앱 정리 습관, 집중을 방해하는 요인, 메시지로 소통하는 방식을 봅니다. 12문항으로 16가지 사용 유형을 나누고, 결과에 맞는 생산성 팁을 함께 제공합니다.",
     icon: Smartphone,
@@ -1879,7 +1879,7 @@ export const ALL_TESTS: Test[] = [
   },
   {
     id: "food-seasoning",
-    title: "🧂 양념 사용 스타일 테스트",
+    title: "🧂 양념 선택 습관 테스트",
     description: "양념 사용 스타일 테스트는 요리에 넣을 양념의 양을 정하는 방식, 여러 양념을 섞어 쓰는지, 새로운 양념을 시도하는지를 봅니다. 12문항으로 양념을 고르고 쓰는 습관에서 드러나는 16가지 유형을 확인합니다.",
     icon: ChefHat,
     href: "/tests/food-seasoning",
@@ -1949,7 +1949,7 @@ export const ALL_TESTS: Test[] = [
   },
   {
     id: "cooking-garnishing",
-    title: "✨ 음식 장식 스타일 테스트",
+    title: "✨ 플레이팅 스타일 테스트",
     description: "음식 장식 스타일 테스트는 다 만든 음식에 장식을 하려는데 재료나 시간이 없을 때, 친구가 빨리 먹자고 할 때의 선택을 봅니다. 12문항으로 플레이팅, 색감, 마무리 장식 취향에서 드러나는 16가지 유형을 확인합니다.",
     icon: Sparkles,
     href: "/tests/cooking-garnishing",

@@ -1,5 +1,5 @@
 /**
- * 스마트폰 사용 스타일 테스트 결과 페이지
+ * 스마트폰 하루 습관 테스트 결과 페이지
  */
 
 "use client"
@@ -52,12 +52,12 @@ function ResultContent() {
     )
   }
 
-  const faqItems = getTopicResultFAQs("스마트폰 사용 스타일 테스트", result.name)
-  const resultUseCases = getTopicResultUseCases("스마트폰 사용 스타일 테스트", result.name)
+  const faqItems = getTopicResultFAQs("스마트폰 하루 습관 테스트", result.name)
+  const resultUseCases = getTopicResultUseCases("스마트폰 하루 습관 테스트", result.name)
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-blue-950 dark:to-indigo-950">
-      <ResultFaqSchema quizTitle="스마트폰 사용 스타일 테스트" resultName={result.name} />
+      <ResultFaqSchema quizTitle="스마트폰 하루 습관 테스트" resultName={result.name} />
       <div className="container max-w-4xl mx-auto px-4 py-8">
         {/* 헤더 */}
         <div className="text-center mb-8">

@@ -17,7 +17,7 @@ const fullDescription = "알림 처리, 앱 정리, 집중 방해 요인, 소통
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "phone-usage",
-  title: "스마트폰 사용 스타일 테스트",
+  title: "스마트폰 하루 습관 테스트",
   shortDescription,
   fullDescription,
   keywords: "스마트폰, 사용 스타일, 앱, 습관, 성향 테스트, MBTI, 무료 테스트",
@@ -27,13 +27,13 @@ export const metadata: Metadata = generateQuizMetadata({
 })
 
 const faqs = [
-  ...getTopicQuizFAQs("스마트폰 사용 스타일 테스트"),
+  ...getTopicQuizFAQs("스마트폰 하루 습관 테스트"),
 ]
 
 export default function PhoneUsageIntro() {
   const schemas = generateQuizSchemas({
     quizId: "phone-usage",
-    title: "스마트폰 사용 스타일 테스트",
+    title: "스마트폰 하루 습관 테스트",
     shortDescription,
     fullDescription,
     keywords: "스마트폰, 사용 스타일, 앱, 습관, 성향 테스트, MBTI, 무료 테스트",
@@ -108,11 +108,11 @@ export default function PhoneUsageIntro() {
           <div className="mt-12 text-left">
             <AutoGscLandingBoost testId="phone-usage" />
 
-            <AnswerEngineSection quizTitle="스마트폰 사용 스타일 테스트" />
+            <AnswerEngineSection quizTitle="스마트폰 하루 습관 테스트" />
           </div>
 
           <div className="mt-12 text-left">
-            <LandingConversionSection quizTitle="스마트폰 사용 스타일 테스트" />
+            <LandingConversionSection quizTitle="스마트폰 하루 습관 테스트" />
           </div>
 
           <div className="mt-12 text-left">
@@ -153,11 +153,11 @@ export default function PhoneUsageIntro() {
         </div>
       
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="스마트폰 사용 스타일 테스트" />
+          <AnswerEngineSection quizTitle="스마트폰 하루 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="스마트폰 사용 스타일 테스트" />
+          <LandingConversionSection quizTitle="스마트폰 하루 습관 테스트" />
         </div>
 
         <div className="mt-12">
@@ -166,7 +166,7 @@ export default function PhoneUsageIntro() {
 
         {/* FAQ Section for AI Bot Optimization */}
         <section className="mt-12 mb-8">
-          <FAQSection faqs={faqs} title="스마트폰 사용 스타일 테스트 자주 묻는 질문" />
+          <FAQSection faqs={faqs} title="스마트폰 하루 습관 테스트 자주 묻는 질문" />
         </section>
 </div>
     </div>

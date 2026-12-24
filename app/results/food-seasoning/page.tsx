@@ -253,7 +253,7 @@ function ResultContent() {
   }, [resultId])
 
   const shareTitle = `나의 양념 사용 스타일은 "${character.label}" ${character.emoji}`
-  const shareDescription = `${character.summary}\n\n나도 양념 사용 스타일 테스트 하러 가기 🧂`
+  const shareDescription = `${character.summary}\n\n나도 양념 선택 습관 테스트 하러 가기 🧂`
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-yellow-50 via-orange-50 to-purple-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900">

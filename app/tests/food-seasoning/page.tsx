@@ -20,7 +20,7 @@ const fullDescription = "양념 선택 스타일 테스트는 요리에 넣을 �
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "food-seasoning",
-  title: "양념 사용 스타일 테스트",
+  title: "양념 선택 습관 테스트",
   shortDescription,
   fullDescription,
   keywords: "양념 테스트, 조미료, 양념 사용, 취향, 성향 테스트, 심리테스트, 무료 테스트",
@@ -30,13 +30,13 @@ export const metadata: Metadata = generateQuizMetadata({
 })
 
 const faqs = [
-  ...getTopicQuizFAQs("양념 사용 스타일 테스트"),
+  ...getTopicQuizFAQs("양념 선택 습관 테스트"),
 ]
 
 export default function FoodSeasoningIntro() {
   const schemas = generateQuizSchemas({
     quizId: "food-seasoning",
-    title: "양념 사용 스타일 테스트",
+    title: "양념 선택 습관 테스트",
     shortDescription,
     fullDescription,
     keywords: "양념 테스트, 조미료, 양념 사용, 취향, 성향 테스트, 심리테스트, 무료 테스트",
@@ -169,11 +169,11 @@ export default function FoodSeasoningIntro() {
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-seasoning" />
 
-          <AnswerEngineSection quizTitle="양념 사용 스타일 테스트" />
+          <AnswerEngineSection quizTitle="양념 선택 습관 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="양념 사용 스타일 테스트" />
+          <LandingConversionSection quizTitle="양념 선택 습관 테스트" />
         </div>
 
         <div className="mt-12">
@@ -182,7 +182,7 @@ export default function FoodSeasoningIntro() {
 
         {/* FAQ Section for AI Bot Optimization */}
         <section className="mt-12 mb-8">
-          <FAQSection faqs={faqs} title="양념 사용 스타일 테스트 자주 묻는 질문" />
+          <FAQSection faqs={faqs} title="양념 선택 습관 테스트 자주 묻는 질문" />
         </section>
 </main>
     </div>

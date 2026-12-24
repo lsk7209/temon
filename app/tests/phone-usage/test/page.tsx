@@ -1,6 +1,6 @@
 /**
  * Component: PhoneUsageTest
- * 스마트폰 사용 스타일 테스트 페이지
+ * 스마트폰 하루 습관 테스트 페이지
  * @example <PhoneUsageTest />
  */
 
