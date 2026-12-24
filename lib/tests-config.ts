@@ -3014,12 +3014,27 @@ export const CATEGORIES = [
 
 // Get tests for homepage (first 9, 공개된 테스트 중에서 중복 제거)
 // publishAt 미도달 테스트는 숨김 — 드립 공개 대기
-export const getHomePageTests = () => {
+const getPublishedTests = () => {
   const now = new Date();
-  const published = getAllTests().filter(
+  return getAllTests().filter(
     (t) => !t.publishAt || new Date(t.publishAt) <= now,
   );
-  return published.slice(0, 9);
+};
+
+// 홈 "새로운 퀴즈" 섹션. ALL_TESTS 순서(최근 추가 순)를 그대로 따른다.
+export const getHomeNewTests = () => {
+  const now = new Date();
+  return ALL_TESTS.filter(
+    (t) => t.new && (!t.publishAt || new Date(t.publishAt) <= now),
+  ).slice(0, 8);
+};
+
+// 홈 "추천 성격 테스트" 섹션. "새로운 퀴즈"에 이미 나온 테스트는 빼서 같은 카드가 두 번 보이지 않게 한다.
+export const getHomePageTests = () => {
+  const newIds = new Set(getHomeNewTests().map((t) => t.id));
+  return getPublishedTests()
+    .filter((t) => !newIds.has(t.id))
+    .slice(0, 9);
 };
 
 // Get all tests (중복 제거 및 정렬)
