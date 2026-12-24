@@ -13,23 +13,23 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Sparkles } from "lucide-react"
 
 // Naver-optimized description (under 80 chars)
-const shortDescription = "음식 장식 스타일 테스트로 플레이팅·꾸미기 취향과 성격 유형을 확인하세요."
+const shortDescription = "플레이팅 스타일 테스트로 플레이팅·꾸미기 취향과 성격 유형을 확인하세요."
 // Full description for Google/AI
-const fullDescription = "음식 장식 스타일 테스트로 플레이팅, 데코, 색감, 마무리 장식 취향을 통해 나의 성격 유형을 확인하세요. 12문항으로 16가지 음식 장식 스타일을 무료로 제공합니다."
+const fullDescription = "플레이팅 스타일 테스트로 플레이팅, 데코, 색감, 마무리 장식 취향을 통해 나의 성격 유형을 확인하세요. 12문항으로 16가지 음식 장식 스타일을 무료로 제공합니다."
 
 export const metadata: Metadata = generateQuizMetadata({
   quizId: "cooking-garnishing",
-  title: "음식 장식 스타일 테스트",
+  title: "플레이팅 스타일 테스트",
   shortDescription,
   fullDescription,
-  keywords: "음식 장식 스타일 테스트, 플레이팅 테스트, 음식 꾸미기 테스트, 데코 취향 테스트, 요리 장식, 성격 테스트, 무료 테스트",
+  keywords: "플레이팅 스타일 테스트, 플레이팅 테스트, 음식 꾸미기 테스트, 데코 취향 테스트, 요리 장식, 성격 테스트, 무료 테스트",
   canonical: "/tests/cooking-garnishing",
   questionCount: 12,
   duration: "PT3M",
 })
 
 const faqs = [
-  ...getTopicQuizFAQs("음식 장식 스타일 테스트"),
+  ...getTopicQuizFAQs("플레이팅 스타일 테스트"),
 ]
 
 const gscGuides = [
@@ -53,10 +53,10 @@ const gscGuides = [
 export default function CookingGarnishingPage() {
   const schemas = generateQuizSchemas({
     quizId: "cooking-garnishing",
-    title: "음식 장식 스타일 테스트",
+    title: "플레이팅 스타일 테스트",
     shortDescription,
     fullDescription,
-    keywords: "음식 장식 스타일 테스트, 플레이팅 테스트, 음식 꾸미기 테스트, 데코 취향 테스트, 요리 장식, 성격 테스트, 무료 테스트",
+    keywords: "플레이팅 스타일 테스트, 플레이팅 테스트, 음식 꾸미기 테스트, 데코 취향 테스트, 요리 장식, 성격 테스트, 무료 테스트",
     canonical: "/tests/cooking-garnishing",
     questionCount: 12,
     duration: "PT3M",
@@ -82,7 +82,7 @@ export default function CookingGarnishingPage() {
 
             <div className="space-y-4">
               <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-pink-600 to-rose-600 bg-clip-text text-transparent">
-                ✨ 음식 장식 스타일 테스트
+                ✨ 플레이팅 스타일 테스트
               </h1>
               <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
                 음식 장식 스타일로 알아보는 나의 성격 유형
@@ -122,8 +122,8 @@ export default function CookingGarnishingPage() {
       
         <div className="mt-12">
           <GscLandingBoost
-            title="음식 장식 스타일 테스트로 보는 플레이팅 취향"
-            summary="음식 장식 스타일 테스트는 플레이팅 테스트, 음식 꾸미기 테스트, 데코 취향 테스트를 찾는 검색 의도에 맞춘 무료 성향 테스트입니다. 색감, 마무리 장식, 사진 공유, 맛과 보기 좋은 완성도의 균형을 바탕으로 16가지 장식 스타일을 보여줍니다."
+            title="플레이팅 스타일 테스트로 보는 플레이팅 취향"
+            summary="플레이팅 스타일 테스트는 플레이팅 테스트, 음식 꾸미기 테스트, 데코 취향 테스트를 찾는 검색 의도에 맞춘 무료 성향 테스트입니다. 색감, 마무리 장식, 사진 공유, 맛과 보기 좋은 완성도의 균형을 바탕으로 16가지 장식 스타일을 보여줍니다."
             guides={gscGuides}
             relatedLinks={[
               { href: "/tests/cooking-presentation", label: "요리 플레이팅 테스트" },
@@ -135,11 +135,11 @@ export default function CookingGarnishingPage() {
         </div>
 
         <div className="mt-12">
-          <AnswerEngineSection quizTitle="음식 장식 스타일 테스트" />
+          <AnswerEngineSection quizTitle="플레이팅 스타일 테스트" />
         </div>
 
         <div className="mt-12">
-          <LandingConversionSection quizTitle="음식 장식 스타일 테스트" />
+          <LandingConversionSection quizTitle="플레이팅 스타일 테스트" />
         </div>
 
         <div className="mt-12">
@@ -148,7 +148,7 @@ export default function CookingGarnishingPage() {
 
         {/* FAQ Section for AI Bot Optimization */}
         <section className="mt-12 mb-8">
-          <FAQSection faqs={faqs} title="음식 장식 스타일 테스트 자주 묻는 질문" />
+          <FAQSection faqs={faqs} title="플레이팅 스타일 테스트 자주 묻는 질문" />
         </section>
 </main>
     </div>

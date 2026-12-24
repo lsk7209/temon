@@ -7,7 +7,7 @@ const expected = {
   "kdrama-mbti": "K-드라마 클리셰 테스트",
   "kpop-idol": "아이돌 포지션 테스트",
   "pet-mbti": "반려동물 MBTI 테스트",
-  "phone-usage": "스마트폰 사용 스타일 테스트",
+  "phone-usage": "스마트폰 하루 습관 테스트",
   "ramen-mbti": "라면 테스트",
   "snowwhite-mbti": "백설공주 에겐테토 테스트",
   "study-mbti": "공부 MBTI 테스트",
