@@ -26,12 +26,12 @@ export function TestExpandedIntro({ testId, title }: Props) {
   if (!ext) return null;
   const headlineTitle = title || testId;
   const tocItems = [
-    { id: "article-intro", label: "테스트 소개" },
-    { id: "article-meaning", label: "왜 의미가 있나요" },
-    { id: "article-usecases", label: "활용 방법" },
-    { id: "article-limit", label: "해석 전 주의사항" },
+    { id: "article-intro", label: "무엇을 다루나요" },
+    { id: "article-meaning", label: "왜 의미 있는 신호인가요" },
+    { id: "article-usecases", label: "이럴 때 활용하기 좋아요" },
+    { id: "article-limit", label: "결과 해석의 한계" },
     ...(ext.extraFaqs?.length
-      ? [{ id: "article-faq", label: "추가 질문" }]
+      ? [{ id: "article-faq", label: "심화 FAQ" }]
       : []),
   ];
 
