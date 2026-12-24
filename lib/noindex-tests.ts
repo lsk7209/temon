@@ -40,7 +40,7 @@ export const NOINDEX_TEST_IDS = new Set<string>([
   "meal-leftover",
   "food-layering",
   "restaurant-ambiance",
-  "coffee-mbti",
+  // coffee-mbti: 2026-12-24 커피 문항을 설명하는 본문(약 500자)을 보강해 색인 복구.
   "grocery-shopping",
   "restaurant-service",
 
