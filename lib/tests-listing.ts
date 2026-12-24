@@ -31,8 +31,20 @@ export function normalizeQuery(value: string | string[] | undefined): string {
   return firstParam(value).trim().slice(0, 100);
 }
 
+// 같은 주제가 다른 이름으로 들어온 카테고리를 목록 탭에서 하나로 보여 준다.
+// (DB 퀴즈의 "디지털2", 정적 퀴즈의 "요리 및 조리")
+const CATEGORY_ALIASES: Record<string, string> = {
+  "디지털2": "디지털",
+  "요리 및 조리": "요리",
+};
+
+export function canonicalListingCategory(category: string | null | undefined): string | null {
+  if (!category) return category ?? null;
+  return CATEGORY_ALIASES[category] ?? category;
+}
+
 export function normalizeCategory(value: string | string[] | undefined, categories: string[]): string {
-  const candidate = firstParam(value);
+  const candidate = canonicalListingCategory(firstParam(value)) || "";
   return categories.includes(candidate) ? candidate : "전체";
 }
 

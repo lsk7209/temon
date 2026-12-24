@@ -16,7 +16,7 @@ import { publicDbTestWhere } from "@/lib/db/public-tests";
 import { CATEGORIES } from "@/lib/tests-config";
 import { getVisibleTests } from "@/lib/visible-tests";
 import {
-  filterListingItems, normalizeCategory, normalizeQuery, parseListingPage,
+  canonicalListingCategory, filterListingItems, normalizeCategory, normalizeQuery, parseListingPage,
   uniqueListingItems,
 } from "@/lib/tests-listing";
 import TestsPageClient from "./tests-page-client";
@@ -389,7 +389,7 @@ const loadDynamicTests = cache(async (): Promise<DynamicTest[]> => {
       .where(publicDbTestWhere())
       .orderBy(desc(tests.publishedAt), desc(tests.createdAt))
       .all();
-    return rows;
+    return rows.map((row) => ({ ...row, category: canonicalListingCategory(row.category) }));
   } catch (error) {
     console.error("Failed to fetch dynamic tests:", error);
     throw new Error("TEST_LIST_UNAVAILABLE");
