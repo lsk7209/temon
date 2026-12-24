@@ -90,7 +90,7 @@ export default function AboutPage() {
                 <h2 className="text-2xl font-bold">테몬은 왜 만들어졌나요?</h2>
               </div>
               <p className="text-gray-700 leading-relaxed">
-                테몬(Temon)은 &quot;테스트 + 모음&quot;의 줄임말입니다. 딱딱한
+                테몬(Temon)은 &quot;테스트&quot;와 &quot;모음&quot;을 합친 이름입니다. 딱딱한
                 심리학 테스트 대신, 커피·라면·반려동물·공부 습관처럼{" "}
                 <strong>일상에서 자주 마주치는 선택지</strong>를 통해 나의
                 성격을 살펴볼 수 있도록 설계했습니다.
@@ -167,7 +167,7 @@ export default function AboutPage() {
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
                 <div className="text-center p-4 rounded-xl bg-violet-50">
-                  <div className="text-2xl font-bold text-violet-600">200+</div>
+                  <div className="text-2xl font-bold text-violet-600">1,300+</div>
                   <div className="text-sm text-gray-600">공개된 테스트</div>
                 </div>
                 <div className="text-center p-4 rounded-xl bg-pink-50">
