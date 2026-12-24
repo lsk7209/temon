@@ -425,6 +425,22 @@ export function generateGenericResultMetadata(config: {
 }
 
 /**
+ * 결과 페이지(/results/{quizId}) 공통 메타데이터.
+ * 결과 화면은 클라이언트에서 그려지므로, 공유 미리보기에 사이트 기본 제목 대신
+ * 퀴즈 이름이 보이도록 레이아웃에서 이 값을 쓴다. 검색 색인은 하지 않는다.
+ */
+export function generateResultRouteMetadata(quizId: string, quizName: string): Metadata {
+  const name = quizName.trim();
+  const description = `${name} 결과예요. 나와 가까운 유형과 설명을 보고 친구 결과와 비교해 보세요.`;
+  return generateGenericResultMetadata({
+    quizTitle: name,
+    title: "내 유형 보기",
+    description,
+    canonical: `/results/${quizId}`,
+  });
+}
+
+/**
  * Generate metadata for test pages (/test/page.tsx)
  * These are client component pages, so we need a server wrapper
  */
