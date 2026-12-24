@@ -34,14 +34,9 @@ export const dynamic = "force-dynamic";
 
 const DEFAULT_REFERENCES: BlogReference[] = [
   {
-    title: "심리학 주제와 성격 개념을 확인할 때 참고할 수 있는 기본 자료",
+    title: "성격(personality)이라는 말의 심리학적 정의",
     href: "https://dictionary.apa.org/personality",
     source: "APA Dictionary of Psychology",
-  },
-  {
-    title: "검색 노출용 글이 사람에게 도움이 되는지 점검하는 기준",
-    href: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
-    source: "Google Search Central",
   },
 ];
 
