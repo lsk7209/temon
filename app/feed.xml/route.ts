@@ -7,6 +7,7 @@ import { getIndexableTests } from "@/lib/visible-tests";
 import { getSiteUrl, toSiteUrl } from "@/lib/site-url";
 import { getAllBlogPosts } from "@/lib/blog-posts";
 import { isNoindexTest } from "@/lib/noindex-tests";
+import { canonicalListingCategory } from "@/lib/tests-listing";
 
 export const revalidate = 3600;
 
@@ -79,7 +80,7 @@ async function getPublishedDbFeedItems(now: Date): Promise<FeedItem[]> {
         title: test.title,
         url: toSiteUrl(`/tests/${test.slug}`),
         description: test.description || `${test.title} 테스트를 시작해보세요.`,
-        category: test.category || "quiz",
+        category: canonicalListingCategory(test.category) || "quiz",
         publishedAt,
         updatedAt: toValidDate(test.updatedAt || test.publishedAt || test.createdAt, publishedAt),
         contentType: "test",
