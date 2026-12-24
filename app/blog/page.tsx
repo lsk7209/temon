@@ -175,7 +175,10 @@ function buildCollectionSchema(posts: BlogPost[]) {
 }
 
 export default function BlogPage() {
-  const posts = getAllBlogPosts();
+  // 새 글이 먼저 보이도록 발행일 최신순으로 보여 준다(같은 날은 원래 순서 유지).
+  const posts = [...getAllBlogPosts()].sort(
+    (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt),
+  );
   const categories = getBlogCategories();
   const breadcrumbSchema = createBreadcrumbSchema([
     { name: "홈", url: BASE_URL },
