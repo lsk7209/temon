@@ -166,6 +166,16 @@ export default function PizzaToppingIntro() {
                 </div>
               </CardContent>
             </Card>
+            <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+              <CardContent className="p-8">
+                <h2 className="mb-4 text-2xl font-bold">피자 고르는 습관으로 보는 성향</h2>
+                <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                  <p>피자 토핑 선택 테스트는 좋아하는 토핑 이름보다 고르는 방식을 봅니다. 늘 페퍼로니로 고정하는지 그때그때 다른 토핑을 시도하는지, 클래식 조합만 고르는지 신기한 조합에 도전하는지는 익숙한 맛을 믿는 쪽과 새로운 경험을 찾는 쪽을 나눕니다.</p>
+                  <p>주문할 때 메뉴를 미리 정해 두는지 그 자리에서 정하는지, 가장자리부터 차근차근 먹는지 가운데의 맛있는 부분부터 먹는지는 계획과 즉흥의 차이를 보여 줍니다. 가격·칼로리·영양 정보를 먼저 보는지 맛과 인기 메뉴를 먼저 보는지는 판단 기준을 드러냅니다.</p>
+                  <p>피자를 한 조각씩 나눠 먹자고 먼저 제안하는지 각자 접시에 조용히 담는지, 먹고 나서 후기를 바로 남기는지는 사람들 사이에서 에너지를 쓰는 방식과 이어집니다. 결과는 이 12가지 선택을 합쳐 16가지 토핑 유형 가운데 하나로 보여 주며, 진단이 아니라 친구와 피자를 고를 때 나눌 이야깃거리입니다.</p>
+                </div>
+              </CardContent>
+            </Card>
           </section>
 
           <div className="mt-12">

@@ -170,6 +170,16 @@ export default function CleanStyleIntro() {
                 </div>
               </CardContent>
             </Card>
+            <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+              <CardContent className="p-8">
+                <h2 className="mb-4 text-2xl font-bold">청소하는 방식으로 보는 성향</h2>
+                <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                  <p>청소 스타일 테스트는 방이 얼마나 깨끗한지보다 청소를 시작하고 끝내는 방식을 봅니다. 계획부터 세우는지 일단 손부터 움직이는지, 대청소를 주기적으로 하는지 스트레스가 쌓일 때만 하는지는 계획형과 즉흥형의 차이를 보여 줍니다.</p>
+                  <p>버릴까 말까 고민될 때 과감히 버리는지 추억 때문에 보관하는지, 정리 기준이 필요와 불필요인지 예쁨과 감성인지, 청소 도구를 기능과 가격으로 고르는지 색감과 디자인으로 고르는지는 판단 기준을 드러냅니다.</p>
+                  <p>청소할 때 음악이 꼭 있어야 하는지 조용히 집중하는지, 청소 중에 연락이 오면 통화하며 계속하는지 끝나고 보자고 하는지는 에너지를 얻는 방향과 이어집니다. 방 구조가 바뀌었을 때 새로 배치해 보는지 원래대로가 편한지도 함께 봅니다. 결과는 16가지 청소 스타일 가운데 하나로 보여 주며, 생활 습관을 돌아보는 가벼운 참고용입니다.</p>
+                </div>
+              </CardContent>
+            </Card>
           </section>
 
           <div className="mt-12">
