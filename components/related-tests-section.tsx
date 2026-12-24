@@ -3,18 +3,21 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { getRelatedTests } from "@/lib/related-tests";
+import { getRelatedTests, type RelatedContext } from "@/lib/related-tests";
 
 interface RelatedTestsSectionProps {
   testId: string;
   title?: string;
+  /** 정적 목록에 없는 퀴즈(DB 퀴즈)의 제목·카테고리. 비슷한 주제를 고를 때 쓴다. */
+  context?: RelatedContext;
 }
 
 export function RelatedTestsSection({
   testId,
   title = "함께 즐기기 좋은 테스트",
+  context,
 }: RelatedTestsSectionProps) {
-  const relatedTests = getRelatedTests(testId);
+  const relatedTests = getRelatedTests(testId, 3, context);
 
   if (relatedTests.length === 0) return null;
 
