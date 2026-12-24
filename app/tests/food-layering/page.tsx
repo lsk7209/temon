@@ -64,7 +64,7 @@ export default function FoodLayeringPage() {
 
             <div className="space-y-4">
               <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 bg-clip-text text-transparent">
-                📚 음식 층별 먹기 스타일 테스트
+                🥪 음식 층별 먹기 스타일 테스트
               </h1>
               <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
                 음식을 층별로 먹는 방식으로 알아보는 나의 성격 유형

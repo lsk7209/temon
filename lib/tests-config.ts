@@ -1302,7 +1302,7 @@ export const ALL_TESTS: Test[] = [
   },
   {
     id: "food-chewy",
-    title: "💗 쫄깃함 선호도 테스트",
+    title: "🍡 쫄깃함 선호도 테스트",
     description: "쫄깃함 선호도 테스트는 쫄깃한 떡볶이와 부드러운 라면 중 무엇을 고르는지, 떡이 너무 쫄깃해 턱이 아플 때 어떻게 하는지를 봅니다. 12문항으로 쫄깃한 식감을 좋아하는 정도에서 드러나는 16가지 유형을 확인합니다.",
     icon: Heart,
     href: "/tests/food-chewy",
@@ -1430,7 +1430,7 @@ export const ALL_TESTS: Test[] = [
   },
   {
     id: "food-layering",
-    title: "📚 음식 층별 먹기 스타일 테스트",
+    title: "🥪 음식 층별 먹기 스타일 테스트",
     description: "음식 층별 먹기 스타일 테스트는 샌드위치나 버거, 케이크를 층별로 나눠 먹는지 한입에 먹는지, 맛이 예상과 다를 때 어떻게 하는지를 봅니다. 12문항으로 층이 있는 음식을 먹는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Layers,
     href: "/tests/food-layering",
@@ -1444,7 +1444,7 @@ export const ALL_TESTS: Test[] = [
   },
   {
     id: "food-dipping",
-    title: "💧 찍어 먹기 스타일 테스트",
+    title: "🥢 찍어 먹기 스타일 테스트",
     description: "찍어 먹기 스타일 테스트는 치킨을 소스에 찍어 먹는지, 회에 초장을 얼마나 찍는지, 소스 맛이 예상과 다를 때의 반응을 봅니다. 12문항으로 소스와 양념을 곁들여 먹는 방식에서 드러나는 16가지 유형을 확인합니다.",
     icon: Droplets,
     href: "/tests/food-dipping",
