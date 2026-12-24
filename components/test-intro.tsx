@@ -32,6 +32,8 @@ interface TestIntroProps {
   resultCount?: number;
   participants?: number;
   theme?: "blue" | "red" | "purple" | "green" | "pink";
+  /** DB 퀴즈의 카테고리. 추천 테스트를 고를 때 쓴다. */
+  category?: string | null;
 }
 
 const themeMap = {
@@ -80,6 +82,7 @@ export function TestIntro({
   resultCount = 16,
   participants = 1234,
   theme = "blue",
+  category,
 }: TestIntroProps) {
   const currentTheme = themeMap[theme] || themeMap.blue;
   const faqs = getTopicQuizFAQs(title);
@@ -215,7 +218,7 @@ export function TestIntro({
             <section id="test-faq" className="scroll-mt-24">
               <FAQSection faqs={faqs} className="max-w-none" />
             </section>
-            <RelatedTestsSection testId={id} title="추천 테스트" />
+            <RelatedTestsSection testId={id} title="추천 테스트" context={{ title, category }} />
           </main>
         </div>
       </article>

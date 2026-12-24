@@ -140,6 +140,7 @@ export default async function DynamicTestPage({ params }: Props) {
         avgMinutes={test.avgMinutes}
         resultCount={test.resultTypeCount}
         theme="purple"
+        category={test.category}
       />
       <div className="mx-auto max-w-5xl px-4">
         <TestExpandedIntro testId={test.slug} title={test.title} />
