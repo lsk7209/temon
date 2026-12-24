@@ -166,6 +166,16 @@ export default function JachuiIntro() {
                 </div>
               </CardContent>
             </Card>
+            <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+              <CardContent className="p-8">
+                <h2 className="mb-4 text-2xl font-bold">자취 밥상 습관으로 보는 성향</h2>
+                <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                  <p>자취생 밥상 테스트는 요리 실력보다 혼자 사는 집에서 끼니를 챙기는 방식을 봅니다. 냉장고 재료가 정리되어 있는지, 식사 시간을 일정하게 맞추는지 배고플 때 먹는지, 설거지를 바로 하는지 내일로 미루는지는 계획과 즉흥의 차이를 보여 줍니다.</p>
+                  <p>밥 먹기 전에 반찬 구성과 영양을 고민하는지 메뉴의 맛과 그날 기분을 따르는지, 배달앱에서 평점과 후기부터 보는지 사진 맛집부터 보는지는 판단 기준을 드러냅니다. 레시피를 정확히 계량하는지 감으로 맞추는지, 장을 볼 때 필요한 것만 사는지 할인과 신상 위주로 사는지도 함께 봅니다.</p>
+                  <p>친구가 온다고 하면 한상 차림을 준비하는지 배달을 제안하는지, 밥 먹을 때 영상을 틀어 두는지 친구에게 사진을 보내는지는 사람들 사이에서 에너지를 쓰는 방식과 이어집니다. 결과는 16가지 자취 밥상 유형 가운데 하나로 보여 주며, 내 생활 리듬을 가볍게 돌아보는 참고용입니다.</p>
+                </div>
+              </CardContent>
+            </Card>
           </section>
 
           <div className="mt-12">

@@ -16,13 +16,13 @@ export const NOINDEX_TEST_IDS = new Set<string>([
   "meal-order",
   "meal-balance",
   "meal-duration",
-  "clean-style",
-  "pizza-topping",
+  // clean-style: 2026-12-24 문항을 설명하는 본문을 보강해 색인 복구.
+  // pizza-topping: 2026-12-24 문항을 설명하는 본문을 보강해 색인 복구.
   "weekend-rest",
   "meal-planning",
   "meal-sharing",
   "morning-alarm",
-  "jachui",
+  // jachui: 2026-12-24 문항을 설명하는 본문을 보강해 색인 복구.
   "morning-energy",
   "chair-sitting",
   "meal-preparation",
