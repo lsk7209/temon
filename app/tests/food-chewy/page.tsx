@@ -64,7 +64,7 @@ export default function FoodChewyPage() {
 
             <div className="space-y-4">
               <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-pink-600 to-red-600 bg-clip-text text-transparent">
-                💗 쫄깃함 선호도 테스트
+                🍡 쫄깃함 선호도 테스트
               </h1>
               <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
                 쫄깃함을 좋아하는 정도와 방식으로 알아보는 나의 성격 유형
