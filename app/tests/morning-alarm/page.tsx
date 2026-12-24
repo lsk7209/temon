@@ -170,6 +170,16 @@ export default function MorningAlarmIntro() {
                 </div>
               </CardContent>
             </Card>
+            <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+              <CardContent className="p-8">
+                <h2 className="mb-4 text-2xl font-bold">알람을 대하는 방식으로 보는 기상 습관</h2>
+                <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                  <p>아침 알람 테스트는 몇 시에 일어나는지보다 알람이 울린 뒤의 행동을 봅니다. 바로 일어나 끄는지 스누즈를 누르는지, 알람을 여러 개 맞췄을 때 첫 알람에 일어나는지 마지막 알람까지 기다리는지, 주말에도 평일과 같은 시간으로 맞추는지는 계획형과 유연형의 차이를 보여 줍니다.</p>
+                  <p>알람 소리가 너무 시끄러울 때 바로 조용한 소리로 바꾸는지 조금 더 들으며 기분을 바꾸는지, 졸려도 억지로 일어나는지 조금 더 자는지는 판단 기준을 드러냅니다. 같은 알람 소리를 계속 쓰는지 자주 바꾸는지, 알람 시간을 정확히 맞추는지 여유 있게 맞추는지도 함께 봅니다.</p>
+                  <p>휴대폰이 멀리 있을 때 바로 가서 끄는지 조금 더 누워 있다가 가는지, 알람을 끄고 바로 준비하는지는 하루를 시작하는 에너지와 이어집니다. 결과는 12가지 선택을 합쳐 16가지 기상 유형 가운데 하나로 보여 주며, 수면 상태를 진단하지 않는 가벼운 습관 참고용입니다.</p>
+                </div>
+              </CardContent>
+            </Card>
           </section>
 
           <div className="mt-12">
