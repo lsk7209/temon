@@ -143,8 +143,8 @@ function renderTable(section: BlogSection) {
         <tbody className="divide-y divide-slate-200 bg-white">
           {section.table.rows.map((row) => (
             <tr key={row.join("-")}>
-              {row.map((cell) => (
-                <td key={cell} className="px-4 py-3 leading-7 text-slate-700">
+              {row.map((cell, cellIndex) => (
+                <td key={`${cellIndex}-${cell}`} className="px-4 py-3 leading-7 text-slate-700">
                   {cell}
                 </td>
               ))}
