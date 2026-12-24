@@ -13,6 +13,7 @@ import {
 import { getDb, isDbAvailable } from "@/lib/db/client"
 import { tests } from "@/lib/db/schema"
 import { isNoindexTest } from "@/lib/noindex-tests"
+import { canonicalListingCategory } from "@/lib/tests-listing"
 import { publicDbTestWhere } from "@/lib/db/public-tests";
 import { and, eq, or } from "drizzle-orm"
 
@@ -38,7 +39,8 @@ async function getTest(slugOrId: string) {
       )
       .limit(1)
       .get()
-    return test
+    // "디지털2"처럼 같은 분류의 다른 이름은 테스트 목록과 같은 이름으로 보여 준다.
+    return test ? { ...test, category: canonicalListingCategory(test.category) } : test
   } catch (error) {
     console.error("Failed to fetch test", error)
     return null

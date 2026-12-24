@@ -5,6 +5,7 @@ import { publicDbTestWhere } from "@/lib/db/public-tests";
 import { getIndexableTests } from "@/lib/visible-tests";
 import { getSiteUrl } from "@/lib/site-url";
 import { isNoindexTest } from "@/lib/noindex-tests";
+import { canonicalListingCategory } from "@/lib/tests-listing";
 
 export interface AiIndexTest {
   id: string;
@@ -19,7 +20,7 @@ function getStaticTests(): AiIndexTest[] {
     id: test.id,
     title: test.title,
     description: test.description,
-    category: test.category,
+    category: canonicalListingCategory(test.category) ?? test.category,
     url: test.href,
   }));
 }
@@ -64,7 +65,8 @@ function normalizeCategory(category: string | null): string {
     return "성격 테스트";
   }
 
-  return category;
+  // "디지털2"·"요리 및 조리"처럼 같은 분류의 다른 이름은 테스트 목록과 같은 이름으로 묶는다.
+  return canonicalListingCategory(category) ?? category;
 }
 
 export async function getAiIndexTests(): Promise<AiIndexTest[]> {

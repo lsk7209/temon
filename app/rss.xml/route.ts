@@ -7,6 +7,7 @@ import { getIndexableTests } from '@/lib/visible-tests'
 import { getSiteUrl, toSiteUrl } from '@/lib/site-url'
 import { getAllBlogPosts } from '@/lib/blog-posts'
 import { isNoindexTest } from '@/lib/noindex-tests'
+import { canonicalListingCategory } from '@/lib/tests-listing'
 
 export const revalidate = 3600
 export const dynamic = 'force-dynamic'
@@ -85,7 +86,7 @@ async function getPublishedDbRssItems(now: Date): Promise<RssItem[]> {
       title: test.title,
       url: toSiteUrl(`/tests/${test.slug}`),
       description: test.description || `${test.title} 테스트를 시작해보세요.`,
-      category: test.category || 'quiz',
+      category: canonicalListingCategory(test.category) || 'quiz',
       tags: [],
       publishedAt: toValidDate(test.publishedAt || test.createdAt, now),
       }))
