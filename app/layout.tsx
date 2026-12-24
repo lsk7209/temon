@@ -145,10 +145,8 @@ export default function RootLayout({
         <meta name="naver-site-verification" content={NAVER_SITE_VERIFICATION} />
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="format-detection" content="telephone=no" />
-        <meta name="naver" content="index,follow" />
-        <meta name="naverbot" content="index,follow" />
-        <meta name="daum" content="index,follow" />
-        <meta name="daumbot" content="index,follow" />
+        {/* 검색엔진별 index 메타는 두지 않는다. 페이지마다 metadata.robots가 정하는
+            noindex(결과·문항 진행·중복 퀴즈)를 모든 검색엔진이 같게 따르도록. */}
         <meta httpEquiv="content-language" content="ko-KR" />
         <meta name="geo.region" content="KR" />
         <meta name="geo.placename" content="대한민국" />
