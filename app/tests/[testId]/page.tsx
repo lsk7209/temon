@@ -56,7 +56,7 @@ export async function generateMetadata(
 
   if (!test) {
     return {
-      title: "Test not found",
+      title: "테스트를 찾을 수 없어요 | 테몬",
       robots: {
         index: false,
         follow: true,
