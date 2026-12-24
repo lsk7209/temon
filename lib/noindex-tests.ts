@@ -21,13 +21,13 @@ export const NOINDEX_TEST_IDS = new Set<string>([
   "weekend-rest",
   "meal-planning",
   "meal-sharing",
-  "morning-alarm",
+  // morning-alarm: 2026-12-24 문항을 설명하는 본문을 보강해 색인 복구.
   // jachui: 2026-12-24 문항을 설명하는 본문을 보강해 색인 복구.
   "morning-energy",
   "chair-sitting",
   "meal-preparation",
   "salad-dressing",
-  "evening-social",
+  // evening-social: 2026-12-24 문항을 설명하는 본문을 보강해 색인 복구.
   "meal-serving",
   "meal-social",
   "morning-coffee",

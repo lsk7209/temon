@@ -170,6 +170,16 @@ export default function EveningSocialIntro() {
                 </div>
               </CardContent>
             </Card>
+            <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+              <CardContent className="p-8">
+                <h2 className="mb-4 text-2xl font-bold">저녁 약속을 대하는 방식으로 보는 사회성</h2>
+                <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                  <p>저녁 약속 테스트는 약속이 많고 적은지보다 약속을 잡고 보내는 방식을 봅니다. 약속이 생기면 바로 계획을 세우는지 그때그때 대처하는지, 취소해야 할 때 미리 알리는지, 정해진 시간에 정확히 가는지 유연하게 가는지는 계획형과 즉흥형의 차이를 보여 줍니다.</p>
+                  <p>초대받았을 때 바로 수락하는지 신중하게 고려하는지, 많은 사람과 만나는지 소수와 만나는지, 약속이 끝난 뒤 에너지를 얻는지 쓰는지는 사람들 사이에서 에너지가 움직이는 방향을 보여 줍니다.</p>
+                  <p>장소를 정할 때 늘 가던 곳을 제안하는지 다양한 곳을 제안하는지, 대화할 때 주제를 정해 두는지 자유롭게 흘러가게 두는지, 약속을 고르는 기준이 목표와 계획인지 기분과 관계인지도 함께 봅니다. 결과는 16가지 저녁 약속 유형 가운데 하나로 보여 주며, 내 사회성 리듬을 돌아보는 가벼운 참고용입니다.</p>
+                </div>
+              </CardContent>
+            </Card>
           </section>
 
           <div className="mt-12">
