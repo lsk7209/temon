@@ -129,20 +129,18 @@ export default function DashboardClient({ initialData }: { initialData: Dashboar
       if (startDate) params.set('startDate', startDate.getTime().toString())
       if (endDate) params.set('endDate', endDate.getTime().toString())
 
-      const token = localStorage.getItem('admin_token')
-      if (!token) {
-        router.push('/admin')
-        return
-      }
-      // Vercel/Next.js API route on the same domain.
+      // 관리자 로그인은 httpOnly 쿠키(admin_session)로 유지된다. 같은 도메인 요청에 쿠키가 실린다.
       // 참고: /api/reports는 광고 차단기에 의해 차단될 수 있어 변경함
       const apiUrl = process.env.NEXT_PUBLIC_API_URL || '/api/dashboard-stats'
       const res = await fetch(`${apiUrl}?${params.toString()}`, {
-        headers: {
-          Authorization: `Bearer ${token}`,
-          'Content-Type': 'application/json',
-        },
+        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json' },
       })
+
+      if (res.status === 401) {
+        router.push('/admin')
+        return
+      }
 
       if (res.ok) {
         const json = await res.json() as DashboardData & { dbConnected?: boolean; message?: string }
@@ -192,21 +190,18 @@ export default function DashboardClient({ initialData }: { initialData: Dashboar
       params.set('startDate', start.getTime().toString())
       params.set('endDate', end.getTime().toString())
 
-      const token = localStorage.getItem('admin_token')
-      if (!token) {
-        router.push('/admin')
-        setLoading(false)
-        return
-      }
-
       try {
         const apiUrl = process.env.NEXT_PUBLIC_API_URL || '/api/dashboard-stats'
         const res = await fetch(`${apiUrl}?${params.toString()}`, {
-          headers: {
-            Authorization: `Bearer ${token}`,
-            'Content-Type': 'application/json',
-          },
+          credentials: 'same-origin',
+          headers: { 'Content-Type': 'application/json' },
         })
+
+        if (res.status === 401) {
+          router.push('/admin')
+          setLoading(false)
+          return
+        }
 
         if (res.ok) {
           const json = await res.json() as DashboardData & { dbConnected?: boolean; message?: string }
