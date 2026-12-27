@@ -1,3 +1,4 @@
+import { WINTER_NOTES } from "./blog-posts-winter-notes";
 import { APPROVED_AUGUST_2026_POSTS } from "./blog-posts-approved-august-2026";
 
 export type BlogPostCategory =
@@ -59,6 +60,7 @@ export type BlogPost = {
 };
 
 const BLOG_POSTS: BlogPost[] = [
+  ...WINTER_NOTES,
   ...APPROVED_AUGUST_2026_POSTS,
   {
     slug: "daily-habit-mbti-guide-korean",
