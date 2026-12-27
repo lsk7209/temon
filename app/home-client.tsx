@@ -210,7 +210,7 @@ export default function HomeClient() {
                 const TestIcon = test.icon;
 
                 return (
-                  <Link key={test.href} href={test.href}>
+                  <Link key={test.href} href={test.href} prefetch={false}>
                     <Card className="group h-full border-slate-200 bg-white transition hover:-translate-y-1 hover:border-cyan-300 hover:shadow-lg">
                       <CardHeader className="space-y-4">
                         <div className="flex items-start justify-between gap-3">
@@ -261,7 +261,7 @@ export default function HomeClient() {
             {displayTests.map((test) => {
               const TestIcon = test.icon;
               return (
-                <Link key={test.href} href={test.href}>
+                <Link key={test.href} href={test.href} prefetch={false}>
                   <Card className="group h-full cursor-pointer overflow-hidden border-slate-200 bg-white transition hover:-translate-y-1 hover:border-rose-300 hover:shadow-lg">
                     <CardHeader>
                       <div className="flex items-center justify-between mb-4">
