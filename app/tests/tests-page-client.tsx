@@ -191,6 +191,7 @@ export default function TestsPageClient({
                       variant={
                         selectedCategory === ALL_CATEGORY ? "default" : "outline"
                       }
+                      aria-pressed={selectedCategory === ALL_CATEGORY}
                       onClick={() => handleCategoryFilter(ALL_CATEGORY)}
                       className={`rounded-full px-6 transition-all ${
                         selectedCategory === ALL_CATEGORY
@@ -206,6 +207,7 @@ export default function TestsPageClient({
                         variant={
                           selectedCategory === category ? "default" : "outline"
                         }
+                        aria-pressed={selectedCategory === category}
                         onClick={() => handleCategoryFilter(category)}
                         className={`rounded-full px-5 transition-all ${
                           selectedCategory === category
