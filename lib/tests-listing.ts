@@ -40,7 +40,15 @@ const CATEGORY_ALIASES: Record<string, string> = {
 
 export function canonicalListingCategory(category: string | null | undefined): string | null {
   if (!category) return category ?? null;
-  return CATEGORY_ALIASES[category] ?? category;
+  // DB 카테고리에 앞뒤 공백, 보이지 않는 문자, 다른 유니코드 조합이 섞이면
+  // 같은 이름이 목록 탭에 두 번 나온다. 비교 전에 한 형태로 맞춘다.
+  const key = category
+    .normalize("NFC")
+    .replace(/[\u200B-\u200D\uFEFF]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (!key) return null;
+  return CATEGORY_ALIASES[key] ?? key;
 }
 
 export function normalizeCategory(value: string | string[] | undefined, categories: string[]): string {
