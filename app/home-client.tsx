@@ -43,16 +43,22 @@ const guides = [
     title: "처음 방문했다면",
     description:
       "편집자가 고른 테스트를 골라 가볍게 시작해 보세요.",
+    href: "#recommended-tests",
+    linkLabel: "추천 테스트 보기",
   },
   {
     title: "검색 목적이 있다면",
     description:
       "성격 테스트, 테스트 모음, 테스트 사이트처럼 찾는 목적에 맞춰 카테고리를 고르세요.",
+    href: "/tests",
+    linkLabel: "카테고리별로 보기",
   },
   {
     title: "대화 소재가 필요하다면",
     description:
       "최근 추가된 테스트를 골라 친구와 같은 문항을 비교해보세요.",
+    href: "#new-tests",
+    linkLabel: "새로운 퀴즈 보기",
   },
 ];
 
@@ -187,7 +193,7 @@ export default function HomeClient() {
       </section>
 
       {newTests.length > 0 && (
-        <section id="new-tests" className="px-4 py-12">
+        <section id="new-tests" className="scroll-mt-24 px-4 py-12">
           <div className="mx-auto max-w-7xl">
             <div className="mb-6 flex items-end justify-between gap-4">
               <div>
@@ -246,7 +252,7 @@ export default function HomeClient() {
         </section>
       )}
 
-      <section className="px-4 py-12">
+      <section id="recommended-tests" className="scroll-mt-24 px-4 py-12">
         <div className="mx-auto max-w-7xl">
           <div className="mb-8 text-center">
             <h2 className="text-3xl font-black text-slate-950">
@@ -330,6 +336,13 @@ export default function HomeClient() {
                 <p className="leading-7 text-slate-600">
                   {guide.description}
                 </p>
+                <Link
+                  href={guide.href === "#new-tests" && newTests.length === 0 ? "/tests" : guide.href}
+                  prefetch={false}
+                  className="mt-4 inline-block font-bold text-violet-700 underline-offset-4 hover:underline"
+                >
+                  {guide.linkLabel}
+                </Link>
               </div>
             ))}
           </div>
