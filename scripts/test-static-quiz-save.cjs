@@ -5,7 +5,6 @@ const fs = require('node:fs')
 const flows = [
   'hooks/use-quiz-logic.ts',
   'components/test-question-page.tsx',
-  'app/ntrp-test/test/page.tsx',
   'app/tests/ntrp-test/test/page.tsx',
 ]
 for (const file of flows) {
