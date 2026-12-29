@@ -74,9 +74,9 @@ export function createQuizSchema(config: {
       url: baseUrl,
       logo: {
         "@type": "ImageObject",
-        url: `${baseUrl}/placeholder-logo.png`,
-        width: 512,
-        height: 512,
+        url: `${baseUrl}/apple-touch-icon.png`,
+        width: 180,
+        height: 180,
       },
     },
     ...(config.questionCount && { numberOfQuestions: config.questionCount }),
@@ -161,9 +161,9 @@ export function createArticleSchema(config: {
       url: baseUrl,
       logo: {
         "@type": "ImageObject",
-        url: `${baseUrl}/placeholder-logo.png`,
-        width: 512,
-        height: 512,
+        url: `${baseUrl}/apple-touch-icon.png`,
+        width: 180,
+        height: 180,
       },
     },
     ...(config.image && {
