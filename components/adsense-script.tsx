@@ -12,22 +12,10 @@ const ADSENSE_CLIENT_ID =
 const ADSENSE_SCRIPT_ID = "adsense-loader";
 const ADSENSE_DELIVERY_ENABLED =
   process.env.NEXT_PUBLIC_ADSENSE_DELIVERY_ENABLED === "true";
-const LEGACY_CONTENT_PATHS = new Set([
-  "/alarm-habit",
-  "/coffee-mbti",
-  "/kdrama-mbti",
-  "/kpop-idol",
-  "/ntrp-test",
-  "/pet-mbti",
-  "/ramen-mbti",
-  "/snowwhite-mbti",
-  "/study-mbti",
-]);
 
 function isAdSenseEligiblePath(pathname: string | null) {
   if (!pathname) return false;
   if (pathname === "/" || pathname === "/tests" || pathname === "/blog") return true;
-  if (LEGACY_CONTENT_PATHS.has(pathname)) return true;
 
   if (pathname.startsWith("/blog/")) return true;
   return /^\/tests\/[^/]+\/?$/.test(pathname);
