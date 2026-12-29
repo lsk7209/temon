@@ -515,8 +515,9 @@ export default async function TestsPage({
       </section>
 
       <section
+        id="tests-quick-start-section"
         aria-labelledby="tests-quick-start"
-        className="container mx-auto max-w-7xl px-4 py-8"
+        className="container mx-auto max-w-7xl scroll-mt-24 px-4 py-8"
       >
         <div className="rounded-2xl border border-violet-100 bg-white p-5 shadow-sm sm:p-6">
           <p className="text-sm font-bold text-violet-700">
@@ -683,6 +684,13 @@ export default async function TestsPage({
                 음식, 역할, 생활 습관, 관계, 연애처럼 관심사가 뚜렷하다면
                 카테고리 필터로 비슷한 테스트를 이어서 볼 수 있습니다.
               </p>
+              <Link
+                href="#tests-list"
+                prefetch={false}
+                className="mt-3 inline-block text-sm font-bold text-violet-700 underline-offset-4 hover:underline"
+              >
+                카테고리별로 보기
+              </Link>
             </div>
             <div className="rounded-lg border border-gray-100 bg-white p-5 shadow-sm">
               <h3 className="mb-2 font-semibold text-gray-900">
@@ -692,6 +700,13 @@ export default async function TestsPage({
                 처음 방문했다면 결과 유형이 쉽고 공유하기 좋은 테스트부터
                 시작하세요. 친구와 비교하기에도 좋습니다.
               </p>
+              <Link
+                href="#tests-quick-start-section"
+                prefetch={false}
+                className="mt-3 inline-block text-sm font-bold text-violet-700 underline-offset-4 hover:underline"
+              >
+                바로 해보기 좋은 테스트 보기
+              </Link>
             </div>
             <div className="rounded-lg border border-gray-100 bg-white p-5 shadow-sm">
               <h3 className="mb-2 font-semibold text-gray-900">
@@ -701,6 +716,13 @@ export default async function TestsPage({
                 새로 추가된 테스트는 최근 관심사와 맞춰져 있습니다. 짧게 풀고
                 결과 공유까지 자연스럽게 이어집니다.
               </p>
+              <Link
+                href="#tests-list"
+                prefetch={false}
+                className="mt-3 inline-block text-sm font-bold text-violet-700 underline-offset-4 hover:underline"
+              >
+                최신 테스트 보기
+              </Link>
             </div>
           </div>
         </div>
