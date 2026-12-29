@@ -4,7 +4,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-parent-chore-share",
     "title": "집안일을 반씩 나눴는데도 한 사람만 계속 묻게 되는 질문",
-    "description": "작업 횟수에 드러나지 않는 확인과 준비도 이름을 붙여 나눈다. 매번 진행 상황을 물어보기 번거롭다면?",
+    "description": "집안일을 반씩 나눠도 한 사람만 챙기게 되는 준비와 확인을 찾아 이름 붙이고 나누는 방법을 정리했어요.",
     "category": "관계",
     "publishedAt": "2027-01-26",
     "updatedAt": "2027-01-26",
@@ -73,7 +73,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-read-recommend-book",
     "title": "책을 추천했는데 첫 장에서 멈췄다는 답이 왔을 때",
-    "description": "추천한 사람의 감동과 읽을 사람의 시간을 함께 생각한다. 이미 빌려준 책은 어떻게 할까?",
+    "description": "추천한 책을 친구가 첫 장에서 덮었을 때, 읽을 시간과 방식을 먼저 묻고 고르는 방법을 정리했어요.",
     "category": "관계",
     "publishedAt": "2027-01-25",
     "updatedAt": "2027-01-25",
@@ -142,7 +142,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-read-highlight-note",
     "title": "책에 밑줄을 잔뜩 긋고도 다시 못 찾는 문장을 줄이는 메모",
-    "description": "밑줄을 다시 꺼낼 이유를 한 줄 옆에 둔다. 전자책에서 쪽수가 달라진다면?",
+    "description": "밑줄을 많이 그어도 다시 못 찾는 문장을 줄이도록 쪽수와 쓰임을 함께 적는 메모 방법을 정리했어요.",
     "category": "관계",
     "publishedAt": "2027-01-24",
     "updatedAt": "2027-01-24",
@@ -211,7 +211,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-visual-replay-fav",
     "title": "이미 본 영화를 다시 틀었을 때 시선이 가는 사람",
-    "description": "재시청에서는 결말 대신 시선을 맡길 인물 한 명을 고른다. 다시 봐도 같은 장면만 기다린다면?",
+    "description": "이미 본 영화를 다시 볼 때 따라갈 인물 하나를 정해 새로운 장면을 찾는 방법을 정리했어요.",
     "category": "디지털",
     "publishedAt": "2027-01-23",
     "updatedAt": "2027-01-23",
@@ -280,7 +280,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-visual-rating-give",
     "title": "별 세 개를 준 친구와 별 다섯 개를 준 내가 같은 장면을 좋아했다",
-    "description": "별점이 같아도 무엇에 점수를 줬는지 덧붙인다. 추천을 부탁받으면 어느 점수를 말할까?",
+    "description": "같은 장면을 좋아해도 별점이 갈리는 이유와, 별점 옆에 남길 한 줄을 정리했어요.",
     "category": "디지털",
     "publishedAt": "2027-01-22",
     "updatedAt": "2027-01-22",
@@ -349,7 +349,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-visual-spoiler-handle",
     "title": "스포일러 없이 감상을 나누고 싶다면 어디까지 봤는지부터",
-    "description": "다 봤다는 뜻인지 보는 중이라는 뜻인지 짧게 맞춘다. 단체방에서는 어떤 식으로 알릴까?",
+    "description": "스포일러 없이 감상을 나누도록 어디까지 봤는지 맞추고 단체방 약속을 정하는 방법을 정리했어요.",
     "category": "관계",
     "publishedAt": "2027-01-21",
     "updatedAt": "2027-01-21",
@@ -418,7 +418,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-visual-movie-pick-couple",
     "title": "둘이 영화를 고를 때 보고 싶은 작품을 하나씩만 말하면 생기는 일",
-    "description": "영화 선정 시간을 줄일 기준은 작품보다 오늘의 저녁에 있을 수 있다. 남은 후보도 둘이라면?",
+    "description": "둘이 영화를 고를 때 작품 대신 오늘 피하고 싶은 것부터 말해 고르는 시간을 줄이는 방법이에요.",
     "category": "관계",
     "publishedAt": "2027-01-20",
     "updatedAt": "2027-01-20",
@@ -487,7 +487,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-visual-binge-watch",
     "title": "다음 화가 자동으로 시작될 때 정말 궁금했던 건 무엇일까",
-    "description": "다음 화를 누르기 전 궁금한 질문 하나를 남긴다. 중간에 끊으면 다음 날 기억이 안 날 때는?",
+    "description": "한 편만 보려다 몰아 보게 될 때, 멈출 지점을 미리 정하고 다음 편을 고르는 방법을 정리했어요.",
     "category": "디지털",
     "publishedAt": "2027-01-19",
     "updatedAt": "2027-01-19",
@@ -556,7 +556,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-music-throwback-play",
     "title": "사진보다 노래 한 곡으로 여행지가 떠오르는 날",
-    "description": "장소 이름 옆에 그때 하던 사소한 행동을 붙인다. 같이 간 친구에게는 무엇을 물어볼까?",
+    "description": "노래 한 곡으로 여행지가 떠오를 때, 곡과 장면을 함께 적어 여행 기록으로 남기는 방법이에요.",
     "category": "디지털",
     "publishedAt": "2027-01-18",
     "updatedAt": "2027-01-18",
@@ -625,7 +625,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-music-cover-listen",
     "title": "같은 곡의 두 버전 중 무엇이 더 기억에 남았나요",
-    "description": "먼저 들은 순서와 실제로 마음에 남은 소리를 구별한다. 같은 대목을 좋아하면 같은 취향일까?",
+    "description": "원곡과 커버곡 중 무엇이 더 기억에 남았는지, 먼저 들은 순서와 함께 나눠 이야기하는 방법이에요.",
     "category": "디지털",
     "publishedAt": "2027-01-17",
     "updatedAt": "2027-01-17",
@@ -694,7 +694,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-music-new-album",
     "title": "신보를 처음 들을 때 한 곡 반복과 전곡 재생 사이",
-    "description": "발견한 소리와 순서에서 오는 인상을 다른 줄에 적는다. 친구에게 한 곡만 보낼 수 있다면?",
+    "description": "신보를 전곡으로 들을지 한 곡만 반복할지, 두 방식으로 듣고 감상을 비교하는 방법을 정리했어요.",
     "category": "디지털",
     "publishedAt": "2027-01-16",
     "updatedAt": "2027-01-16",
@@ -763,7 +763,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-music-work-music",
     "title": "업무용 재생 목록이 글을 쓸 때만 거슬린다면",
-    "description": "어떤 곡이 좋은가와 어떤 일에 틀고 싶은가는 따로 답한다. 집중도를 점수로 매겨야 할까?",
+    "description": "업무용 재생 목록이 글을 쓸 때만 거슬린다면, 일의 종류별로 목록을 나누는 방법을 정리했어요.",
     "category": "직장·공부",
     "publishedAt": "2027-01-15",
     "updatedAt": "2027-01-15",
@@ -832,7 +832,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-style-wardrobe-rotate",
     "title": "옷장 앞줄이 늘 그대로라면 세탁을 마친 뒤를 보세요",
-    "description": "안 보이는 옷과 보이지만 고르지 않는 옷은 다른 칸에 둔다. 앞으로 꺼내도 입지 않은 옷은?",
+    "description": "옷장 앞줄이 늘 같은 옷으로 채워질 때, 세탁 뒤 거는 자리를 바꿔 고르는 옷을 넓히는 방법이에요.",
     "category": "취향",
     "publishedAt": "2027-01-14",
     "updatedAt": "2027-01-14",
@@ -901,7 +901,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-style-outfit-pick-am",
     "title": "아침 옷차림을 정하지 못할 때 첫 약속 대신 마지막 일정 보기",
-    "description": "옷을 고를 때 오래 머무를 장소와 짧지만 중요한 장면을 나란히 적는다. 평소 입는 조합만 손에 잡히면?",
+    "description": "아침 옷차림을 정하지 못할 때 하루의 마지막 일정부터 떠올려 옷의 역할을 나누는 방법이에요.",
     "category": "취향",
     "publishedAt": "2027-01-13",
     "updatedAt": "2027-01-13",
@@ -970,7 +970,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-meal-new-recipe",
     "title": "새 레시피에 포스트잇을 한 장만 붙인다면",
-    "description": "다음번에 따라 할 대상은 저장된 레시피와 오늘의 수정 기록 두 가지다. 바꾼 게 너무 많다면 어디부터 다시 해 볼까?",
+    "description": "새 레시피를 다시 만들 때 원래 방법과 바꾼 점, 다음에 할 일을 세 줄로 남기는 방법을 정리했어요.",
     "category": "취향",
     "publishedAt": "2027-01-12",
     "updatedAt": "2027-01-12",
@@ -1039,7 +1039,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-meal-restaurant-pick",
     "title": "식당 단체 채팅에서 ‘다 좋아’ 다음에 던질 질문",
-    "description": "메뉴 선호 투표와 참여가 어려운 조건 확인을 분리한다. 표가 반씩 갈렸을 때는?",
+    "description": "단체 채팅에서 식당을 못 정할 때, 지켜야 할 조건부터 모아 후보를 줄이는 순서를 정리했어요.",
     "category": "관계",
     "publishedAt": "2027-01-11",
     "updatedAt": "2027-01-11",
@@ -1108,7 +1108,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-meal-solo-meal-mood",
     "title": "혼밥할 때 편한 자리는 벽 쪽일까 창가일까",
-    "description": "혼자 먹는다는 사실보다 오늘 식탁에서 하고 싶은 일을 떠올린다. 빈자리가 하나뿐이라면?",
+    "description": "혼밥할 때 벽 쪽과 창가 중 어디가 편한지, 오늘 하고 싶은 일에 맞춰 자리를 고르는 방법이에요.",
     "category": "취향",
     "publishedAt": "2027-01-10",
     "updatedAt": "2027-01-10",
@@ -1177,7 +1177,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-meal-plate-arrange",
     "title": "접시를 옮기기 전에 식탁에 앉은 사람이 먼저 보는 것",
-    "description": "접시의 순서는 식사가 시작된 뒤 한 번 더 정할 수 있다. 식탁이 작을 때 무엇을 덜어낼까?",
+    "description": "보기 좋게 차린 식탁에서 자꾸 손이 가는 그릇을 찾아 먹기 편하게 다시 놓는 방법을 정리했어요.",
     "category": "취향",
     "publishedAt": "2027-01-09",
     "updatedAt": "2027-01-09",
@@ -1246,7 +1246,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-meal-sauce-mix",
     "title": "같은 튀김을 먹어도 소스 취향이 매번 달라지는 까닭",
-    "description": "선호하는 소스 이름 옆에 언제 찾는지도 써 본다. 여럿이 한 접시를 나눠 먹는다면?",
+    "description": "같은 튀김도 소스 취향이 달라지는 이유를 첫입과 마지막 한입으로 나눠 살펴보는 방법이에요.",
     "category": "취향",
     "publishedAt": "2027-01-08",
     "updatedAt": "2027-01-08",
@@ -1315,7 +1315,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-meal-lunchbox-pack",
     "title": "도시락을 싸는 날 아침, 메뉴보다 먼저 비워 둘 한 칸",
-    "description": "빈 통을 들고 돌아오는 장면도 도시락 선택에 포함한다. 예쁜 통과 자주 쓰는 통이 다르다면?",
+    "description": "도시락을 쌀 때 메뉴보다 먼저 먹을 자리와 빈 통을 들고 돌아올 길을 생각하는 방법을 정리했어요.",
     "category": "취향",
     "publishedAt": "2027-01-07",
     "updatedAt": "2027-01-07",
@@ -1384,7 +1384,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-outing-solo-outing",
     "title": "혼자 외출하는 날 가장 아까운 시간은 언제인가요",
-    "description": "자유 시간을 지키기 위해 미리 정할 일 하나를 고른다. 즉흥적으로 움직이는 재미는 남길 수 있을까?",
+    "description": "혼자 외출할 때 작은 결정 하나를 미리 해 두고 머물고 싶은 곳에 시간을 쓰는 방법을 정리했어요.",
     "category": "일상",
     "publishedAt": "2027-01-06",
     "updatedAt": "2027-01-06",
@@ -1453,7 +1453,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-outing-return-route",
     "title": "갈 때 고른 길을 집에 올 때도 그대로 쓰는 편인가요",
-    "description": "왕복 경로의 답은 두 번 따로 정해도 좋다. 같은 길이 오히려 반가울 때는?",
+    "description": "갈 때 고른 길을 돌아올 때도 쓸지, 짐과 시간 같은 귀가 조건으로 다시 고르는 방법이에요.",
     "category": "일상",
     "publishedAt": "2027-01-05",
     "updatedAt": "2027-01-05",
@@ -1522,7 +1522,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-outing-map-preset",
     "title": "지도에 목적지를 저장해도 마지막 골목에서 헤매는 이유",
-    "description": "주소로 찾을 수 있는 구간과 설명이 필요한 구간을 나눈다. 건물 안에서 만나기로 했다면?",
+    "description": "지도에 목적지를 저장해도 마지막 골목에서 헤맬 때, 입구까지 설명을 덧붙이는 방법을 정리했어요.",
     "category": "일상",
     "publishedAt": "2027-01-04",
     "updatedAt": "2027-01-04",
@@ -1591,7 +1591,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-outing-water-bottle",
     "title": "텀블러를 챙겨도 쓰지 않은 날, 뚜껑을 열어 본 순간부터",
-    "description": "소지 여부와 실제로 쓸 기회가 있었는지를 따로 센다. 애초에 음료를 사지 않은 날도 실패일까?",
+    "description": "텀블러를 챙겨도 쓰지 못한 날, 꺼낼 자리와 순간을 앞당겨 실제로 쓰는 방법을 정리했어요.",
     "category": "일상",
     "publishedAt": "2027-01-03",
     "updatedAt": "2027-01-03",
@@ -1660,7 +1660,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-outing-umbrella-fold",
     "title": "접이식 우산이 가방마다 하나씩 있는데 정작 못 찾는 날",
-    "description": "챙기는 습관을 바꾸기 전에 사용 후 돌아오는 길을 살핀다. 작은 가방을 고른 날은?",
+    "description": "접이식 우산이 여러 개인데도 못 찾는 날, 마른 우산이 돌아갈 자리를 정하는 방법을 정리했어요.",
     "category": "일상",
     "publishedAt": "2027-01-02",
     "updatedAt": "2027-01-02",
@@ -1729,7 +1729,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-outing-meeting-cafe",
     "title": "카페 약속을 잡을 때 예쁜 사진보다 먼저 주고받을 한 문장",
-    "description": "목적이 정해지면 두 번째 후보를 어디에 쓸지도 보인다. 후보가 다섯 곳이나 나왔다면?",
+    "description": "카페 약속을 잡을 때 오늘의 목적부터 묻고 두 번째 후보까지 정해 두는 방법을 정리했어요.",
     "category": "관계",
     "publishedAt": "2027-01-01",
     "updatedAt": "2027-01-01",
@@ -1798,7 +1798,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-outing-earlier-leave",
     "title": "약속에 늘 일찍 도착하는 친구에게 출발 연락은 언제 할까",
-    "description": "일찍 도착했다는 알림에 원래 약속 시간을 함께 적는다. 먼저 도착하면 계속 기다려야 할까?",
+    "description": "늘 일찍 도착하는 친구와 약속할 때 도착 연락에 원래 시간을 함께 적고 기다리는 방법이에요.",
     "category": "관계",
     "publishedAt": "2026-12-31",
     "updatedAt": "2026-12-31",
@@ -1867,7 +1867,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-outing-walk-pace",
     "title": "같이 걷다가 자꾸 앞서면 보폭 대신 어디에서 기다릴지 정해 보자",
-    "description": "기다림의 끝을 상대가 도착한 순간으로 고정하지 않는다. 기다리는 동안 먼저 쉬어도 될까?",
+    "description": "같이 걷다 자꾸 앞서게 될 때, 보폭을 맞추는 대신 다시 만날 지점을 정하는 방법을 정리했어요.",
     "category": "관계",
     "publishedAt": "2026-12-30",
     "updatedAt": "2026-12-30",
@@ -1936,7 +1936,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-outing-bus-or-subway",
     "title": "지하철이 빠른데도 버스를 기다리는 날의 공통점",
-    "description": "이번 이동에서 지키고 싶은 시간과 포기하기 싫은 편의를 구분한다. 늦을 수 없는 약속이면 어떻게 비교할까?",
+    "description": "지하철이 빠른데도 버스를 고르는 날, 시간 말고 무엇을 따졌는지 적어 기준을 찾는 방법이에요.",
     "category": "일상",
     "publishedAt": "2026-12-29",
     "updatedAt": "2026-12-29",
@@ -2005,7 +2005,7 @@ export const WINTER_NOTES: BlogPost[] = [
   {
     "slug": "notebook-outing-leave-checklist",
     "title": "현관에서 다시 돌아가는 물건, 체크리스트 맨 위에 둘까?",
-    "description": "자주 빠뜨리는 물건은 마지막으로 쓴 장소에서 확인한다. 내일 딱 세 가지만 적는다면?",
+    "description": "현관에서 다시 돌아가게 되는 물건을 줄이도록 물건마다 확인할 자리를 정하는 방법을 정리했어요.",
     "category": "일상",
     "publishedAt": "2026-12-28",
     "updatedAt": "2026-12-29",
