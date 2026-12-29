@@ -131,6 +131,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "책 추천 루틴 테스트",
         "href": "/tests/read-recommend-book-wave6",
         "reason": "책을 권할 때 무엇을 먼저 묻고 고르는지 내 방식을 확인해 보세요."
+      },
+      {
+        "title": "밑줄과 메모 성향 테스트",
+        "href": "/tests/read-highlight-note-wave6",
+        "reason": "책을 읽는 다른 습관과 함께 비교해 보세요."
       }
     ],
     "references": [
@@ -201,6 +206,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "밑줄과 메모 성향 테스트",
         "href": "/tests/read-highlight-note-wave6",
         "reason": "밑줄을 긋는 기준과 나중에 다시 찾는 방식을 문항으로 비교해 볼 수 있어요."
+      },
+      {
+        "title": "책 추천 루틴 테스트",
+        "href": "/tests/read-recommend-book-wave6",
+        "reason": "책을 읽는 다른 습관과 함께 비교해 보세요."
       }
     ],
     "references": [
@@ -271,6 +281,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "재시청 취향 테스트",
         "href": "/tests/visual-replay-fav-wave6",
         "reason": "다시 볼 때 결말과 인물 중 무엇에 눈이 가는지 확인해 보세요."
+      },
+      {
+        "title": "별점 부여 취향 테스트",
+        "href": "/tests/visual-rating-give-wave6",
+        "reason": "영상을 보는 다른 습관과 함께 비교해 보세요."
       }
     ],
     "references": [
@@ -341,6 +356,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "별점 부여 취향 테스트",
         "href": "/tests/visual-rating-give-wave6",
         "reason": "별점을 줄 때 전체 만족과 한 장면 중 무엇을 더 따지는지 볼 수 있어요."
+      },
+      {
+        "title": "스포일러 대응 취향 테스트",
+        "href": "/tests/visual-spoiler-handle-wave6",
+        "reason": "영상을 보는 다른 습관과 함께 비교해 보세요."
       }
     ],
     "references": [
@@ -411,6 +431,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "스포일러 대응 취향 테스트",
         "href": "/tests/visual-spoiler-handle-wave6",
         "reason": "감상을 나눌 때 어디까지 말하고 언제 기다리는지 내 습관을 확인해 보세요."
+      },
+      {
+        "title": "함께 영화 고르기 취향 테스트",
+        "href": "/tests/visual-movie-pick-couple-wave6",
+        "reason": "영상을 보는 다른 습관과 함께 비교해 보세요."
       }
     ],
     "references": [
@@ -481,6 +506,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "함께 영화 고르기 취향 테스트",
         "href": "/tests/visual-movie-pick-couple-wave6",
         "reason": "둘이 영화를 고를 때 내가 먼저 내세우는 조건을 문항으로 볼 수 있어요."
+      },
+      {
+        "title": "몰아보기 취향 테스트",
+        "href": "/tests/visual-binge-watch-wave6",
+        "reason": "영상을 보는 다른 습관과 함께 비교해 보세요."
       }
     ],
     "references": [
@@ -551,6 +581,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "몰아보기 취향 테스트",
         "href": "/tests/visual-binge-watch-wave6",
         "reason": "다음 화를 누르는 순간 무엇이 나를 붙잡는지 확인해 보세요."
+      },
+      {
+        "title": "재시청 취향 테스트",
+        "href": "/tests/visual-replay-fav-wave6",
+        "reason": "영상을 보는 다른 습관과 함께 비교해 보세요."
       }
     ],
     "references": [
@@ -621,6 +656,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "추억의 곡 성향 테스트",
         "href": "/tests/music-throwback-play-wave6",
         "reason": "옛 노래를 다시 틀 때 떠오르는 장면과 기분을 문항으로 비교해 볼 수 있어요."
+      },
+      {
+        "title": "커버곡 듣기 루틴 테스트",
+        "href": "/tests/music-cover-listen-wave6",
+        "reason": "음악을 듣는 다른 방식과 함께 비교해 보세요."
       }
     ],
     "references": [
@@ -691,6 +731,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "커버곡 듣기 루틴 테스트",
         "href": "/tests/music-cover-listen-wave6",
         "reason": "원곡과 커버곡 중 어느 쪽에 먼저 손이 가는지 확인해 보세요."
+      },
+      {
+        "title": "신보 청취 성향 테스트",
+        "href": "/tests/music-new-album-wave6",
+        "reason": "음악을 듣는 다른 방식과 함께 비교해 보세요."
       }
     ],
     "references": [
@@ -761,6 +806,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "신보 청취 성향 테스트",
         "href": "/tests/music-new-album-wave6",
         "reason": "새 앨범을 순서대로 듣는지, 한 곡을 반복하는지 내 방식을 볼 수 있어요."
+      },
+      {
+        "title": "업무용 음악 루틴 테스트",
+        "href": "/tests/music-work-music-wave6",
+        "reason": "음악을 듣는 다른 방식과 함께 비교해 보세요."
       }
     ],
     "references": [
@@ -831,6 +881,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "업무용 음악 루틴 테스트",
         "href": "/tests/music-work-music-wave6",
         "reason": "일의 종류에 따라 어떤 음악을 틀고 끄는지 확인해 보세요."
+      },
+      {
+        "title": "추억의 곡 성향 테스트",
+        "href": "/tests/music-throwback-play-wave6",
+        "reason": "음악을 듣는 다른 방식과 함께 비교해 보세요."
       }
     ],
     "references": [
@@ -901,6 +956,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "옷장 순환 취향 테스트",
         "href": "/tests/style-wardrobe-rotate-wave6",
         "reason": "옷장 앞줄을 어떻게 채우는지, 자주 입는 옷의 기준을 볼 수 있어요."
+      },
+      {
+        "title": "오늘 아침 코디 스타일 테스트",
+        "href": "/tests/style-outfit-pick-am-wave6",
+        "reason": "옷을 고르는 다른 순간의 선택과 비교해 보세요."
       }
     ],
     "references": [
@@ -971,6 +1031,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "오늘 아침 코디 스타일 테스트",
         "href": "/tests/style-outfit-pick-am-wave6",
         "reason": "아침에 옷을 고를 때 하루의 어느 장면을 먼저 떠올리는지 확인해 보세요."
+      },
+      {
+        "title": "옷장 순환 취향 테스트",
+        "href": "/tests/style-wardrobe-rotate-wave6",
+        "reason": "옷을 고르는 다른 순간의 선택과 비교해 보세요."
       }
     ],
     "references": [
@@ -1041,6 +1106,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "새 레시피 루틴 테스트",
         "href": "/tests/meal-new-recipe-wave6",
         "reason": "새 요리를 할 때 레시피를 따르는지 바꾸는지 내 방식을 볼 수 있어요."
+      },
+      {
+        "title": "식당 고르기 성향 테스트",
+        "href": "/tests/meal-restaurant-pick-wave6",
+        "reason": "다른 식사 장면에서 고르는 방식과 나란히 비교해 보세요."
       }
     ],
     "references": [
@@ -1111,6 +1181,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "식당 고르기 성향 테스트",
         "href": "/tests/meal-restaurant-pick-wave6",
         "reason": "여럿이 식당을 고를 때 내가 먼저 챙기는 조건을 확인해 보세요."
+      },
+      {
+        "title": "혼밥 분위기 성향 테스트",
+        "href": "/tests/meal-solo-meal-mood-wave6",
+        "reason": "다른 식사 장면에서 고르는 방식과 나란히 비교해 보세요."
       }
     ],
     "references": [
@@ -1181,6 +1256,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "혼밥 분위기 성향 테스트",
         "href": "/tests/meal-solo-meal-mood-wave6",
         "reason": "혼자 먹을 때 고르는 자리와 분위기를 문항으로 비교해 볼 수 있어요."
+      },
+      {
+        "title": "접시 배치 성향 테스트",
+        "href": "/tests/meal-plate-arrange-wave6",
+        "reason": "다른 식사 장면에서 고르는 방식과 나란히 비교해 보세요."
       }
     ],
     "references": [
@@ -1251,6 +1331,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "접시 배치 성향 테스트",
         "href": "/tests/meal-plate-arrange-wave6",
         "reason": "상을 차릴 때 보기 좋은 배치와 먹기 편한 배치 중 무엇을 고르는지 확인해 보세요."
+      },
+      {
+        "title": "소스 조합 루틴 테스트",
+        "href": "/tests/meal-sauce-mix-wave6",
+        "reason": "다른 식사 장면에서 고르는 방식과 나란히 비교해 보세요."
       }
     ],
     "references": [
@@ -1321,6 +1406,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "소스 조합 루틴 테스트",
         "href": "/tests/meal-sauce-mix-wave6",
         "reason": "첫입과 중간에 고르는 소스가 어떻게 달라지는지 볼 수 있어요."
+      },
+      {
+        "title": "도시락 챙김 성향 테스트",
+        "href": "/tests/meal-lunchbox-pack-wave6",
+        "reason": "다른 식사 장면에서 고르는 방식과 나란히 비교해 보세요."
       }
     ],
     "references": [
@@ -1391,6 +1481,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "도시락 챙김 성향 테스트",
         "href": "/tests/meal-lunchbox-pack-wave6",
         "reason": "도시락을 쌀 때 메뉴와 통, 들고 가는 길 중 무엇을 먼저 정하는지 확인해 보세요."
+      },
+      {
+        "title": "새 레시피 루틴 테스트",
+        "href": "/tests/meal-new-recipe-wave6",
+        "reason": "다른 식사 장면에서 고르는 방식과 나란히 비교해 보세요."
       }
     ],
     "references": [
@@ -1461,6 +1556,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "혼자 나가기 스타일 테스트",
         "href": "/tests/outing-solo-outing-wave6",
         "reason": "혼자 나갈 때 미리 정하는 것과 그날 정하는 것을 문항으로 볼 수 있어요."
+      },
+      {
+        "title": "귀가 동선 스타일 테스트",
+        "href": "/tests/outing-return-route-wave6",
+        "reason": "다른 외출 장면에서도 같은 기준이 나오는지 비교해 보세요."
       }
     ],
     "references": [
@@ -1531,6 +1631,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "귀가 동선 스타일 테스트",
         "href": "/tests/outing-return-route-wave6",
         "reason": "갈 때와 올 때 같은 길을 쓰는지, 다시 고르는지 확인해 보세요."
+      },
+      {
+        "title": "지도 사전 설정 스타일 테스트",
+        "href": "/tests/outing-map-preset-wave6",
+        "reason": "다른 외출 장면에서도 같은 기준이 나오는지 비교해 보세요."
       }
     ],
     "references": [
@@ -1601,6 +1706,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "지도 사전 설정 스타일 테스트",
         "href": "/tests/outing-map-preset-wave6",
         "reason": "처음 가는 곳을 찾을 때 지도에 무엇을 미리 저장하는지 볼 수 있어요."
+      },
+      {
+        "title": "텀블러 챙김 스타일 테스트",
+        "href": "/tests/outing-water-bottle-wave6",
+        "reason": "다른 외출 장면에서도 같은 기준이 나오는지 비교해 보세요."
       }
     ],
     "references": [
@@ -1671,6 +1781,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "텀블러 챙김 스타일 테스트",
         "href": "/tests/outing-water-bottle-wave6",
         "reason": "텀블러를 챙긴 날 실제로 쓰는지, 어디에 넣어 두는지 확인해 보세요."
+      },
+      {
+        "title": "접이식 우산 챙김 취향 테스트",
+        "href": "/tests/outing-umbrella-fold-wave6",
+        "reason": "다른 외출 장면에서도 같은 기준이 나오는지 비교해 보세요."
       }
     ],
     "references": [
@@ -1741,6 +1856,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "접이식 우산 챙김 취향 테스트",
         "href": "/tests/outing-umbrella-fold-wave6",
         "reason": "우산을 챙기고 말리고 다시 넣는 습관을 문항으로 비교해 볼 수 있어요."
+      },
+      {
+        "title": "약속 카페 스타일 테스트",
+        "href": "/tests/outing-meeting-cafe-wave6",
+        "reason": "다른 외출 장면에서도 같은 기준이 나오는지 비교해 보세요."
       }
     ],
     "references": [
@@ -1811,6 +1931,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "약속 카페 스타일 테스트",
         "href": "/tests/outing-meeting-cafe-wave6",
         "reason": "약속 카페를 고를 때 분위기와 메뉴, 거리 중 무엇을 먼저 보는지 확인해 보세요."
+      },
+      {
+        "title": "일찍 나서기 취향 테스트",
+        "href": "/tests/outing-earlier-leave-wave6",
+        "reason": "다른 외출 장면에서도 같은 기준이 나오는지 비교해 보세요."
       }
     ],
     "references": [
@@ -1881,6 +2006,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "일찍 나서기 취향 테스트",
         "href": "/tests/outing-earlier-leave-wave6",
         "reason": "약속에 얼마나 일찍 나서고, 기다리는 시간을 어떻게 쓰는지 볼 수 있어요."
+      },
+      {
+        "title": "걷는 속도 취향 테스트",
+        "href": "/tests/outing-walk-pace-wave6",
+        "reason": "다른 외출 장면에서도 같은 기준이 나오는지 비교해 보세요."
       }
     ],
     "references": [
@@ -1951,6 +2081,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "걷는 속도 취향 테스트",
         "href": "/tests/outing-walk-pace-wave6",
         "reason": "같이 걸을 때 속도를 맞추는지, 만날 곳을 정하는지 확인해 보세요."
+      },
+      {
+        "title": "버스와 지하철 취향 테스트",
+        "href": "/tests/outing-bus-or-subway-wave6",
+        "reason": "다른 외출 장면에서도 같은 기준이 나오는지 비교해 보세요."
       }
     ],
     "references": [
@@ -2021,6 +2156,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "버스와 지하철 취향 테스트",
         "href": "/tests/outing-bus-or-subway-wave6",
         "reason": "시간 말고 환승, 자리, 걷는 거리 중 무엇을 따지는지 볼 수 있어요."
+      },
+      {
+        "title": "외출 체크리스트 스타일 테스트",
+        "href": "/tests/outing-leave-checklist-wave6",
+        "reason": "다른 외출 장면에서도 같은 기준이 나오는지 비교해 보세요."
       }
     ],
     "references": [
@@ -2091,6 +2231,11 @@ export const WINTER_NOTES: BlogPost[] = [
         "title": "외출 체크리스트 스타일 테스트",
         "href": "/tests/outing-leave-checklist-wave6",
         "reason": "나가기 전 무엇을 확인하고 어디서 자주 빠뜨리는지 확인해 보세요."
+      },
+      {
+        "title": "혼자 나가기 스타일 테스트",
+        "href": "/tests/outing-solo-outing-wave6",
+        "reason": "다른 외출 장면에서도 같은 기준이 나오는지 비교해 보세요."
       }
     ],
     "references": [
