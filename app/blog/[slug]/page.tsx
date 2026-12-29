@@ -205,7 +205,12 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
   if (!post) notFound();
 
   const relatedPosts = getRelatedBlogPosts(post.slug, 3);
-  const references = post.references?.length ? post.references : DEFAULT_REFERENCES;
+  // A reference that only points back to a Temon page repeats the related quiz
+  // link above it, so it is not shown as an outside source.
+  const externalReferences = (post.references ?? []).filter(
+    (reference) => !reference.href.startsWith("/") && !reference.href.startsWith(BASE_URL),
+  );
+  const references = post.references?.length ? externalReferences : DEFAULT_REFERENCES;
   const url = `${BASE_URL}/blog/${post.slug}`;
   const tocItems = buildToc(post);
   const articleSchema = createArticleSchema({
@@ -365,22 +370,24 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
                 </div>
               </section>
 
-              <section className="mt-6 rounded-lg border border-slate-200 bg-white p-6 shadow-sm md:p-8">
-                <h2 className="text-2xl font-black">참고 자료</h2>
-                <ul className="mt-4 grid gap-3">
-                  {references.map((reference) => (
-                    <li key={reference.href} className="leading-7 text-slate-700">
-                      <a
-                        href={reference.href}
-                        className="font-bold text-violet-700 underline-offset-4 hover:underline"
-                      >
-                        {reference.source}
-                      </a>
-                      <span className="text-slate-500"> - {reference.title}</span>
-                    </li>
-                  ))}
-                </ul>
-              </section>
+              {references.length > 0 ? (
+                <section className="mt-6 rounded-lg border border-slate-200 bg-white p-6 shadow-sm md:p-8">
+                  <h2 className="text-2xl font-black">참고 자료</h2>
+                  <ul className="mt-4 grid gap-3">
+                    {references.map((reference) => (
+                      <li key={reference.href} className="leading-7 text-slate-700">
+                        <a
+                          href={reference.href}
+                          className="font-bold text-violet-700 underline-offset-4 hover:underline"
+                        >
+                          {reference.source}
+                        </a>
+                        <span className="text-slate-500"> - {reference.title}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              ) : null}
 
               <section className="mt-6 rounded-lg border border-slate-200 bg-slate-950 p-6 text-white shadow-sm md:p-8">
                 <h2 className="text-2xl font-black">다른 퀴즈 글도 이어서 보기</h2>
