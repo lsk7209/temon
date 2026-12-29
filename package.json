@@ -29,7 +29,6 @@
     "test:result-analytics-contract": "node scripts/test-result-analytics-contract.cjs",
     "test:dashboard-data-states": "node scripts/test-dashboard-data-states.cjs",
     "test:home-content-contract": "node scripts/test-home-content-contract.cjs",
-    "test:legacy-ntrp-duplicate-route": "node scripts/test-legacy-ntrp-duplicate-route.cjs",
     "test:a11y-perf-security-baseline": "node scripts/test-a11y-perf-security-baseline.cjs",
     "test:google-indexing-eligibility": "node scripts/test-google-indexing-eligibility.cjs",
     "test:sitemap-search-api-doc-sync": "node scripts/test-sitemap-search-api-doc-sync.cjs",

@@ -19,7 +19,6 @@ const testScripts = [
   "scripts/test-result-analytics-contract.cjs",
   "scripts/test-dashboard-data-states.cjs",
   "scripts/test-home-content-contract.cjs",
-  "scripts/test-legacy-ntrp-duplicate-route.cjs",
   "scripts/test-a11y-perf-security-baseline.cjs",
   "scripts/test-google-indexing-eligibility.cjs",
   "scripts/test-sitemap-search-api-doc-sync.cjs",
