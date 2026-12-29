@@ -1949,7 +1949,7 @@ export const ALL_TESTS: Test[] = [
   },
   {
     id: "cooking-garnishing",
-    title: "✨ 플레이팅 스타일 테스트",
+    title: "✨ 요리 마무리 장식 테스트",
     description: "음식 장식 스타일 테스트는 다 만든 음식에 장식을 하려는데 재료나 시간이 없을 때, 친구가 빨리 먹자고 할 때의 선택을 봅니다. 12문항으로 플레이팅, 색감, 마무리 장식 취향에서 드러나는 16가지 유형을 확인합니다.",
     icon: Sparkles,
     href: "/tests/cooking-garnishing",
