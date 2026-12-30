@@ -24,6 +24,81 @@ export function withTopic(text: string): string {
   return `${label}${hasFinalConsonant(last) ? "은" : "는"}`;
 }
 
+// 퀴즈 제목의 주제어로 안내 문구 묶음을 고른다.
+// 안내 상자, 비교 포인트 상자, 자주 묻는 질문이 함께 쓴다.
+export type TopicGroupId =
+  | "digital"
+  | "food"
+  | "work"
+  | "home"
+  | "rest"
+  | "relationship"
+  | "shopping";
+
+const TOPIC_GROUP_PATTERNS: Array<[TopicGroupId, RegExp]> = [
+  ["digital", /(숏폼|폰|핸드폰|스마트폰|유튜브|카톡|백업|앱|sns|인스타|알림|게임|사진|디지털|메시지|저장공간|모바일|검색|배터리|ott)/],
+  ["food", /(맛|음식|먹|요리|치킨|피자|라면|커피|카페|편의점|간식|햄버거|찌개|국물|조식|점심|케이크|디저트|빵|소스|찍어|쫄깃|짠맛|매운|단맛|혼밥|식사|배달|메뉴|과일|붕어빵|떡볶이|찜닭|플레이팅|주문|레시피|양념|김밥|계량|조리|밥상|식당|알레르기|부드러움|음료|야식|식품|고기|밀프렙|도시락|바삭|아삭|드레싱)/],
+  ["work", /(회의|출근|퇴근|출퇴근|회사|직장|업무|지하철|버스|통근|멀티태스킹)/],
+  ["home", /(청소|정리|침대|세탁|빨래|화장실|설거지|집안일|양말|옷|가방|포장지|샤워|수면|잠|아침|알람|피부|의자|거울|물 마시|문 닫)/],
+  ["rest", /(러닝|달리기|겨울|새해|연말|상장|주말|취미|여행|산책|운동|휴식|충전|모임|책|영화관|노래방|오락|약속|분위기|하루 돌아보기)/],
+  ["relationship", /(연애|이별|썸|연인|커플)/],
+  ["shopping", /(할인|쇼핑|소비|투자|가격|구매|장보기|신상품|매장|브랜드|선물|시장|서비스)/],
+];
+
+export function getTopicGroupId(quizTitle: string): TopicGroupId | null {
+  const lowerTitle = quizTitle.toLowerCase();
+  const match = TOPIC_GROUP_PATTERNS.find(([, pattern]) => pattern.test(lowerTitle));
+  return match ? match[0] : null;
+}
+
+const GROUP_FAQ: Record<TopicGroupId, { question: string; answer: string }> = {
+  digital: {
+    question: "결과를 보고 스마트폰 사용 습관을 바꿀 수 있나요?",
+    answer:
+      "결과에 나온 습관 가운데 하나만 골라 알림이나 화면 시간 설정을 바꿔 보세요. 한 번에 많이 바꾸기보다 일주일 정도 지켜보는 편이 오래가요.",
+  },
+  food: {
+    question: "식단이나 건강 조언으로 봐도 되나요?",
+    answer:
+      "아니요. 음식을 고르는 취향과 습관을 재미로 살펴보는 테스트예요. 알레르기나 식단 관리가 필요하다면 전문가의 안내를 따라 주세요.",
+  },
+  work: {
+    question: "직장 평가나 채용에 참고해도 되나요?",
+    answer:
+      "권하지 않아요. 일하는 날의 장면을 재미로 묶은 테스트라서 능력이나 적합성을 판단하는 데 쓰기에는 맞지 않아요. 동료와 대화를 시작하는 소재로 쓰는 편이 좋아요.",
+  },
+  home: {
+    question: "생활 습관을 바꾸는 데 도움이 되나요?",
+    answer:
+      "결과에 나온 습관 하나를 골라 작게 바꿔 보는 데는 도움이 될 수 있어요. 함께 사는 사람과 결과를 나누면 집안일을 나누는 이야기도 꺼내기 쉬워요.",
+  },
+  rest: {
+    question: "혼자 쉬는 쪽 결과가 나오면 사교적이지 않다는 뜻인가요?",
+    answer:
+      "아니요. 쉴 때 에너지를 채우는 방식이 다를 뿐이에요. 상황에 따라 혼자 쉬고 싶은 날도, 사람들과 어울리고 싶은 날도 있는 게 자연스러워요.",
+  },
+  relationship: {
+    question: "연애 궁합을 판단하는 데 써도 되나요?",
+    answer:
+      "재미로 보는 결과라서 관계를 판단하는 기준으로 쓰기에는 맞지 않아요. 서로의 반응 방식을 이야기해 보는 계기로 활용하는 편이 좋아요.",
+  },
+  shopping: {
+    question: "소비 습관을 진단받은 것으로 봐도 되나요?",
+    answer:
+      "아니요. 물건을 고르는 순간의 취향을 재미로 살펴보는 테스트예요. 다음 장보기 전에 결과의 기준 하나를 떠올려 보는 정도로 활용해 보세요.",
+  },
+};
+
+function getGroupFAQ(quizTitle: string): { question: string; answer: string } {
+  const groupId = getTopicGroupId(quizTitle);
+  if (groupId) return GROUP_FAQ[groupId];
+  return {
+    question: "왜 이런 테스트 결과를 많이 공유하나요?",
+    answer:
+      "짧고 빠르게 끝나고, 비교하기 쉽고, 나를 잘 아는 사람과 이야기 나누기 좋아서 공유 욕구가 높아요.",
+  };
+}
+
 export function getTopicQuizFAQs(
   quizTitle: string,
 ): Array<{ question: string; answer: string }> {
@@ -187,7 +262,7 @@ export function getTopicQuizFAQs(
     {
       question: `${withTopic(quizTitle)} 어떻게 작동하나요?`,
       answer:
-        "짧은 선택지에 직관적으로 답하면 돼요. 이상적인 모습보다 실제 행동 습관을 기반으로 답할 때 결과가 더 정확해요.",
+        "짧은 선택지에 직관적으로 답하면 돼요. 이상적인 모습보다 실제 행동 습관을 떠올리며 답할 때 평소의 나에 더 가까운 결과가 나와요.",
     },
     {
       question: "결과는 어떻게 읽으면 좋나요?",
@@ -199,11 +274,7 @@ export function getTopicQuizFAQs(
       answer:
         "네. 상황·기분·타이밍에 따라 답이 달라질 수 있어요. 그 변화가 오히려 어떤 성향이 안정적이고 어떤 게 상황 의존적인지 보여줘요.",
     },
-    {
-      question: "왜 이런 테스트 결과를 많이 공유하나요?",
-      answer:
-        "짧고 빠르게 끝나고, 비교하기 쉽고, 나를 잘 아는 사람과 이야기 나누기 좋아서 공유 욕구가 높아요.",
-    },
+    getGroupFAQ(quizTitle),
   ];
 }
 

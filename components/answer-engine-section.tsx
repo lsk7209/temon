@@ -2,8 +2,7 @@
 
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { withTopic } from "@/lib/quiz-topic-copy";
-import { getTopicGroupId, type TopicGroupId } from "@/lib/quiz-topic-groups";
+import { getTopicGroupId, withTopic, type TopicGroupId } from "@/lib/quiz-topic-copy";
 
 type AnswerContent = {
   summary: string;
