@@ -36,6 +36,7 @@ import {
   Flame,
   Candy,
   FileText,
+  Footprints,
   Snowflake,
   Sprout,
   Star,
@@ -95,6 +96,20 @@ export interface Test {
 }
 
 export const ALL_TESTS: Test[] = [
+  {
+    id: "running-style",
+    title: "🏃 러닝 스타일 테스트",
+    description: "러닝 스타일 테스트는 러닝을 시작한 계기, 코스와 러닝화를 고르는 기준, 목표를 세우는 방식, 비 오는 날의 선택을 봅니다. 12문항으로 16가지 러닝 유형 가운데 나에게 어울리는 유형과 다음 러닝에 해 보면 좋은 것을 확인합니다.",
+    icon: Footprints,
+    href: "/tests/running-style",
+    color: "from-emerald-400 via-green-500 to-lime-500",
+    participants: "0",
+    rating: 5.0,
+    badge: "NEW",
+    category: "일상",
+    tags: ["러닝", "달리기", "러닝 크루", "운동", "MBTI"],
+    new: true,
+  },
   {
     id: "winter-season-joy",
     title: "❄️ 겨울 제철 즐기기 테스트",

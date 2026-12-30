@@ -106,6 +106,19 @@ function getAnswerContent(quizTitle: string): AnswerContent {
     };
   }
 
+  if (lowerTitle.includes("러닝") || lowerTitle.includes("달리기")) {
+    return {
+      summary: `${withTopic(quizTitle)} 러닝을 시작한 계기, 코스와 러닝화를 고르는 기준, 목표를 세우는 방식으로 나에게 맞는 달리기 방식을 알려 주는 테스트예요. 기록보다 오래 즐겁게 달리는 방법을 찾는 데 초점을 둡니다.`,
+      bestFor: "러닝을 막 시작했거나, 혼자 뛸지 크루에 나갈지 고민하는 분",
+      usefulSignal: "함께와 혼자 사이의 선호, 목표를 세우는 기준, 훈련 계획을 지키는 방식",
+      nextClicks: [
+        "함께 뛰는 친구와 결과 비교하기",
+        "결과의 '다음 러닝에 해 보면 좋은 것' 하나 정하기",
+        "저녁 운동 습관 테스트도 이어서 해 보기",
+      ],
+    };
+  }
+
   if (lowerTitle.includes("상장")) {
     return {
       summary: `${withTopic(quizTitle)} 한 해 동안 힘을 얻은 순간과 쉬는 방식, 보람을 느낀 이유를 돌아보며 나에게 어울리는 연말 상장을 건네는 테스트예요. 성과를 세지 않고 한 해를 보낸 방식을 칭찬하는 데 초점을 둡니다.`,
