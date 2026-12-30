@@ -17,6 +17,7 @@ export const AUTO_ENHANCEMENT_SKIP_SLUGS = [
   "ntrp-test",
   "spending-style",
   "spice-tolerance",
+  "year-end-award",
   "zombie-survival",
 ] as const;
 

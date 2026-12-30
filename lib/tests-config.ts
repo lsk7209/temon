@@ -96,6 +96,20 @@ export interface Test {
 
 export const ALL_TESTS: Test[] = [
   {
+    id: "year-end-award",
+    title: "🏆 올해의 상장 테스트",
+    description: "올해의 상장 테스트는 올해 가장 기억에 남는 주말, 지친 날 나를 일으킨 방법, 12월 달력을 채우는 방식을 봅니다. 12문항으로 한 해를 보낸 방식에서 드러나는 16가지 연말 상장과 내년에 챙기면 좋은 것을 확인합니다.",
+    icon: Trophy,
+    href: "/tests/year-end-award",
+    color: "from-amber-400 via-orange-500 to-rose-500",
+    participants: "0",
+    rating: 5.0,
+    badge: "NEW",
+    category: "일상",
+    tags: ["연말", "연말 결산", "한 해 돌아보기", "상장", "MBTI"],
+    new: true,
+  },
+  {
     id: "commute-style",
     title: "🚇 출퇴근 스타일 테스트",
     description: "출퇴근 스타일 테스트는 출근할 때 어떤 대중교통을 고르는지, 사무실에 도착해 무엇부터 하는지, 퇴근 후 시간을 어떻게 쓰는지를 봅니다. 12문항으로 일상 속 통근 패턴에서 드러나는 16가지 통근 캐릭터를 확인합니다.",
