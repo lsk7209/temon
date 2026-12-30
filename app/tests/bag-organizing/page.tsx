@@ -194,6 +194,19 @@ export default function BagOrganizingIntro() {
           tone="orange"
         />
 
+        <section className="mt-12">
+          <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+            <CardContent className="p-8">
+              <h2 className="mb-4 text-2xl font-bold">가방을 정리하는 방식으로 보는 생활 습관</h2>
+              <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                <p>가방 정리 스타일 테스트는 가방 속 물건이 얼마나 많은지보다 정리하는 방식을 봅니다. 필요한 물건이 안 보일 때 가방을 다 뒤지는지 정해 둔 자리를 먼저 확인하는지, 가방이 무거워 어깨가 아플 때 바로 정리하는지 일단 참는지, 정리가 오래 걸리면 대충 끝내는지 끝까지 하는지가 계획과 즉흥의 차이를 보여 줍니다.</p>
+                <p>버릴까 말까 고민되는 물건을 아쉬워서 남기는지 실용적으로 버리는지는 판단 기준을 드러냅니다. 정리하다 친구가 나가자고 할 때 바로 멈추는지 끝내고 나가는지, 예전에 잃어버린 물건을 찾으면 친구들에게 알리는지 조용히 넣어 두는지, 전화가 오면 바로 받는지도 함께 봅니다.</p>
+                <p>결과는 12가지 선택을 합쳐 16가지 가방 정리 유형 가운데 하나로 보여 줍니다. 정리를 잘하는지 평가하는 테스트가 아니라, 외출 전에 덜 헤매려면 어떤 습관 하나를 바꾸면 좋을지 가볍게 돌아보는 참고용입니다.</p>
+              </div>
+            </CardContent>
+          </Card>
+        </section>
+
         <div className="mt-12">
           <AnswerEngineSection quizTitle="가방 정리 스타일 테스트" />
         </div>

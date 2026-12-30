@@ -102,6 +102,19 @@ export default function GroceryShoppingPage() {
           </CardContent>
         </Card>
       
+        <section className="mt-12">
+          <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+            <CardContent className="p-8">
+              <h2 className="mb-4 text-2xl font-bold">장을 보는 방식으로 보는 생활 습관</h2>
+              <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                <p>장보기 스타일 테스트는 무엇을 사는지보다 장을 보는 방식을 봅니다. 장보기 목록을 카테고리별로 정리해 가는지 대충 적거나 아예 안 쓰는지, 마트에서 정해 둔 순서대로 도는지 보이는 대로 담는지, 목록을 잊어버렸을 때 휴대폰을 확인하는지 필요한 것만 떠올려 사는지가 계획형과 즉흥형의 차이를 보여 줍니다.</p>
+                <p>상품을 고를 때 유통기한과 원산지, 가격을 꼼꼼히 확인하는지 느낌으로 고르는지, 예산을 넘길 것 같을 때 바로 계획을 조정하는지는 판단 기준을 드러냅니다. 혼자 조용히 장보는 쪽이 편한지 가족이나 친구와 함께 가는 쪽이 좋은지, 신상품을 먼저 집는지 익숙한 상품을 고르는지도 함께 봅니다.</p>
+                <p>결과는 12가지 선택을 합쳐 16가지 장보기 유형 가운데 하나로 보여 줍니다. 알뜰한 소비를 평가하는 테스트가 아니라, 다음 장보기를 조금 더 편하게 하려면 무엇을 챙기면 좋을지 가볍게 돌아보는 생활 습관 테스트입니다.</p>
+              </div>
+            </CardContent>
+          </Card>
+        </section>
+
         <div className="mt-12">
           <AutoGscLandingBoost testId="grocery-shopping" />
 

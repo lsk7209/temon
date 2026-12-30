@@ -190,6 +190,19 @@ export default function WeekendRestIntro() {
             />
           </div>
 
+          <section className="mt-12">
+            <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+              <CardContent className="p-8">
+                <h2 className="mb-4 text-2xl font-bold">주말을 보내는 방식으로 보는 충전 습관</h2>
+                <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                  <p>주말 충전 방식 테스트는 주말에 무엇을 하는지보다 어떻게 쉬는지를 봅니다. 주말 계획을 미리 세우는지 그때그때 정하는지, 완전히 쉬고 싶은 날에도 계획대로 쉬는지 상황에 따라 바꾸는지, 충전을 끝낼 시간을 정해 두는지 다 채울 때까지 쉬는지가 계획형과 유연형의 차이를 보여 줍니다.</p>
+                  <p>혼자 조용히 충전하는지 사람들과 함께 충전하는지, 조용한 곳을 찾는지 활기찬 곳을 찾는지는 에너지를 얻는 방향을 드러냅니다. 쉬는 이유가 다음 주의 목표를 위해서인지 그날의 기분과 컨디션을 위해서인지, 새로운 쉬는 방법을 리뷰를 보고 고르는지 바로 해 보는지도 함께 봅니다.</p>
+                  <p>결과는 12가지 선택을 합쳐 16가지 주말 충전 유형 가운데 하나로 보여 줍니다. 잘 쉬는 정답을 정하는 테스트가 아니라, 월요일을 덜 지치게 맞으려면 주말에 무엇을 챙기면 좋을지 가볍게 돌아보는 참고용입니다.</p>
+                </div>
+              </CardContent>
+            </Card>
+          </section>
+
           <div className="mt-12"><AnswerEngineSection quizTitle="주말 충전 방식 테스트" /></div>
           <div className="mt-12"><LandingConversionSection quizTitle="주말 충전 방식 테스트" /></div>
           <div className="mt-12"><RelatedTestsSection testId="weekend-rest" /></div>

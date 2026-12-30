@@ -18,7 +18,7 @@ export const NOINDEX_TEST_IDS = new Set<string>([
   "meal-duration",
   // clean-style: 2026-12-24 문항을 설명하는 본문을 보강해 색인 복구.
   // pizza-topping: 2026-12-24 문항을 설명하는 본문을 보강해 색인 복구.
-  "weekend-rest",
+  // weekend-rest: 2026-12-30 문항을 설명하는 본문을 보강해 색인 복구.
   "meal-planning",
   "meal-sharing",
   // morning-alarm: 2026-12-24 문항을 설명하는 본문을 보강해 색인 복구.
@@ -41,7 +41,7 @@ export const NOINDEX_TEST_IDS = new Set<string>([
   "food-layering",
   "restaurant-ambiance",
   // coffee-mbti: 2026-12-24 커피 문항을 설명하는 본문(약 500자)을 보강해 색인 복구.
-  "grocery-shopping",
+  // grocery-shopping: 2026-12-30 문항을 설명하는 본문을 보강해 색인 복구.
   "restaurant-service",
 
   // 2026-12-23: DB에 남아 있는 테스트용 퀴즈. 제목이 "✨ 테스트용 퀴즈 2: …"로
