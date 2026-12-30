@@ -1,5 +1,6 @@
 import { ALL_TESTS, type Test } from "@/lib/tests-config";
 import { isTestPublished } from "@/lib/visible-tests";
+import { getTopicGroupId } from "@/lib/quiz-topic-copy";
 
 function scoreRelatedness(current: Test, candidate: Test) {
   let score = 0;
@@ -44,7 +45,20 @@ function scoreByTitle(context: RelatedContext, candidate: Test) {
   const haystack = [candidate.title, candidate.category, ...candidate.tags].join(" ").toLocaleLowerCase();
   let score = words.filter((word) => haystack.includes(word)).length * 3;
   if (context.category && context.category === candidate.category) score += 1;
+  // 제목 낱말이 겹치지 않아도 같은 주제 묶음(음식, 여행, 건강 등)이면 가깝게 본다.
+  const group = getTopicGroupId(context.title);
+  if (group && getTopicGroupId(candidate.title) === group) score += 2;
   return score;
+}
+
+// 점수가 같을 때 모든 DB 퀴즈가 같은 세 개를 보여 주지 않도록 퀴즈마다 순서를 고정해 섞는다.
+function tieBreak(seed: string, id: string) {
+  let hash = 2166136261;
+  for (const char of seed + ":" + id) {
+    hash ^= char.charCodeAt(0);
+    hash = Math.imul(hash, 16777619);
+  }
+  return hash >>> 0;
 }
 
 export interface RelatedContext {
@@ -65,7 +79,11 @@ export function getRelatedTests(testId: string, limit = 3, context?: RelatedCont
       const matched = candidates
         .map((candidate) => ({ candidate, score: scoreByTitle(context, candidate) }))
         .filter((entry) => entry.score > 0)
-        .sort((a, b) => b.score - a.score || a.candidate.title.localeCompare(b.candidate.title))
+        .sort(
+          (a, b) =>
+            b.score - a.score ||
+            tieBreak(testId, a.candidate.id) - tieBreak(testId, b.candidate.id),
+        )
         .map((entry) => entry.candidate);
       if (matched.length > 0) {
         const filler = candidates.filter((test) => !matched.includes(test));
