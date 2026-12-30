@@ -120,7 +120,7 @@ export default function YearEndAwardIntro() {
             </Card>
           </section>
 
-          <TestExpandedIntro testId="year-end-award" />
+          <TestExpandedIntro testId="year-end-award" title={quizTitle} />
 
           <div className="mt-12">
             <AnswerEngineSection quizTitle={quizTitle} />

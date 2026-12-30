@@ -120,7 +120,7 @@ export default function NewYearKeywordIntro() {
             </Card>
           </section>
 
-          <TestExpandedIntro testId="new-year-keyword" />
+          <TestExpandedIntro testId="new-year-keyword" title={quizTitle} />
 
           <div className="mt-12">
             <AnswerEngineSection quizTitle={quizTitle} />
