@@ -182,6 +182,19 @@ export default function SaladDressingIntro() {
             />
           </div>
 
+          <section className="mt-12">
+            <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+              <CardContent className="p-8">
+                <h2 className="mb-4 text-2xl font-bold">샐러드와 드레싱을 고르는 방식으로 보는 취향</h2>
+                <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                  <p>샐러드 드레싱 선택 테스트는 어떤 드레싱이 맛있는지보다 고르는 방식을 봅니다. 샐러드바에서 올리브오일이나 발사믹 같은 기본 드레싱을 고르는지 시저처럼 특별한 드레싱을 고르는지, 늘 먹던 재료를 담는지 처음 보는 재료를 담는지가 익숙함과 새로움 가운데 어느 쪽을 반기는지 보여 줍니다.</p>
+                  <p>드레싱을 듬뿍 뿌리는지 적당히 뿌리는지, 고르는 이유가 맛과 실용인지 건강과 의미인지는 판단 기준을 드러냅니다. 샐러드를 정해 둔 순서대로 먹는지 그때그때 먹는지, 만들기 전에 계획을 세우는지, 맛있으면 친구에게 바로 알리는지 혼자만의 맛집으로 간직하는지도 함께 봅니다.</p>
+                  <p>결과는 12가지 선택을 합쳐 16가지 드레싱 취향 유형 가운데 하나로 보여 줍니다. 영양 상담이나 식단 조언이 아니라, 샐러드를 고르는 작은 습관에서 내 취향을 가볍게 돌아보는 테스트입니다.</p>
+                </div>
+              </CardContent>
+            </Card>
+          </section>
+
           <div className="mt-12"><AnswerEngineSection quizTitle="샐러드 드레싱 선택 테스트" /></div>
           <div className="mt-12"><LandingConversionSection quizTitle="샐러드 드레싱 선택 테스트" /></div>
           <div className="mt-12"><RelatedTestsSection testId="salad-dressing" /></div>

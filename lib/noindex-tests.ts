@@ -23,10 +23,10 @@ export const NOINDEX_TEST_IDS = new Set<string>([
   "meal-sharing",
   // morning-alarm: 2026-12-24 문항을 설명하는 본문을 보강해 색인 복구.
   // jachui: 2026-12-24 문항을 설명하는 본문을 보강해 색인 복구.
-  "morning-energy",
+  // morning-energy: 2026-12-30 문항을 설명하는 본문을 보강해 색인 복구.
   "chair-sitting",
   "meal-preparation",
-  "salad-dressing",
+  // salad-dressing: 2026-12-30 문항을 설명하는 본문을 보강해 색인 복구.
   // evening-social: 2026-12-24 문항을 설명하는 본문을 보강해 색인 복구.
   "meal-serving",
   "meal-social",
@@ -36,13 +36,13 @@ export const NOINDEX_TEST_IDS = new Set<string>([
   "meal-solo",
   "cooking-solo",
   "food-dipping",
-  "cooking-measurement",
+  // cooking-measurement: 2026-12-30 문항을 설명하는 본문을 보강해 색인 복구.
   "meal-leftover",
   "food-layering",
   "restaurant-ambiance",
   // coffee-mbti: 2026-12-24 커피 문항을 설명하는 본문(약 500자)을 보강해 색인 복구.
   // grocery-shopping: 2026-12-30 문항을 설명하는 본문을 보강해 색인 복구.
-  "restaurant-service",
+  // restaurant-service: 2026-12-30 문항을 설명하는 본문을 보강해 색인 복구.
 
   // 2026-12-23: DB에 남아 있는 테스트용 퀴즈. 제목이 "✨ 테스트용 퀴즈 2: …"로
   // 라이브에 공개·색인되고 sitemap에도 실려 있었다. 운영 DB에서 비공개 처리하면
