@@ -9,6 +9,17 @@ type LandingConversionContent = {
 };
 
 const TOPIC_GROUP_CONVERSION: Record<TopicGroupId, LandingConversionContent> = {
+  social: {
+    comparePoints: [
+      "인사, 답장, 사과처럼 사람 사이에서 자주 겪는 장면을 물어서 공감하며 답할 수 있어요.",
+      "친구나 가족과 결과를 비교하면 서로의 연락 속도와 표현 방식을 이해하기 쉬워요.",
+      "먼저 다가가는 쪽인지 기다리는 쪽인지가 결과에 자연스럽게 드러나요.",
+    ],
+    stayReasons: [
+      "다른 관계·소통 테스트와 함께 보면 반복되는 내 습관이 더 잘 보여요.",
+      "결과는 관계를 판단하지 않으니 대화를 시작하는 소재로 가볍게 쓰면 돼요.",
+    ],
+  },
   study: {
     comparePoints: [
       "공부를 시작하고, 이어 가고, 마무리하는 장면을 물어서 공감하며 답할 수 있어요.",

@@ -178,6 +178,15 @@ type TopicGroupCopy = Omit<AnswerContent, "summary">;
 
 // 주제별 전용 문구가 없는 퀴즈는 제목의 주제어로 묶어 안내 문구를 고른다.
 const TOPIC_GROUP_COPY: Record<TopicGroupId, TopicGroupCopy> = {
+  social: {
+    bestFor: "친구나 가족, 주변 사람과 마음을 주고받는 내 방식이 궁금한 분",
+    usefulSignal: "먼저 연락하는지 기다리는지, 마음을 표현하는 말투, 서운함을 푸는 방식",
+    nextClicks: [
+      "결과를 보고 오랜만에 안부 한 번 전해 보기",
+      "가까운 사람과 결과를 비교해 이야기 나누기",
+      "다른 관계·소통 테스트도 이어서 해 보기",
+    ],
+  },
   study: {
     bestFor: "공부나 배움을 이어 가는 나만의 방식을 돌아보고 싶은 분",
     usefulSignal: "계획을 세우는 방식, 집중이 잘 되는 환경, 막혔을 때 다시 시작하는 방법",
