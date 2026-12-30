@@ -3,6 +3,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { withTopic } from "@/lib/quiz-topic-copy";
+import { getTopicGroupId, type TopicGroupId } from "@/lib/quiz-topic-groups";
 
 type AnswerContent = {
   summary: string;
@@ -68,7 +69,7 @@ function getAnswerContent(quizTitle: string): AnswerContent {
   ) {
     return {
       summary: `${withTopic(quizTitle)} 익숙한 음식 선택을 통해 루틴·편안함·호기심·결정 스타일을 파악하는 테스트예요. 일상 속 선택이 반영된 결과라 공감도와 공유 욕구가 높아요.`,
-      bestFor: "가볍게 시작했다가 결과가 너무 정확해서 빠져드는 분",
+      bestFor: "가볍게 시작해서 평소 고르는 습관을 돌아보고 싶은 분",
       usefulSignal:
         "컴포트존, 새로운 것에 대한 수용도, 반복 행동 패턴, 편의 선호도",
       nextClicks: [
@@ -174,12 +175,11 @@ function getAnswerContent(quizTitle: string): AnswerContent {
   return getTopicFallback(quizTitle);
 }
 
-type TopicGroup = Omit<AnswerContent, "summary"> & { pattern: RegExp };
+type TopicGroupCopy = Omit<AnswerContent, "summary">;
 
 // 주제별 전용 문구가 없는 퀴즈는 제목의 주제어로 묶어 안내 문구를 고른다.
-const TOPIC_GROUPS: TopicGroup[] = [
-  {
-    pattern: /(폰|핸드폰|스마트폰|유튜브|카톡|백업|앱|sns|인스타|알림|게임|사진|디지털|메시지|저장공간|모바일|검색|배터리|ott)/,
+const TOPIC_GROUP_COPY: Record<TopicGroupId, TopicGroupCopy> = {
+  digital: {
     bestFor: "하루 중 화면을 보는 시간과 쓰는 방식을 돌아보고 싶은 분",
     usefulSignal: "화면을 보는 시간대, 정보를 고르고 정리하는 방식, 화면을 내려놓는 기준",
     nextClicks: [
@@ -188,8 +188,7 @@ const TOPIC_GROUPS: TopicGroup[] = [
       "다른 디지털 습관 테스트도 이어서 해 보기",
     ],
   },
-  {
-    pattern: /(맛|음식|먹|요리|치킨|피자|라면|커피|카페|편의점|간식|햄버거|찌개|국물|조식|점심|케이크|디저트|빵|소스|찍어|쫄깃|짠맛|매운|단맛|혼밥|식사|배달|메뉴|과일|붕어빵|떡볶이|찜닭|플레이팅|주문|레시피|양념|김밥|계량|조리|밥상|식당|알레르기|부드러움|음료|야식|식품|고기|밀프렙|도시락|바삭|아삭|드레싱)/,
+  food: {
     bestFor: "메뉴를 고를 때 나만의 기준이 궁금하거나 친구와 입맛을 비교해 보고 싶은 분",
     usefulSignal: "익숙한 맛과 새 메뉴 사이의 선택, 고르는 속도, 함께 먹을 때의 배려",
     nextClicks: [
@@ -198,8 +197,7 @@ const TOPIC_GROUPS: TopicGroup[] = [
       "다른 음식 취향 테스트도 이어서 해 보기",
     ],
   },
-  {
-    pattern: /(회의|출근|퇴근|출퇴근|회사|직장|업무|지하철|버스|통근|멀티태스킹)/,
+  work: {
     bestFor: "일하는 날의 루틴과 동료와 맞춰 가는 방식을 돌아보고 싶은 분",
     usefulSignal: "하루를 시작하고 마무리하는 방식, 계획과 즉흥 사이의 균형, 함께 일할 때의 태도",
     nextClicks: [
@@ -208,8 +206,7 @@ const TOPIC_GROUPS: TopicGroup[] = [
       "다른 직장 생활 테스트도 이어서 해 보기",
     ],
   },
-  {
-    pattern: /(청소|정리|침대|세탁|빨래|화장실|설거지|집안일|양말|옷|가방|포장지|샤워|수면|잠|아침|알람|피부|의자|거울|물 마시|문 닫)/,
+  home: {
     bestFor: "집에서 반복하는 작은 습관을 돌아보고 더 편한 방법을 찾고 싶은 분",
     usefulSignal: "미루는 일과 바로 하는 일의 기준, 정리하는 순서, 나만의 편한 루틴",
     nextClicks: [
@@ -218,8 +215,7 @@ const TOPIC_GROUPS: TopicGroup[] = [
       "다른 생활 습관 테스트도 이어서 해 보기",
     ],
   },
-  {
-    pattern: /(주말|취미|여행|산책|운동|휴식|충전|모임|책|영화관|노래방|오락|약속|분위기|하루 돌아보기)/,
+  rest: {
     bestFor: "쉬는 시간을 어떻게 보내야 잘 쉬었다고 느끼는지 궁금한 분",
     usefulSignal: "혼자와 함께 사이의 선호, 계획한 쉼과 즉흥적인 쉼, 에너지를 채우는 방식",
     nextClicks: [
@@ -228,8 +224,7 @@ const TOPIC_GROUPS: TopicGroup[] = [
       "다른 주말·취미 테스트도 이어서 해 보기",
     ],
   },
-  {
-    pattern: /(연애|이별|썸|연인|커플)/,
+  relationship: {
     bestFor: "연애에서 반복되는 내 반응을 가볍게 돌아보고 싶은 분",
     usefulSignal: "연락의 온도, 서운함을 표현하는 방식, 거리를 두고 회복하는 속도",
     nextClicks: [
@@ -238,8 +233,7 @@ const TOPIC_GROUPS: TopicGroup[] = [
       "다른 관계 테스트도 이어서 해 보기",
     ],
   },
-  {
-    pattern: /(할인|쇼핑|소비|투자|가격|구매|장보기|신상품|매장|브랜드|선물|시장|서비스)/,
+  shopping: {
     bestFor: "물건을 사거나 돈을 쓸 때 나만의 기준을 알아보고 싶은 분",
     usefulSignal: "가격과 만족 사이의 기준, 비교하는 시간, 충동과 계획 사이의 균형",
     nextClicks: [
@@ -248,11 +242,11 @@ const TOPIC_GROUPS: TopicGroup[] = [
       "다른 쇼핑·소비 테스트도 이어서 해 보기",
     ],
   },
-];
+};
 
 function getTopicFallback(quizTitle: string): AnswerContent {
-  const lowerTitle = quizTitle.toLowerCase();
-  const group = TOPIC_GROUPS.find((item) => item.pattern.test(lowerTitle));
+  const groupId = getTopicGroupId(quizTitle);
+  const group = groupId ? TOPIC_GROUP_COPY[groupId] : null;
   const summary = `${withTopic(quizTitle)} 평소 자주 마주치는 장면에서 고른 답을 모아 나만의 유형을 보여 주는 테스트예요. 맞고 틀린 답은 없고, 무엇을 먼저 보고 고르는지 돌아보는 데 초점을 둡니다.`;
 
   if (group) {
