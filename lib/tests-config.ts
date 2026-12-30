@@ -106,7 +106,7 @@ export const ALL_TESTS: Test[] = [
     rating: 5.0,
     badge: "NEW",
     category: "일상",
-    tags: ["겨울", "제철", "붕어빵", "첫눈", "MBTI"],
+    tags: ["겨울", "제철", "붕어빵", "첫눈", "연말연시", "MBTI"],
     new: true,
   },
   {
@@ -120,7 +120,7 @@ export const ALL_TESTS: Test[] = [
     rating: 5.0,
     badge: "NEW",
     category: "일상",
-    tags: ["새해", "2027", "신년", "새해 목표", "MBTI"],
+    tags: ["새해", "2027", "신년", "새해 목표", "연말연시", "MBTI"],
     new: true,
   },
   {
@@ -134,7 +134,7 @@ export const ALL_TESTS: Test[] = [
     rating: 5.0,
     badge: "NEW",
     category: "일상",
-    tags: ["연말", "연말 결산", "한 해 돌아보기", "상장", "MBTI"],
+    tags: ["연말", "연말 결산", "한 해 돌아보기", "상장", "연말연시", "MBTI"],
     new: true,
   },
   {
