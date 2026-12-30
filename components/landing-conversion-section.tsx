@@ -1,10 +1,91 @@
 "use client";
 
 import { Card, CardContent } from "@/components/ui/card";
+import { getTopicGroupId, type TopicGroupId } from "@/lib/quiz-topic-groups";
 
 type LandingConversionContent = {
   comparePoints: string[];
   stayReasons: string[];
+};
+
+const TOPIC_GROUP_CONVERSION: Record<TopicGroupId, LandingConversionContent> = {
+  digital: {
+    comparePoints: [
+      "알림을 확인하는 때, 정보를 저장하는 방식처럼 매일 반복하는 행동을 물어서 답하기 쉬워요.",
+      "같은 기기를 써도 사람마다 쓰는 방식이 달라서 친구와 비교하는 재미가 있어요.",
+      "결과를 보고 화면 시간이나 알림 설정을 하나 바꿔 볼 수 있어요.",
+    ],
+    stayReasons: [
+      "다른 디지털 습관 테스트와 함께 보면 하루 중 화면을 쓰는 흐름이 더 잘 보여요.",
+      "결과 페이지에서 비슷한 주제의 테스트로 바로 이어 갈 수 있어요.",
+    ],
+  },
+  food: {
+    comparePoints: [
+      "메뉴를 고르고, 주문하고, 먹는 순간의 작은 선택을 물어서 누구나 쉽게 답할 수 있어요.",
+      "같이 먹는 사람과 결과를 비교하면 서로의 입맛과 고르는 기준이 한눈에 보여요.",
+      "익숙한 맛을 고르는지 새 메뉴에 도전하는지가 결과에 자연스럽게 드러나요.",
+    ],
+    stayReasons: [
+      "다른 음식 취향 테스트와 함께 보면 내 입맛의 공통점을 찾기 쉬워요.",
+      "다음 식사 메뉴를 고를 때 결과를 가볍게 떠올려 볼 수 있어요.",
+    ],
+  },
+  work: {
+    comparePoints: [
+      "출근길, 회의, 퇴근 뒤처럼 일하는 날의 장면을 물어서 공감하며 답할 수 있어요.",
+      "동료와 결과를 나누면 서로 일하는 속도와 방식이 왜 다른지 이해하기 쉬워요.",
+      "계획대로 움직이는지 상황에 맞춰 움직이는지가 결과에 드러나요.",
+    ],
+    stayReasons: [
+      "다른 직장 생활 테스트와 함께 보면 일하는 하루의 패턴이 더 또렷해져요.",
+      "결과를 보고 내일 루틴 하나를 바꿔 볼 수 있어요.",
+    ],
+  },
+  home: {
+    comparePoints: [
+      "정리, 세탁, 아침 준비처럼 집에서 매일 하는 일을 물어서 답하기 쉬워요.",
+      "함께 사는 사람과 결과를 비교하면 집안일을 나누는 이야기를 꺼내기 좋아요.",
+      "미루는 일과 바로 하는 일의 기준이 결과에 드러나요.",
+    ],
+    stayReasons: [
+      "다른 생활 습관 테스트와 함께 보면 하루 루틴 전체가 보여요.",
+      "결과에 나온 습관 하나만 바꿔 봐도 생활이 조금 편해질 수 있어요.",
+    ],
+  },
+  rest: {
+    comparePoints: [
+      "주말, 취미, 약속처럼 쉬는 시간의 장면을 물어서 편하게 답할 수 있어요.",
+      "친구와 결과를 비교하면 같이 놀 때 서로 원하는 쉼이 무엇인지 알 수 있어요.",
+      "혼자 쉬는 쪽인지 함께 노는 쪽인지가 결과에 드러나요.",
+    ],
+    stayReasons: [
+      "다른 주말·취미 테스트와 함께 보면 잘 쉬는 나만의 방법을 찾기 쉬워요.",
+      "이번 주말 계획을 세울 때 결과를 참고해 볼 수 있어요.",
+    ],
+  },
+  relationship: {
+    comparePoints: [
+      "연락, 서운함, 거리 두기처럼 연애에서 흔히 겪는 장면을 물어요.",
+      "가까운 사람과 결과를 비교하면 서로의 반응 속도와 표현 방식을 이해하기 쉬워요.",
+      "정답을 고르는 퀴즈가 아니라 내 반응을 돌아보는 질문이라 부담이 적어요.",
+    ],
+    stayReasons: [
+      "다른 관계 테스트와 함께 보면 반복되는 내 반응이 더 잘 보여요.",
+      "결과는 재미로 보는 것이니 관계를 판단하는 기준으로 쓰지 않아도 돼요.",
+    ],
+  },
+  shopping: {
+    comparePoints: [
+      "할인, 브랜드, 선물처럼 물건을 고르는 순간을 물어서 답하기 쉬워요.",
+      "친구와 결과를 비교하면 같은 물건도 고르는 기준이 다르다는 걸 알 수 있어요.",
+      "가격을 먼저 보는지 만족을 먼저 보는지가 결과에 드러나요.",
+    ],
+    stayReasons: [
+      "다른 쇼핑·소비 테스트와 함께 보면 내 구매 습관이 더 잘 보여요.",
+      "다음 장보기 전에 결과의 기준 하나를 떠올려 볼 수 있어요.",
+    ],
+  },
 };
 
 function getLandingConversionContent(
@@ -66,7 +147,7 @@ function getLandingConversionContent(
   ) {
     return {
       comparePoints: [
-        "음식 선택은 가볍게 시작하지만 결과가 의외로 정확해서 공유 욕구가 높아요.",
+        "음식 선택은 가볍게 시작하지만 결과가 의외로 와닿아서 친구에게 공유하기 좋아요.",
         "라면·커피 선택은 컴포트존·호기심·반복 행동을 빠르게 드러내줘요.",
         "비슷한 음식·습관 테스트로 이어서 즐기기 좋은 주제예요.",
       ],
@@ -76,6 +157,9 @@ function getLandingConversionContent(
       ],
     };
   }
+
+  const groupId = getTopicGroupId(quizTitle);
+  if (groupId) return TOPIC_GROUP_CONVERSION[groupId];
 
   return {
     comparePoints: [
@@ -102,8 +186,8 @@ export function LandingConversionSection({ quizTitle }: { quizTitle: string }) {
               이 테스트가 특별한 이유
             </h2>
             <p className="text-gray-600 leading-relaxed">
-              재미있으면서도 나를 정확히 설명하는 결과. 친구들과 비교하고
-              공유하기까지 좋아요.
+              가볍게 답하면서 평소의 나를 돌아보는 결과. 친구들과 비교하고
+              공유하기도 좋아요.
             </p>
           </div>
 
