@@ -106,6 +106,19 @@ function getAnswerContent(quizTitle: string): AnswerContent {
     };
   }
 
+  if (lowerTitle.includes("숏폼")) {
+    return {
+      summary: `${withTopic(quizTitle)} 짧은 영상을 고르고, 넘기고, 나누는 방식으로 나의 숏폼 습관을 알려 주는 테스트예요. 보는 시간을 탓하기보다 내가 어떤 재미를 찾는지 알아보는 데 초점을 둡니다.`,
+      bestFor: "새해에 스마트폰 사용 습관을 돌아보고 싶은 분",
+      usefulSignal: "공유와 저장 사이의 선택, 영상을 고르는 기준, 시청 시간을 다루는 방식",
+      nextClicks: [
+        "결과의 '화면 밖에서 해 보면 좋은 것' 하나 정하기",
+        "친구와 결과를 비교해 영상 취향 이야기하기",
+        "새해 키워드 테스트도 이어서 해 보기",
+      ],
+    };
+  }
+
   if (lowerTitle.includes("러닝") || lowerTitle.includes("달리기")) {
     return {
       summary: `${withTopic(quizTitle)} 러닝을 시작한 계기, 코스와 러닝화를 고르는 기준, 목표를 세우는 방식으로 나에게 맞는 달리기 방식을 알려 주는 테스트예요. 기록보다 오래 즐겁게 달리는 방법을 찾는 데 초점을 둡니다.`,
