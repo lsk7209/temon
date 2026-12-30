@@ -1,7 +1,7 @@
 "use client";
 
 import { Card, CardContent } from "@/components/ui/card";
-import { getTopicGroupId, type TopicGroupId } from "@/lib/quiz-topic-groups";
+import { getTopicGroupId, type TopicGroupId } from "@/lib/quiz-topic-copy";
 
 type LandingConversionContent = {
   comparePoints: string[];
