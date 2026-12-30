@@ -16,6 +16,7 @@ export const AUTO_ENHANCEMENT_SKIP_SLUGS = [
   "meeting-villain",
   "new-year-keyword",
   "ntrp-test",
+  "running-style",
   "spending-style",
   "spice-tolerance",
   "winter-season-joy",
