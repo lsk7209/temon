@@ -115,6 +115,19 @@ export default function CommuteStyleIntro() {
 
           <AutoGscLandingBoost testId="commute-style" />
 
+          <section className="mt-12">
+            <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+              <CardContent className="p-8">
+                <h2 className="mb-4 text-2xl font-bold">출퇴근길의 작은 선택으로 보는 일하는 날의 나</h2>
+                <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                  <p>출퇴근 스타일 테스트는 집이 회사에서 얼마나 먼지보다 출퇴근길을 보내는 방식을 봅니다. 매일 같은 시간 같은 버스나 지하철을 타는지 날씨와 기분에 따라 길을 바꾸는지, 전날 밤 옷과 가방, 교통카드까지 챙겨 두는지 아침에 일어나서 정하는지, 환승 앱 알림이 울리기 전에 이미 움직이고 있는지가 계획형과 유연형의 차이를 보여 줍니다.</p>
+                  <p>대중교통 안에서 가볍게 인사를 나누는지 이어폰을 끼고 조용히 가는지, 사무실에 도착해 동료에게 먼저 인사하는지 자리부터 정리하는지, 엘리베이터에서 상사와 단둘이 있을 때 먼저 말을 거는지는 에너지를 쓰는 방향을 드러냅니다. 버스가 늦어 지각할 때 상황을 정리해 알리는지 사과부터 하는지, 동료가 출퇴근이 힘들다고 하면 다른 길을 알려 주는지 먼저 공감하는지도 함께 봅니다.</p>
+                  <p>결과는 12가지 선택을 합쳐 16가지 통근 캐릭터 가운데 하나로 보여 줍니다. 일을 잘하는지 평가하는 테스트가 아니라, 출근 전에 에너지를 덜 쓰는 나만의 루틴을 찾는 데 참고하는 가벼운 생활 테스트입니다.</p>
+                </div>
+              </CardContent>
+            </Card>
+          </section>
+
           <div className="mt-12">
             <AnswerEngineSection quizTitle="출퇴근 스타일 테스트" />
           </div>

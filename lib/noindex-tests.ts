@@ -10,7 +10,7 @@
  */
 export const NOINDEX_TEST_IDS = new Set<string>([
   // content-audit v2, 2026-06-01: prose <150
-  "commute-style",
+  // commute-style: 2026-12-30 문항을 설명하는 본문을 보강해 색인 복구.
   "meal-frequency",
   "meal-pacing",
   "meal-order",
@@ -35,11 +35,11 @@ export const NOINDEX_TEST_IDS = new Set<string>([
   "cooking-shared",
   "meal-solo",
   "cooking-solo",
-  "food-dipping",
+  // food-dipping: 2026-12-30 문항을 설명하는 본문을 보강해 색인 복구.
   // cooking-measurement: 2026-12-30 문항을 설명하는 본문을 보강해 색인 복구.
   "meal-leftover",
   "food-layering",
-  "restaurant-ambiance",
+  // restaurant-ambiance: 2026-12-30 문항을 설명하는 본문을 보강해 색인 복구.
   // coffee-mbti: 2026-12-24 커피 문항을 설명하는 본문(약 500자)을 보강해 색인 복구.
   // grocery-shopping: 2026-12-30 문항을 설명하는 본문을 보강해 색인 복구.
   // restaurant-service: 2026-12-30 문항을 설명하는 본문을 보강해 색인 복구.

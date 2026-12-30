@@ -102,6 +102,19 @@ export default function FoodDippingPage() {
           </CardContent>
         </Card>
       
+        <section className="mt-12">
+          <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+            <CardContent className="p-8">
+              <h2 className="mb-4 text-2xl font-bold">소스를 찍는 방식으로 보는 식습관</h2>
+              <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                <p>찍어 먹기 스타일 테스트는 어떤 소스를 좋아하는지보다 소스를 대하는 방식을 봅니다. 치킨 소스나 회 초장을 듬뿍 찍는지 적당히 찍는지, 뜨거운 소스를 바로 찍는지 식을 때까지 기다리는지, 새로운 소스를 보면 바로 맛보는지 조심스럽게 확인하고 시도하는지가 즉흥과 신중함의 차이를 보여 줍니다.</p>
+                <p>소스가 너무 맵거나 짤 때 같이 먹는 사람에게 말하며 웃는지 혼자 양을 줄이거나 밥과 물로 간을 맞추는지, 너무 달 때 그대로 즐기는지 다른 소스를 섞는지는 문제를 푸는 방식을 드러냅니다. 예상과 다른 맛을 새롭게 즐기는지, 소스가 떨어지면 더 달라고 하는지 그냥 먹는지, 친구가 같이 먹자고 할 때 반기는지도 함께 봅니다.</p>
+                <p>결과는 12가지 선택을 합쳐 16가지 찍어 먹기 유형 가운데 하나로 보여 줍니다. 식단 조언이 아니라, 함께 먹는 자리에서 서로의 입맛과 먹는 습관을 가볍게 비교해 보는 테스트입니다.</p>
+              </div>
+            </CardContent>
+          </Card>
+        </section>
+
         <div className="mt-12">
           <AutoGscLandingBoost testId="food-dipping" />
 

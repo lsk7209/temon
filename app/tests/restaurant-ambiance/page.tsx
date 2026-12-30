@@ -102,6 +102,19 @@ export default function RestaurantAmbiancePage() {
           </CardContent>
         </Card>
       
+        <section className="mt-12">
+          <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+            <CardContent className="p-8">
+              <h2 className="mb-4 text-2xl font-bold">식당 분위기를 고르는 방식으로 보는 취향</h2>
+              <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                <p>분위기 선호도 테스트는 음식 맛보다 식당의 분위기에 어떻게 반응하는지를 봅니다. 어둡고 로맨틱한 조명을 반기는지 불편해하는지, 음악이 크게 나오고 사람들로 북적이는 곳이 활기차서 좋은지 시끄러워서 힘든지, 조용하고 차분한 곳이 편한지 답답한지가 에너지를 얻는 방향을 보여 줍니다.</p>
+                <p>창가 자리를 고르는지 안쪽 자리를 고르는지, 야외 테라스를 좋아하는지 실내가 편한지, 화려하고 독특한 인테리어를 재미있어하는지 과하다고 느끼는지는 새로움을 대하는 태도를 드러냅니다. 분위기가 예상과 다를 때 그대로 즐기는지 다른 곳을 찾는지, 친구들과 갈 때 일행의 취향을 먼저 생각하는지, 마음에 드는 곳을 단골로 삼는지 또 새로운 곳을 찾는지도 함께 봅니다.</p>
+                <p>결과는 12가지 선택을 합쳐 16가지 분위기 선호 유형 가운데 하나로 보여 줍니다. 좋은 식당을 평가하는 기준이 아니라, 약속 장소를 고를 때 나와 일행에게 맞는 분위기를 가볍게 떠올려 보는 취향 테스트입니다.</p>
+              </div>
+            </CardContent>
+          </Card>
+        </section>
+
         <div className="mt-12">
           <AutoGscLandingBoost testId="restaurant-ambiance" />
 
