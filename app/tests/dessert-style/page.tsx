@@ -234,7 +234,7 @@ export default function DessertStyleIntro() {
                       <span className="text-2xl">🎯</span>
                     </div>
                     <h3 className="font-semibold">정확한 분석</h3>
-                    <p className="text-sm text-slate-700 dark:text-slate-200">12가지 디저트 루틴으로 MBTI 4축을 정확하게 분석</p>
+                    <p className="text-sm text-slate-700 dark:text-slate-200">12가지 디저트 루틴으로 MBTI 4축을 가볍게 살펴봐요</p>
                   </div>
 
                   <div className="text-center space-y-3">
