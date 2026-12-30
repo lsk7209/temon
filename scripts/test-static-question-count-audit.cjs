@@ -65,6 +65,7 @@ assert.equal(countIds("app/tests/alarm-habit/test/page.tsx"), 12);
 assert.equal(countIds("app/tests/ntrp-test/test/page.tsx"), 15);
 assert.equal(countIds("lib/data/commute-style-questions.ts"), 12);
 assert.equal(countIds("lib/data/zombie-survival-questions.ts"), 12);
+assert.equal(countIds("lib/data/year-end-award-questions.ts"), 12);
 
 if (!path.resolve(reportDir).startsWith(path.resolve(os.tmpdir()))) {
   throw new Error("refusing to remove a non-temporary report directory");
