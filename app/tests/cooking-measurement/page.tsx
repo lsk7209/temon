@@ -104,6 +104,19 @@ export default function CookingMeasurementPage() {
       
         <AutoGscLandingBoost testId="cooking-measurement" />
 
+        <section className="mt-12">
+          <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+            <CardContent className="p-8">
+              <h2 className="mb-4 text-2xl font-bold">계량하는 방식으로 보는 요리 습관</h2>
+              <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                <p>계량 스타일 테스트는 요리 실력보다 재료를 계량하는 방식을 봅니다. 레시피에 밀가루 200g이라고 적혀 있는데 계량컵이 없을 때 눈대중으로 넣는지 저울을 찾는지, 레시피를 잃어버렸을 때 감으로 만드는지 다시 찾아보는지, 재료가 열다섯 가지일 때 중요한 것만 재는지 모두 재는지가 계획과 즉흥의 차이를 보여 줍니다.</p>
+                <p>설탕과 소금을 잘못 쟀을 때 당황해서 대충 고치는지 침착하게 다시 재는지, 레시피대로 만들었는데 맛이 이상할 때 맛을 보며 조정하는지 계량부터 다시 확인하는지는 문제를 푸는 방식을 드러냅니다. 배가 고프거나 친구가 빨리 해 달라고 재촉할 때 속도를 택하는지 정확함을 지키는지도 함께 봅니다.</p>
+                <p>결과는 12가지 선택을 합쳐 16가지 계량 유형 가운데 하나로 보여 줍니다. 꼼꼼한 사람이 더 잘한다는 뜻은 없으며, 나에게 맞는 요리 방식을 찾는 데 참고하는 가벼운 습관 테스트입니다.</p>
+              </div>
+            </CardContent>
+          </Card>
+        </section>
+
         <div className="mt-12">
           <AnswerEngineSection quizTitle="계량 스타일 테스트" />
         </div>

@@ -186,6 +186,19 @@ export default function MorningEnergyIntro() {
             />
           </div>
 
+          <section className="mt-12">
+            <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+              <CardContent className="p-8">
+                <h2 className="mb-4 text-2xl font-bold">아침 에너지를 다루는 방식으로 보는 하루의 시작</h2>
+                <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                  <p>아침 에너지 관리 테스트는 아침형인지 저녁형인지보다 아침에 에너지를 어떻게 다루는지를 봅니다. 피곤한 아침에 무언가를 해서 기운을 끌어올리는지 그냥 쉬는지, 기운이 넘칠 때 바로 할 일을 시작하는지 여유를 즐기는지, 정해 둔 방법을 반복하는지 그날그날 다른 방법을 시도하는지가 계획형과 유연형의 차이를 보여 줍니다.</p>
+                  <p>운동이나 활동으로 충전하는지 휴식이나 명상으로 충전하는지, 조용한 곳을 찾는지 활기찬 곳을 찾는지는 에너지를 얻는 방향을 드러냅니다. 아침 에너지를 챙기는 이유가 효율과 생산성인지 기분과 컨디션인지, 에너지가 부족할 때 참고 버티는지 쉬어 가는지도 함께 봅니다.</p>
+                  <p>결과는 12가지 선택을 합쳐 16가지 아침 에너지 유형 가운데 하나로 보여 줍니다. 수면이나 건강 상태를 진단하지 않으며, 나에게 맞는 아침 루틴을 찾을 때 참고하는 가벼운 습관 테스트입니다.</p>
+                </div>
+              </CardContent>
+            </Card>
+          </section>
+
           <div className="mt-12"><AnswerEngineSection quizTitle="아침 에너지 관리 테스트" /></div>
           <div className="mt-12"><LandingConversionSection quizTitle="아침 에너지 관리 테스트" /></div>
           <div className="mt-12"><RelatedTestsSection testId="morning-energy" /></div>

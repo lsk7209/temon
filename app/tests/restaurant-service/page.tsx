@@ -102,6 +102,19 @@ export default function RestaurantServicePage() {
           </CardContent>
         </Card>
       
+        <section className="mt-12">
+          <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+            <CardContent className="p-8">
+              <h2 className="mb-4 text-2xl font-bold">식당 서비스를 대하는 방식으로 보는 성향</h2>
+              <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                <p>서비스 선호도 테스트는 좋은 식당을 고르는 기준보다 식당에서 받는 서비스에 어떻게 반응하는지를 봅니다. 직원이 메뉴를 추천해 줄 때 듣고 고르는지 미리 정한 메뉴로 주문하는지, 물이나 냅킨을 먼저 챙겨 주는 것을 반기는지 필요할 때 부탁하는 쪽이 편한지, 주문을 다시 확인해 주면 안심이 되는지가 판단 기준을 보여 줍니다.</p>
+                <p>직원이 말을 걸 때 즐겁게 대화하는지 조용히 식사하는지는 사람들과 에너지를 주고받는 방식을 드러냅니다. 서비스가 느릴 때 기다리며 다른 계획을 세우는지 주변을 구경하는지, 직원이 실수했을 때 바로 정정을 부탁하는지 너그럽게 넘어가는지, 불편한 점이 있으면 직접 말하는지 다음에 안 가는 쪽을 고르는지도 함께 봅니다.</p>
+                <p>결과는 12가지 선택을 합쳐 16가지 서비스 선호 유형 가운데 하나로 보여 줍니다. 까다로운 손님인지 평가하는 테스트가 아니라, 나와 일행에게 편한 식당을 고를 때 참고하는 가벼운 취향 테스트입니다.</p>
+              </div>
+            </CardContent>
+          </Card>
+        </section>
+
         <div className="mt-12">
           <AutoGscLandingBoost testId="restaurant-service" />
 
