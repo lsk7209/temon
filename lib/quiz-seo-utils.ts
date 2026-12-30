@@ -185,7 +185,7 @@ export function getDefaultQuizFAQs(
 export function getIntroHighlights(quizTitle: string): string[] {
   return [
     `${withTopic(quizTitle)} 회원가입·결제 없이 빠르게 완료할 수 있어요.`,
-    "실제 습관을 기반으로 답하면 이상적인 자아보다 더 정확한 결과를 얻을 수 있어요.",
+    "되고 싶은 모습보다 실제 습관을 떠올리며 답하면 평소의 나와 가까운 결과가 나와요.",
     "나중에 다시 해보면 상황·기분·타이밍에 따라 성향이 어떻게 달라지는지 확인할 수 있어요.",
   ];
 }
@@ -248,8 +248,8 @@ export function getIntroLandingParagraphs(quizTitle: string): string[] {
   }
 
   return [
-    `${withTopic(quizTitle)} 짧은 선택지를 통해 나만의 습관·성격 패턴을 빠르게 파악하는 테스트예요.`,
-    "결과는 현재 나의 선호 패턴을 실용적으로 해석하는 도구로 활용하세요. 이상적인 자아보다 실제 반복 행동에 기반해 답할 때 더 정확해요.",
+    `${withTopic(quizTitle)} 짧은 선택지를 통해 나만의 습관·성격 패턴을 가볍게 살펴보는 테스트예요.`,
+    "결과는 좋고 나쁨을 나누지 않아요. 다른 사람과 비교하거나 같은 주제의 다른 테스트와 함께 볼 때 더 재미있게 읽을 수 있어요.",
   ];
 }
 
