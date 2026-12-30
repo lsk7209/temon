@@ -96,6 +96,20 @@ export interface Test {
 
 export const ALL_TESTS: Test[] = [
   {
+    id: "new-year-keyword",
+    title: "✨ 2027 새해 키워드 테스트",
+    description: "2027 새해 키워드 테스트는 새해 첫날을 보내고 싶은 곳, 목표를 세우는 방식, 계획이 흔들릴 때 나를 붙잡는 것을 봅니다. 12문항으로 16가지 새해 키워드 가운데 나에게 어울리는 한 해의 키워드와 작은 실천을 확인합니다.",
+    icon: Sparkles,
+    href: "/tests/new-year-keyword",
+    color: "from-sky-500 via-indigo-500 to-violet-500",
+    participants: "0",
+    rating: 5.0,
+    badge: "NEW",
+    category: "일상",
+    tags: ["새해", "2027", "신년", "새해 목표", "MBTI"],
+    new: true,
+  },
+  {
     id: "year-end-award",
     title: "🏆 올해의 상장 테스트",
     description: "올해의 상장 테스트는 올해 가장 기억에 남는 주말, 지친 날 나를 일으킨 방법, 12월 달력을 채우는 방식을 봅니다. 12문항으로 한 해를 보낸 방식에서 드러나는 16가지 연말 상장과 내년에 챙기면 좋은 것을 확인합니다.",
