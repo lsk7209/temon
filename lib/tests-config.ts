@@ -97,6 +97,20 @@ export interface Test {
 
 export const ALL_TESTS: Test[] = [
   {
+    id: "shortform-habit",
+    title: "📱 숏폼 습관 테스트",
+    description: "숏폼 습관 테스트는 재미있는 영상을 봤을 때의 반응, 영상을 넘기는 기준, 시청 시간을 다루는 방식을 봅니다. 12문항으로 16가지 숏폼 습관 유형 가운데 나에게 어울리는 유형과 화면 밖에서 해 보면 좋은 것을 확인합니다.",
+    icon: Smartphone,
+    href: "/tests/shortform-habit",
+    color: "from-fuchsia-500 via-purple-500 to-pink-500",
+    participants: "0",
+    rating: 5.0,
+    badge: "NEW",
+    category: "디지털",
+    tags: ["숏폼", "쇼츠", "릴스", "스마트폰", "디지털 디톡스", "MBTI"],
+    new: true,
+  },
+  {
     id: "running-style",
     title: "🏃 러닝 스타일 테스트",
     description: "러닝 스타일 테스트는 러닝을 시작한 계기, 코스와 러닝화를 고르는 기준, 목표를 세우는 방식, 비 오는 날의 선택을 봅니다. 12문항으로 16가지 러닝 유형 가운데 나에게 어울리는 유형과 다음 러닝에 해 보면 좋은 것을 확인합니다.",
