@@ -196,6 +196,19 @@ export default function BedMakingIntro() {
           </Card>
         </div>
       
+        <section className="mt-12">
+          <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+            <CardContent className="p-8">
+              <h2 className="mb-4 text-2xl font-bold">침대를 정리하는 방식으로 보는 아침 습관</h2>
+              <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                <p>침대 정리 스타일 테스트는 침대를 정리하는지 안 하는지보다 정리하는 방식을 봅니다. 출근까지 10분밖에 없을 때도 습관처럼 정리하는지 그냥 나가는지, 이불부터 정리할지 베개부터 정리할지 순서를 정해 두는지, 이불이 완벽하게 펴지지 않으면 다시 정리하는지 적당히 그만두는지가 계획형과 유연형의 차이를 보여 줍니다.</p>
+                <p>정리할 시간을 아침으로 정해 두는지 저녁에 생각날 때 하는지, 정리 방법을 실용과 효율로 고르는지 나에게 의미 있는 방식으로 고르는지는 판단 기준을 드러냅니다. 가족이나 룸메이트와 함께 정리하는지 혼자 조용히 하는지, 정리하고 나서 즐거움을 느끼는지 차분함을 느끼는지도 함께 봅니다.</p>
+                <p>결과는 12가지 선택을 합쳐 16가지 침대 정리 유형 가운데 하나로 보여 줍니다. 깔끔한 사람과 그렇지 않은 사람을 나누는 테스트가 아니라, 나에게 편한 아침 루틴을 찾는 데 참고하는 가벼운 생활 습관 테스트입니다.</p>
+              </div>
+            </CardContent>
+          </Card>
+        </section>
+
         <div className="mt-12">
           <AnswerEngineSection quizTitle="침대 정리 스타일 테스트" />
         </div>

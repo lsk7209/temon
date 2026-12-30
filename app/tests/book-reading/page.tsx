@@ -194,6 +194,19 @@ export default function BookReadingIntro() {
           tone="indigo"
         />
 
+        <section className="mt-12">
+          <Card className="border-0 bg-white/80 shadow-xl backdrop-blur">
+            <CardContent className="p-8">
+              <h2 className="mb-4 text-2xl font-bold">책을 대하는 방식으로 보는 독서 습관</h2>
+              <div className="space-y-4 text-left leading-7 text-slate-700 dark:text-slate-200">
+                <p>책 읽는 습관 테스트는 몇 권을 읽는지보다 책을 읽는 방식을 봅니다. 정해진 순서대로 처음부터 읽는지 마음 가는 부분부터 읽는지, 읽기 전에 목표를 정하는지 그날그날 읽는지, 천천히 꼼꼼하게 읽는지 필요한 부분을 빠르게 읽는지가 계획과 즉흥의 차이를 보여 줍니다.</p>
+                <p>조용한 곳에서 혼자 읽는지 어디서든 사람들과 함께 읽는지, 친구가 같이 읽자고 할 때 반기는지, 다 읽은 책을 바로 공유하는지 혼자 간직하는지는 에너지를 쓰는 방향과 이어집니다. 책을 고르는 기준이 의미와 감성인지 실용과 효율인지, 책을 덮은 뒤 차분함을 느끼는지 즐거움을 느끼는지도 함께 봅니다.</p>
+                <p>결과는 12가지 선택을 합쳐 16가지 독서 유형 가운데 하나로 보여 줍니다. 많이 읽는 사람이 좋은 유형이라는 뜻은 없으며, 나에게 맞는 독서 방식과 다음에 읽을 책을 고를 때 참고할 단서를 가볍게 얻는 테스트입니다.</p>
+              </div>
+            </CardContent>
+          </Card>
+        </section>
+
         <div className="mt-12">
           <AnswerEngineSection quizTitle="책 읽는 습관 테스트" />
         </div>
