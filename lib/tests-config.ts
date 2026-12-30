@@ -96,6 +96,20 @@ export interface Test {
 
 export const ALL_TESTS: Test[] = [
   {
+    id: "winter-season-joy",
+    title: "❄️ 겨울 제철 즐기기 테스트",
+    description: "겨울 제철 즐기기 테스트는 첫눈 예보를 봤을 때의 반응, 겨울 주말을 보내는 방식, 겨울 간식과 여행지를 고르는 기준을 봅니다. 12문항으로 16가지 겨울 유형 가운데 나에게 어울리는 유형과 이번 겨울에 해 보면 좋은 것을 확인합니다.",
+    icon: Snowflake,
+    href: "/tests/winter-season-joy",
+    color: "from-sky-400 via-cyan-500 to-blue-500",
+    participants: "0",
+    rating: 5.0,
+    badge: "NEW",
+    category: "일상",
+    tags: ["겨울", "제철", "붕어빵", "첫눈", "MBTI"],
+    new: true,
+  },
+  {
     id: "new-year-keyword",
     title: "✨ 2027 새해 키워드 테스트",
     description: "2027 새해 키워드 테스트는 새해 첫날을 보내고 싶은 곳, 목표를 세우는 방식, 계획이 흔들릴 때 나를 붙잡는 것을 봅니다. 12문항으로 16가지 새해 키워드 가운데 나에게 어울리는 한 해의 키워드와 작은 실천을 확인합니다.",
