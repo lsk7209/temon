@@ -186,6 +186,7 @@ export function RedesignedResultPage({ data }: RedesignedResultPageProps) {
               <RelatedTestsSection
                 testId={data.testId}
                 title="비슷한 주제의 테스트"
+                context={{ title: data.testTitle }}
               />
             </section>
           </main>
