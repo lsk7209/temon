@@ -120,7 +120,7 @@ export default function SpendingStyleIntro() {
           </Link>
 
           <div className="mt-8 text-sm text-gray-500 dark:text-gray-400">
-            <p>💡 정확한 결과를 위해 솔직하게 답변해주세요!</p>
+            <p>💡 평소 모습 그대로 답할수록 나에게 가까운 결과가 나와요!</p>
           </div>
 
           <TestExpandedIntro testId="spending-style" title="소비성향 테스트" />

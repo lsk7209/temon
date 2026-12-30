@@ -274,7 +274,7 @@ export default function StudyMBTIIntro() {
                         </div>
                         <h3 className="font-semibold">정확한 분석</h3>
                         <p className="text-sm text-muted-foreground">
-                          12가지 공부 습관으로 MBTI 4축을 정확하게 분석
+                          12가지 공부 습관으로 MBTI 4축을 가볍게 살펴봐요
                         </p>
                       </div>
 

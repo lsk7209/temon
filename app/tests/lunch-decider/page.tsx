@@ -252,7 +252,7 @@ export default function LunchDeciderIntro() {
                       <span className="text-2xl">🎯</span>
                     </div>
                     <h3 className="font-semibold">정확한 분석</h3>
-                    <p className="text-sm text-muted-foreground">12가지 점심 패턴으로 MBTI 4축을 정확하게 분석</p>
+                    <p className="text-sm text-muted-foreground">12가지 점심 패턴으로 MBTI 4축을 가볍게 살펴봐요</p>
                   </div>
 
                   <div className="text-center space-y-3">
