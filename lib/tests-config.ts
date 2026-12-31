@@ -154,8 +154,8 @@ export const ALL_TESTS: Test[] = [
   },
   {
     id: "year-end-award",
-    title: "🏆 올해의 상장 테스트",
-    description: "올해의 상장 테스트는 올해 가장 기억에 남는 주말, 지친 날 나를 일으킨 방법, 12월 달력을 채우는 방식을 봅니다. 12문항으로 한 해를 보낸 방식에서 드러나는 16가지 연말 상장과 내년에 챙기면 좋은 것을 확인합니다.",
+    title: "🏆 2026 올해의 상장 테스트",
+    description: "2026 올해의 상장 테스트는 올해 가장 기억에 남는 주말, 지친 날 나를 일으킨 방법, 12월 달력을 채우는 방식을 봅니다. 12문항으로 한 해를 보낸 방식에서 드러나는 16가지 연말 상장과 내년에 챙기면 좋은 것을 확인합니다.",
     icon: Trophy,
     href: "/tests/year-end-award",
     color: "from-amber-400 via-orange-500 to-rose-500",
@@ -163,7 +163,7 @@ export const ALL_TESTS: Test[] = [
     rating: 5.0,
     badge: "NEW",
     category: "일상",
-    tags: ["연말", "연말 결산", "한 해 돌아보기", "상장", "연말연시", "MBTI"],
+    tags: ["2026", "연말", "연말 결산", "한 해 돌아보기", "상장", "연말연시", "MBTI"],
     new: true,
   },
   {
