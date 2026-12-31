@@ -92,7 +92,7 @@ function ResultContent() {
 
         <StaticResultEnhancements
           testId="year-end-award"
-          quizTitle="올해의 상장 테스트"
+          quizTitle="2026 올해의 상장 테스트"
           resultName={result.name}
           showToc
         />

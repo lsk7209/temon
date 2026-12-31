@@ -153,7 +153,7 @@ function getAnswerContent(quizTitle: string): AnswerContent {
       nextClicks: [
         "결과를 새 다이어리 첫 장에 적어 두기",
         "가족이나 친구와 결과를 나누며 새해 인사하기",
-        "올해의 상장 테스트로 지난 한 해도 돌아보기",
+        "2026 올해의 상장 테스트로 지난 한 해도 돌아보기",
       ],
     };
   }
