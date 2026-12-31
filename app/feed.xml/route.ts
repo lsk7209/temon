@@ -178,7 +178,7 @@ export async function GET() {
     <name>테몬</name>
     <email>admin@temon.kr</email>
   </author>
-  <rights>Copyright ${now.getFullYear()} 테몬. All rights reserved.</rights>
+  <rights>Copyright ${new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Seoul", year: "numeric" }).format(new Date())} 테몬. All rights reserved.</rights>
   <icon>${baseUrl}/favicon-32x32.png</icon>
   <logo>${baseUrl}/favicon-32x32.png</logo>
 ${feedItems.map(buildEntry).join("\n")}

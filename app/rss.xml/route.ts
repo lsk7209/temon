@@ -175,7 +175,7 @@ export async function GET() {
     <generator>테몬 MBTI</generator>
     <webMaster>admin@temon.kr (테몬)</webMaster>
     <managingEditor>admin@temon.kr (테몬)</managingEditor>
-    <copyright>Copyright ${new Date().getFullYear()} 테몬. All rights reserved.</copyright>
+    <copyright>Copyright ${new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Seoul", year: "numeric" }).format(new Date())} 테몬. All rights reserved.</copyright>
     <image>
       <url>${baseUrl}/favicon-32x32.png</url>
       <title>테몬 MBTI</title>
