@@ -97,6 +97,20 @@ export interface Test {
 
 export const ALL_TESTS: Test[] = [
   {
+    id: "new-year-keyword",
+    title: "✨ 2027 새해 키워드 테스트",
+    description: "2027 새해 키워드 테스트는 새해 첫날을 보내고 싶은 곳, 목표를 세우는 방식, 계획이 흔들릴 때 나를 붙잡는 것을 봅니다. 12문항으로 16가지 새해 키워드 가운데 나에게 어울리는 한 해의 키워드와 작은 실천을 확인합니다.",
+    icon: Sparkles,
+    href: "/tests/new-year-keyword",
+    color: "from-sky-500 via-indigo-500 to-violet-500",
+    participants: "0",
+    rating: 5.0,
+    badge: "NEW",
+    category: "일상",
+    tags: ["새해", "2027", "신년", "새해 목표", "연말연시", "MBTI"],
+    new: true,
+  },
+  {
     id: "shortform-habit",
     title: "📱 숏폼 습관 테스트",
     description: "숏폼 습관 테스트는 재미있는 영상을 봤을 때의 반응, 영상을 넘기는 기준, 시청 시간을 다루는 방식을 봅니다. 12문항으로 16가지 숏폼 습관 유형 가운데 나에게 어울리는 유형과 화면 밖에서 해 보면 좋은 것을 확인합니다.",
@@ -136,20 +150,6 @@ export const ALL_TESTS: Test[] = [
     badge: "NEW",
     category: "일상",
     tags: ["겨울", "제철", "붕어빵", "첫눈", "연말연시", "MBTI"],
-    new: true,
-  },
-  {
-    id: "new-year-keyword",
-    title: "✨ 2027 새해 키워드 테스트",
-    description: "2027 새해 키워드 테스트는 새해 첫날을 보내고 싶은 곳, 목표를 세우는 방식, 계획이 흔들릴 때 나를 붙잡는 것을 봅니다. 12문항으로 16가지 새해 키워드 가운데 나에게 어울리는 한 해의 키워드와 작은 실천을 확인합니다.",
-    icon: Sparkles,
-    href: "/tests/new-year-keyword",
-    color: "from-sky-500 via-indigo-500 to-violet-500",
-    participants: "0",
-    rating: 5.0,
-    badge: "NEW",
-    category: "일상",
-    tags: ["새해", "2027", "신년", "새해 목표", "연말연시", "MBTI"],
     new: true,
   },
   {
