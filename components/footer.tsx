@@ -2,7 +2,8 @@ import Link from "next/link";
 import { ConsentSettings } from "@/components/analytics-consent";
 
 export default function Footer() {
-  const currentYear = new Date().getFullYear();
+  // 서버는 UTC로 돌아서 한국 시간 1월 1일 오전 9시 전에는 지난해가 나온다. 한국 시간 기준 연도를 쓴다.
+  const currentYear = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Seoul", year: "numeric" }).format(new Date());
 
   return (
     <footer className="w-full border-t bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
