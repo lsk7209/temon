@@ -9,6 +9,17 @@ type LandingConversionContent = {
 };
 
 const TOPIC_GROUP_CONVERSION: Record<TopicGroupId, LandingConversionContent> = {
+  pet: {
+    comparePoints: [
+      "산책, 식사, 병원 방문처럼 반려동물과 함께하는 장면을 물어서 공감하며 답할 수 있어요.",
+      "함께 돌보는 가족과 결과를 비교하면 서로 챙기는 부분이 어떻게 다른지 알 수 있어요.",
+      "미리 준비하는 쪽인지 그때그때 맞추는 쪽인지가 결과에 드러나요.",
+    ],
+    stayReasons: [
+      "다른 반려동물 테스트와 함께 보면 나의 돌봄 방식이 더 잘 보여요.",
+      "결과는 반려동물의 건강을 진단하지 않으니 가볍게 참고하면 돼요.",
+    ],
+  },
   social: {
     comparePoints: [
       "인사, 답장, 사과처럼 사람 사이에서 자주 겪는 장면을 물어서 공감하며 답할 수 있어요.",

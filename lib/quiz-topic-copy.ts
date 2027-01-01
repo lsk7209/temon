@@ -27,6 +27,7 @@ export function withTopic(text: string): string {
 // 퀴즈 제목의 주제어로 안내 문구 묶음을 고른다.
 // 안내 상자, 비교 포인트 상자, 자주 묻는 질문이 함께 쓴다.
 export type TopicGroupId =
+  | "pet"
   | "social"
   | "study"
   | "media"
@@ -43,6 +44,7 @@ export type TopicGroupId =
 
 const TOPIC_GROUP_PATTERNS: Array<[TopicGroupId, RegExp]> = [
   ["relationship", /(연애|이별|썸|연인|커플)/],
+  ["pet", /(반려|강아지|고양이|동물병원|리드줄|짖음|빗질|사료|펫보험)/],
   ["study", /(면접|발음|자격증|학원|선생님 면담|밑줄|재독|필사|악기|토론|장학금|그림 그리|복습|듣기 훈련|시간표|기술 연습|독서|도서관|공부|강의|과제|수업|강좌|시험|학습|교수|검정고시|필기|과외|글쓰기|암기|개념 지도)/],
   ["digital", /(다크모드|단축키|브라우저|자동완성|파일 이름|음성메모|웹툰|아이 화면|메모 태그|릴스|북마크|이모지|파일 공유|야간 모드|와이파이|디바이스|스크린타임|이메일|음성 메모|문의 게시판|비밀번호|폴더|캘린더|온라인|문서|숏폼|ai|프롬프트|dm|qr|드라이브|기기|업데이트|폰|핸드폰|스마트폰|유튜브|카톡|백업|앱|sns|인스타|알림|게임|사진|디지털|메시지|저장공간|모바일|검색|배터리|ott)/],
   ["media", /(연주곡|장르 탐색|캐릭터 몰입|오디오 가이드|더빙|음원|추억의 곡|콘서트|다큐|라디오|브이로그|재시청|시집|소설|음악|노래|플레이리스트|곡 추천|lp|가사|영상|tv|공연|극장|영화|정주행|스포일러|별점|커버|앨범|재생)/],
@@ -64,6 +66,11 @@ export function getTopicGroupId(quizTitle: string): TopicGroupId | null {
 }
 
 const GROUP_FAQ: Record<TopicGroupId, { question: string; answer: string }> = {
+  pet: {
+    question: "반려동물의 성격이나 건강을 알려 주는 테스트인가요?",
+    answer:
+      "아니요. 반려동물을 돌보는 보호자의 평소 습관을 가볍게 돌아보는 테스트예요. 반려동물의 건강이나 행동이 걱정된다면 동물병원이나 전문가와 상담해 주세요.",
+  },
   social: {
     question: "친구나 가족과의 관계를 판단하는 데 써도 되나요?",
     answer:
