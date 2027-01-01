@@ -179,7 +179,7 @@ type TopicGroupCopy = Omit<AnswerContent, "summary">;
 // 주제별 전용 문구가 없는 퀴즈는 제목의 주제어로 묶어 안내 문구를 고른다.
 const TOPIC_GROUP_COPY: Record<TopicGroupId, TopicGroupCopy> = {
   pet: {
-    bestFor: "반려동물과 함께하는 일상에서 내가 무엇을 먼저 챙기는지 궁금한 분",
+    bestFor: "반려동물과 함께하는 생활에서 나의 습관과 취향이 궁금한 분",
     usefulSignal: "돌봄을 미리 계획하는 정도, 반려동물의 신호를 읽는 방식, 새 용품을 고르는 기준",
     nextClicks: [
       "가족이나 함께 돌보는 사람과 결과 비교하기",
